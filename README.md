@@ -1,17 +1,7 @@
-Zaka AI ① - @zaka:
-好，我先看工作区里现有的 README 和项目情况，然后给你写一份详细版，直接复制粘贴就能用。...以下是完整版 README；复制整段内容，粘贴到 GitHub 仓库根目录的 README.md 中覆盖原文件即可。
-
 「MathViz THPT  Học Toán THPT bằng hình ảnh tương tác」
 > BTL-03  Môn CSE122 · Sản phẩm Frontend đa vai trò
-> MSSV: 2551271222 · Phiên bản: v1.2.1 (28/12/2026)
+> MSSV: 2551271222 
 
-| | |
-|---|---|
-| 🌐 Bản chạy trực tuyến (GitHub Pages) | https://\<tài-khoản-của-bạn\>.github.io/MathViz-THPT/ |
-| 💻 Mã nguồn | https://github.com/\<tài-khoản-của-bạn\>/MathViz-THPT |
-| 📚 Tài liệu kèm theo | docs/  08 tài liệu: đề cương, bảng màn hình, phân công, AI disclosure… |
-| 🗒️ Nhật ký thay đổi | docs/08-changelog.md |
-| 📦 Phiên bản | v1.2.1  24 bài giảng · 68 câu hỏi · 36 công thức · 23 màn hình |
 
 「📖 Giới thiệu」
 MathViz THPT là nền tảng học Toán THPT trực quan, chạy hoàn toàn trên trình duyệt (không cần server):
