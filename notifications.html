@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thông báo — MathViz THPT</title>
+  <meta name="description" content="Thông báo đề mới, kết quả làm bài và nhắc nhở học tập." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="../css/responsive.css?v=20261228e" />
+</head>
+<body data-page="notifications" data-title="Thông báo" data-crumb="Tài khoản" data-require="student,teacher,admin">
+  <div class="shell">
+    <aside id="app-sidebar"></aside>
+    <div class="main">
+      <header id="app-topbar"></header>
+      <main class="content">
+        <div class="content-narrow">
+          <div class="page-head">
+            <div class="titles">
+              <h2>Thông báo</h2>
+              <p>Đề mới, kết quả làm bài và các nhắc nhở liên quan tới tài khoản của bạn.</p>
+            </div>
+            <div class="actions">
+              <button class="btn btn-ghost" id="mark-all">Đánh dấu đã đọc tất cả</button>
+            </div>
+          </div>
+
+          <div class="row mb-2">
+            <div class="segmented" id="notif-filter">
+              <button data-val="all" class="is-active">Tất cả</button>
+              <button data-val="unread">Chưa đọc</button>
+              <button data-val="read">Đã đọc</button>
+            </div>
+            <span class="badge info plain" id="notif-count" style="margin-left:auto">—</span>
+          </div>
+
+          <div id="notif-list" class="stack"></div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-stack" class="toast-stack"></div>
+  <script src="../js/api.js?v=20261228e"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/pages/account.js"></script>
+</body>
+</html>

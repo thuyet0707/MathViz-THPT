@@ -1,0 +1,17 @@
+# Figma / Canva mockup
+
+Link thiết kế: https://www.figma.com/file/REPLACE_ME/MathViz-THPT
+   ^ thay REPLACE_ME bằng link thật của nhóm trước khi nộp (mục 19 của đề).
+
+Quy ước file mockup trong thư mục này:
+- design/mockups/01-trang-chu.png
+- design/mockups/02-chuyen-de.png
+- design/mockups/03-bai-giang.png
+- design/mockups/04-thi-thu.png
+- design/mockups/05-quan-tri.png
+
+Bộ màu dùng cho mockup (khớp 1:1 với css/style.css):
+  Nền #080d18 · Bề mặt #101a2c · Nhấn #34d3a6 · Tím #7c6bff
+  Cảnh báo #f5a524 · Nguy hiểm #f4526b · Chữ #e9f0fb
+
+Font: Be Vietnam Pro (tiêu đề + nội dung), JetBrains Mono (số, công thức).

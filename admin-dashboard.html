@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bảng điều khiển — MathViz THPT</title>
+  <meta name="description" content="Báo cáo tổng hệ thống MathViz THPT: người dùng, lượt làm bài, nội dung chờ duyệt và nhật ký hoạt động." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="../css/responsive.css?v=20261228e" />
+</head>
+<body data-page="admin-dashboard" data-title="Bảng điều khiển" data-crumb="Hệ thống" data-require="admin">
+  <div class="shell">
+    <aside id="app-sidebar"></aside>
+    <div class="main">
+      <header id="app-topbar"></header>
+      <main class="content">
+        <div class="page-head">
+          <div class="titles">
+            <h2>Bảng điều khiển</h2>
+            <p>Số liệu tổng của toàn hệ thống, hàng đợi kiểm duyệt và nhật ký hoạt động gần đây.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-ghost" href="admin-users.html">Quản lý tài khoản</a>
+            <a class="btn btn-primary" href="admin-topics.html">Quản lý chuyên đề</a>
+          </div>
+        </div>
+
+        <div class="grid grid-4 mb-3" id="dash-kpi"></div>
+
+        <div class="grid grid-2" style="align-items:start">
+          <div class="card">
+            <div class="card-head"><h3>Tài khoản theo vai trò</h3><span class="badge plain" id="role-total">—</span></div>
+            <div class="bar-list" id="role-bars"></div>
+            <div class="divider"></div>
+            <div class="bar-list" id="status-bars"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Lượt làm bài 7 ngày gần nhất</h3></div>
+            <div class="canvas-card" style="border:0">
+              <canvas id="activity-chart" aria-label="Biểu đồ lượt làm bài" style="height:220px"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-2 mt-2" style="align-items:start">
+          <div class="card">
+            <div class="card-head"><h3>Hàng đợi kiểm duyệt</h3><span class="badge warn plain" id="mod-count">—</span></div>
+            <div id="moderation-list"></div>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3>Nhật ký hoạt động</h3></div>
+            <div id="log-list"></div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-stack" class="toast-stack"></div>
+  <script src="../js/api.js?v=20261228e"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/charts.js"></script>
+  <script src="../js/pages/admin-dashboard.js"></script>
+</body>
+</html>

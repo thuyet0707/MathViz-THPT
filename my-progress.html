@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiến độ của tôi — MathViz THPT</title>
+  <meta name="description" content="Theo dõi điểm theo dạng bài, lịch sử làm bài và gợi ý lộ trình ôn thi cá nhân." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="../css/responsive.css?v=20261228e" />
+</head>
+<body data-page="my-progress" data-title="Tiến độ của tôi" data-crumb="Học tập" data-require="student">
+  <div class="shell">
+    <aside id="app-sidebar"></aside>
+    <div class="main">
+      <header id="app-topbar"></header>
+      <main class="content">
+        <div class="page-head">
+          <div class="titles">
+            <h2>Tiến độ của tôi</h2>
+            <p>Điểm theo từng dạng bài, lịch sử làm bài và lộ trình ôn tập dựa trên kết quả thật của bạn.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-ghost" href="quiz-taking.html">Luyện thêm</a>
+            <a class="btn btn-primary" href="mock-exam.html">Thi thử</a>
+          </div>
+        </div>
+
+        <div class="grid grid-4 mb-3" id="kpi-row"></div>
+
+        <div class="grid grid-2" style="align-items:start">
+          <div class="card">
+            <div class="card-head">
+              <h3>Điểm theo thời gian</h3>
+              <span class="badge plain" id="chart-label">5 lượt gần nhất</span>
+            </div>
+            <div class="canvas-card" style="border:0">
+              <canvas id="score-chart" aria-label="Biểu đồ điểm theo thời gian" style="height:220px"></canvas>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Tỉ lệ đúng theo dạng bài</h3><span class="badge warn plain" id="weak-badge">—</span></div>
+            <div class="bar-list" id="dang-bars"></div>
+            <div class="divider"></div>
+            <h4 class="small">Gợi ý lộ trình ôn thi</h4>
+            <div id="roadmap" class="stack"></div>
+          </div>
+        </div>
+
+        <div class="card mt-2">
+          <div class="card-head">
+            <h3>Lịch sử làm bài</h3>
+            <div class="right">
+              <select class="select" id="mode-filter" style="width:auto" aria-label="Lọc theo hình thức">
+                <option value="all">Tất cả hình thức</option>
+                <option value="practice">Luyện chuyên đề</option>
+                <option value="mock">Thi thử</option>
+              </select>
+            </div>
+          </div>
+          <div id="history-host"></div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-stack" class="toast-stack"></div>
+  <script src="../js/api.js?v=20261228e"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/charts.js"></script>
+  <script src="../js/pages/my-progress.js"></script>
+</body>
+</html>

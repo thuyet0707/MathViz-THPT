@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cài đặt — MathViz THPT</title>
+  <meta name="description" content="Cài đặt giao diện sáng/tối, thông báo và tuỳ chọn học tập." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="../css/responsive.css?v=20261228e" />
+</head>
+<body data-page="settings" data-title="Cài đặt" data-crumb="Tài khoản" data-require="student,teacher,admin">
+  <div class="shell">
+    <aside id="app-sidebar"></aside>
+    <div class="main">
+      <header id="app-topbar"></header>
+      <main class="content">
+        <div class="content-narrow">
+          <div class="page-head">
+            <div class="titles">
+              <h2>Cài đặt</h2>
+              <p>Giao diện, thông báo và dữ liệu — các lựa chọn được lưu trên trình duyệt của bạn.</p>
+            </div>
+          </div>
+
+          <div class="card mb-2">
+            <div class="card-head"><h3>Giao diện</h3></div>
+            <div class="toggle-row">
+              <div class="meta"><strong>Chế độ hiển thị</strong><span>Chọn nền tối hoặc nền sáng cho toàn bộ hệ thống.</span></div>
+              <div class="segmented" id="theme-seg">
+                <button data-theme-val="dark" class="is-active">Nền tối</button>
+                <button data-theme-val="light">Nền sáng</button>
+              </div>
+            </div>
+            <div class="toggle-row">
+              <div class="meta"><strong>Giảm chuyển động</strong><span>Tắt hiệu ứng chuyển cảnh, phù hợp khi cảm thấy rối mắt.</span></div>
+              <label class="switch"><input type="checkbox" id="pref-reduce" /><span></span></label>
+            </div>
+            <div class="toggle-row">
+              <div class="meta"><strong>Âm thanh phản hồi</strong><span>Tiếng bíp ngắn khi đúng/sai ở chế độ luyện.</span></div>
+              <label class="switch"><input type="checkbox" id="pref-sound" /><span></span></label>
+            </div>
+          </div>
+
+          <div class="card mb-2">
+            <div class="card-head"><h3>Thông báo</h3></div>
+            <div class="toggle-row">
+              <div class="meta"><strong>Đề thi mới</strong><span>Thông báo khi giáo viên phát hành đề mới cho lớp.</span></div>
+              <label class="switch"><input type="checkbox" id="pref-mail-exam" /><span></span></label>
+            </div>
+            <div class="toggle-row">
+              <div class="meta"><strong>Kết quả làm bài</strong><span>Nhận nhắc nhở kết quả sau khi nộp bài.</span></div>
+              <label class="switch"><input type="checkbox" id="pref-mail-result" /><span></span></label>
+            </div>
+            <div class="toggle-row">
+              <div class="meta"><strong>Báo cáo tuần</strong><span>Tóm tắt tiến độ học tập mỗi cuối tuần.</span></div>
+              <label class="switch"><input type="checkbox" id="pref-mail-weekly" /><span></span></label>
+            </div>
+          </div>
+
+          <div class="card mb-2">
+            <div class="card-head"><h3>Ngôn ngữ &amp; khu vực</h3></div>
+            <div class="form-row">
+              <div class="field">
+                <label for="pref-lang">Ngôn ngữ hiển thị</label>
+                <select class="select" id="pref-lang">
+                  <option value="vi" selected>Tiếng Việt</option>
+                </select>
+                <span class="hint">Toàn bộ nội dung bài giảng, đề luyện và giao diện đều bằng tiếng Việt.</span>
+              </div>
+              <div class="field">
+                <label>Đơn vị thời gian</label>
+                <input class="input" value="24 giờ · dd/mm/yyyy" disabled />
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3>Dữ liệu giả lập</h3></div>
+            <p class="small muted">Dữ liệu hiện được lưu trong trình duyệt của bạn (localStorage) và được nạp từ <span class="mono">db.json</span> ở lần chạy đầu tiên.</p>
+            <div class="row">
+              <button class="btn btn-ghost" id="export-data">Xuất dữ liệu JSON</button>
+              <button class="btn btn-danger" id="reset-data">Khôi phục dữ liệu mẫu</button>
+            </div>
+            <div class="callout warn small mt-2">Khôi phục dữ liệu sẽ xoá mọi thay đổi bạn đã tạo (câu hỏi, đề, bài làm) và đăng xuất tài khoản.</div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-stack" class="toast-stack"></div>
+  <script src="../js/api.js?v=20261228e"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/pages/account.js"></script>
+</body>
+</html>

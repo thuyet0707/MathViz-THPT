@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>403 — Không có quyền truy cập | MathViz THPT</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="../css/responsive.css?v=20261228e" />
+</head>
+<body data-page="403">
+  <main class="error-page">
+    <div style="width:min(100%,560px)">
+      <a class="brand" href="../index.html" style="justify-content:center;margin-bottom:18px">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 4H6l7 8-7 8h12"/></svg></span>
+        <span class="brand-text"><strong>MathViz THPT</strong><span>Học Toán bằng hình ảnh</span></span>
+      </a>
+      <div class="error-code">403</div>
+      <h1 style="font-size:clamp(1.3rem,4vw,1.8rem)">Bạn không có quyền mở màn hình này</h1>
+      <p class="muted" id="role-note">Trang này chỉ dành cho vai trò khác. Hãy đăng nhập đúng tài khoản hoặc quay về trang chủ.</p>
+      <div class="callout info small" style="text-align:left;max-width:420px;margin:16px auto 0">
+        <strong>Ma trận phân quyền:</strong> Khách → xem công khai · Học sinh → học &amp; luyện ·
+        Giáo viên → soạn &amp; chấm · Quản trị viên → duyệt &amp; báo cáo.
+      </div>
+      <div class="row" style="justify-content:center;margin-top:20px">
+        <a class="btn btn-primary" href="../index.html">Về trang chủ</a>
+        <a class="btn btn-ghost" href="login.html">Đăng nhập tài khoản khác</a>
+      </div>
+    </div>
+  </main>
+  <script src="../js/api.js?v=20261228e"></script>
+  <script src="../js/main.js"></script>
+  <script>
+    window.addEventListener("mv:ready", function () {
+      var s = API.session();
+      var note = document.getElementById("role-note");
+      if (s && note) {
+        note.textContent = "Bạn đang đăng nhập với vai trò " + MV.roleLabel(s.role) + " (" + s.name + "). Vai trò này không được phép mở màn hình vừa rồi.";
+      }
+    });
+  </script>
+</body>
+</html>

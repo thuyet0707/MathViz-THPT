@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chuyên đề Toán THPT — MathViz THPT</title>
+  <meta name="description" content="Duyệt chuyên đề Toán THPT theo khối lớp 10, 11, 12; xem số bài giảng, dạng bài và mức độ khó." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="../css/responsive.css?v=20261228e" />
+</head>
+<body data-page="topics" data-title="Chuyên đề" data-crumb="Khám phá">
+  <div class="shell">
+    <aside id="app-sidebar"></aside>
+    <div class="main">
+      <header id="app-topbar"></header>
+      <main class="content">
+        <div class="page-head">
+          <div class="titles">
+            <h2>Chuyên đề Toán THPT</h2>
+            <p>Chọn chuyên đề để xem bài giảng, dạng bài và đề luyện. Lọc theo khối lớp hoặc tìm theo tên.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-ghost" href="sample-library.html">Thư viện đề mẫu</a>
+            <a class="btn btn-primary" href="register.html" id="cta-register">Đăng ký học</a>
+          </div>
+        </div>
+
+        <div class="card card-flat mb-3">
+          <div class="row" style="gap:12px">
+            <div style="flex:1;min-width:220px;position:relative">
+              <span style="position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--muted)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              </span>
+              <input class="input" id="search-input" type="search" placeholder="Tìm chuyên đề: hàm số, logarit, xác suất…" style="padding-left:36px" aria-label="Tìm chuyên đề" />
+            </div>
+            <div class="chips-scroll row tight" id="grade-filter" role="group" aria-label="Lọc theo khối lớp">
+              <button class="chip is-active" data-grade="all">Tất cả</button>
+              <button class="chip" data-grade="10">Khối 10</button>
+              <button class="chip" data-grade="11">Khối 11</button>
+              <button class="chip" data-grade="12">Khối 12</button>
+            </div>
+            <select class="select" id="sort-select" style="width:auto" aria-label="Sắp xếp">
+              <option value="order">Thứ tự mặc định</option>
+              <option value="name">Tên A → Z</option>
+              <option value="-lessonCount">Nhiều bài nhất</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="topics-host"></div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-stack" class="toast-stack"></div>
+  <script src="../js/api.js?v=20261228e"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/pages/topics.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Đăng ký tài khoản — MathViz THPT</title>
+  <meta name="description" content="Tạo tài khoản học sinh hoặc giáo viên để học và dạy Toán THPT trực quan." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="../css/responsive.css?v=20261228e" />
+</head>
+<body data-page="register">
+
+  <div class="auth-wrap">
+    <aside class="auth-side">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 4H6l7 8-7 8h12"/></svg></span>
+        <span class="brand-text"><strong>MathViz THPT</strong><span>Học Toán bằng hình ảnh</span></span>
+      </a>
+      <div class="quote">
+        <h2>Bắt đầu từ chuyên đề bạn thấy khó nhất.</h2>
+        <p class="muted small">Tài khoản mới ở trạng thái <strong>chờ duyệt</strong> — quản trị viên xác nhận rồi bạn mới đăng nhập được. Đây là luồng nghiệp vụ thật của hệ thống, không phải bước trang trí.</p>
+        <canvas class="auth-canvas" id="auth-canvas" aria-label="Đồ thị minh hoạ"></canvas>
+      </div>
+      <div class="stack small muted">
+        <span>✓ Lưu tiến độ học theo từng bài</span>
+        <span>✓ Làm đề có đồng hồ và chấm điểm tức thì</span>
+        <span>✓ Xem lại lời giải và bẫy thường gặp</span>
+      </div>
+    </aside>
+
+    <main class="auth-main">
+      <div class="auth-card">
+        <h1>Tạo tài khoản</h1>
+        <p class="sub">Điền thông tin để gửi yêu cầu đăng ký tới quản trị viên.</p>
+
+        <form id="register-form" novalidate>
+          <div class="form-row">
+            <div class="field" data-field="name">
+              <label for="name">Họ và tên</label>
+              <input class="input" id="name" name="name" type="text" placeholder="Nguyễn Văn A" autocomplete="name" />
+              <span class="error">Nhập họ tên (ít nhất 2 ký tự).</span>
+            </div>
+            <div class="field" data-field="grade">
+              <label for="grade">Khối lớp</label>
+              <select class="select" id="grade" name="grade">
+                <option value="10">Khối 10</option>
+                <option value="11">Khối 11</option>
+                <option value="12" selected>Khối 12</option>
+              </select>
+              <span class="hint">Giáo viên có thể bỏ qua mục này.</span>
+            </div>
+          </div>
+
+          <div class="field" data-field="email">
+            <label for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" placeholder="ten@mathviz.vn" autocomplete="email" />
+            <span class="error">Email chưa đúng định dạng.</span>
+          </div>
+
+          <div class="field">
+            <label>Bạn tham gia với vai trò</label>
+            <div class="row" style="gap:14px">
+              <label class="check"><input type="radio" name="role" value="student" checked /> Học sinh</label>
+              <label class="check"><input type="radio" name="role" value="teacher" /> Giáo viên</label>
+            </div>
+            <span class="hint">Tài khoản giáo viên cần quản trị viên duyệt thủ công.</span>
+          </div>
+
+          <div class="field" data-field="password">
+            <label for="password">Mật khẩu</label>
+            <input class="input" id="password" name="password" type="password" placeholder="Tối thiểu 6 ký tự" autocomplete="new-password" />
+            <div class="progress mt-1" style="height:5px"><i id="pw-bar" style="width:0%"></i></div>
+            <span class="hint" id="pw-hint">Dùng chữ và số để dễ nhớ hơn.</span>
+            <span class="error">Mật khẩu tối thiểu 6 ký tự.</span>
+          </div>
+
+          <div class="field" data-field="confirm">
+            <label for="confirm">Nhập lại mật khẩu</label>
+            <input class="input" id="confirm" name="confirm" type="password" placeholder="Nhập lại mật khẩu" autocomplete="new-password" />
+            <span class="error">Mật khẩu nhập lại chưa khớp.</span>
+          </div>
+
+          <label class="check mb-2"><input type="checkbox" id="agree" /> Tôi đồng ý dùng dữ liệu giả lập cho mục đích học tập của đồ án.</label>
+          <div id="register-alert" class="callout warn hide" role="alert"></div>
+
+          <button class="btn btn-primary btn-block btn-lg" type="submit" id="submit-btn">Gửi yêu cầu đăng ký</button>
+        </form>
+
+        <p class="small muted mt-2 mb-0">Đã có tài khoản? <a href="login.html">Đăng nhập</a></p>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast-stack" class="toast-stack"></div>
+  <script src="../js/api.js?v=20261228e"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/charts.js"></script>
+  <script src="../js/pages/auth.js"></script>
+</body>
+</html>

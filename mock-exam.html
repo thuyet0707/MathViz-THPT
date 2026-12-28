@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thi thử — MathViz THPT</title>
+  <meta name="description" content="Thi thử Toán THPT có đồng hồ đếm ngược, điều hướng câu, nộp bài và chấm điểm như thi thật." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="../css/responsive.css?v=20261228e" />
+</head>
+<body data-page="mock-exam" data-title="Thi thử" data-crumb="Học tập" data-require="student,teacher,admin">
+  <div class="shell">
+    <aside id="app-sidebar"></aside>
+    <div class="main">
+      <header id="app-topbar"></header>
+      <main class="content">
+
+        <!-- Danh sách đề -->
+        <section id="exam-list-panel">
+          <div class="page-head">
+            <div class="titles">
+              <h2>Đề thi thử</h2>
+              <p>Đồng hồ đếm ngược như thi thật, nộp bài là chấm ngay. Đề luyện không giới hạn lượt.</p>
+            </div>
+            <div class="actions">
+              <a class="btn btn-ghost" href="sample-library.html">Thư viện đề mẫu</a>
+            </div>
+          </div>
+          <div id="exam-list"></div>
+        </section>
+
+        <!-- Giới thiệu đề -->
+        <section id="exam-intro-panel" class="hide">
+          <div class="card" style="max-width:760px;margin-inline:auto">
+            <span class="badge warn" id="intro-type">Thi thử</span>
+            <h2 class="mt-1" id="intro-title">—</h2>
+            <p class="muted" id="intro-note">—</p>
+            <div class="grid grid-3 mt-2">
+              <div class="stat"><span class="label">Số câu</span><span class="value" id="intro-count">—</span></div>
+              <div class="stat"><span class="label">Thời gian</span><span class="value" id="intro-time">—</span></div>
+              <div class="stat"><span class="label">Thang điểm</span><span class="value">10</span></div>
+            </div>
+            <div class="divider"></div>
+            <h4 class="small">Phân bố độ khó</h4>
+            <div class="bar-list" id="intro-diff"></div>
+            <div class="callout warn mt-2">
+              <strong>Luật làm bài:</strong> đồng hồ chạy ngay khi bắt đầu, hết giờ hệ thống tự nộp.
+              Có thể đánh dấu câu để xem lại, đổi đáp án trước khi nộp. Câu bỏ trống tính là sai.
+            </div>
+            <div class="row mt-2">
+              <button class="btn btn-primary btn-lg" id="intro-start">Bắt đầu thi</button>
+              <button class="btn btn-ghost" id="intro-back">Chọn đề khác</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Phòng thi -->
+        <section id="exam-room" class="hide">
+          <div class="grid" style="grid-template-columns:minmax(0,1fr) 240px;align-items:start;gap:var(--gap)">
+            <div>
+              <div class="quiz-top">
+                <span class="badge plain" id="exam-label">Câu 1</span>
+                <span class="badge info plain" id="exam-name">—</span>
+                <div class="timer" id="exam-timer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>00:00</span></div>
+              </div>
+              <div id="exam-progress" class="mb-2"></div>
+              <div class="card q-card" id="exam-card"></div>
+              <div class="row between mt-2">
+                <button class="btn btn-danger btn-sm" id="exam-submit">Nộp bài</button>
+                <span class="xs muted">Đáp án chỉ hiện sau khi nộp.</span>
+              </div>
+            </div>
+
+            <aside class="card" style="position:sticky;top:calc(var(--header-h) + 12px)">
+              <div class="card-head" style="margin-bottom:8px"><h3 style="font-size:var(--fs-sm)">Bảng câu</h3></div>
+              <div class="q-nav-grid mb-2" id="exam-nav"></div>
+              <div class="xs muted mb-2">
+                <div class="row tight"><span class="q-dot is-done" style="width:14px;height:14px;display:inline-block"></span> đã làm</div>
+                <div class="row tight mt-1"><span class="q-dot is-flag" style="width:14px;height:14px;display:inline-block"></span> đánh dấu</div>
+                <div class="row tight mt-1"><span class="q-dot" style="width:14px;height:14px;display:inline-block"></span> chưa làm</div>
+              </div>
+              <button class="btn btn-ghost btn-sm btn-block" id="exam-quit">Thoát phòng thi</button>
+            </aside>
+          </div>
+        </section>
+
+        <!-- Kết quả -->
+        <section id="exam-result" class="hide">
+          <div class="card">
+            <div class="result-head">
+              <div class="score-ring" id="exam-ring"></div>
+              <div style="flex:1;min-width:220px">
+                <h2 style="margin:0 0 4px" id="exam-result-title">Kết quả bài thi</h2>
+                <p class="muted small mb-2" id="exam-result-sub">—</p>
+                <div class="row tight" id="exam-result-stats"></div>
+              </div>
+            </div>
+            <div class="divider"></div>
+            <div class="grid grid-2">
+              <div>
+                <h4 class="small">Tỉ lệ đúng theo dạng bài</h4>
+                <div class="bar-list" id="exam-bars"></div>
+              </div>
+              <div>
+                <h4 class="small">Gợi ý lộ trình ôn tập</h4>
+                <div id="exam-advice" class="stack"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card mt-2">
+            <div class="card-head"><h3>Xem lại bài làm</h3><span class="badge plain" id="exam-review-count">—</span></div>
+            <div id="exam-review"></div>
+          </div>
+
+          <div class="row mt-2">
+            <a class="btn btn-primary" href="my-progress.html">Xem tiến độ</a>
+            <button class="btn btn-ghost" id="exam-again">Thi đề khác</button>
+            <a class="btn btn-ghost" href="lesson-view.html">Về bài giảng</a>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-stack" class="toast-stack"></div>
+  <script src="../js/api.js?v=20261228e"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/charts.js"></script>
+  <script src="../js/modules/quiz.js"></script>
+  <script src="../js/pages/mock-exam.js"></script>
+</body>
+</html>

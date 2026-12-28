@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quản lý tài khoản — MathViz THPT</title>
+  <meta name="description" content="Duyệt, từ chối, khoá và phân vai trò tài khoản trong hệ thống MathViz THPT." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="../css/responsive.css?v=20261228e" />
+</head>
+<body data-page="admin-users" data-title="Quản lý tài khoản" data-crumb="Hệ thống" data-require="admin">
+  <div class="shell">
+    <aside id="app-sidebar"></aside>
+    <div class="main">
+      <header id="app-topbar"></header>
+      <main class="content">
+        <div class="page-head">
+          <div class="titles">
+            <h2>Quản lý tài khoản</h2>
+            <p>Duyệt hoặc từ chối đăng ký mới, khoá tài khoản vi phạm, đổi vai trò khi cần.</p>
+          </div>
+          <div class="actions">
+            <span class="badge warn" id="pending-badge">0 chờ duyệt</span>
+          </div>
+        </div>
+
+        <div class="grid grid-4 mb-3" id="user-kpi"></div>
+
+        <div class="card card-flat mb-3">
+          <div class="row" style="gap:12px">
+            <input class="input" id="user-search" type="search" placeholder="Tìm theo tên hoặc email…" style="flex:1;min-width:200px" />
+            <select class="select" id="filter-role" style="width:auto">
+              <option value="all">Mọi vai trò</option>
+              <option value="student">Học sinh</option>
+              <option value="teacher">Giáo viên</option>
+              <option value="admin">Quản trị viên</option>
+            </select>
+            <select class="select" id="filter-status" style="width:auto">
+              <option value="all">Mọi trạng thái</option>
+              <option value="pending">Chờ duyệt</option>
+              <option value="active">Đang hoạt động</option>
+              <option value="blocked">Đã khoá</option>
+              <option value="rejected">Bị từ chối</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>Danh sách tài khoản</h3><span class="badge info plain" id="user-count">—</span></div>
+          <div id="user-table"></div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-stack" class="toast-stack"></div>
+  <script src="../js/api.js?v=20261228e"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/pages/admin-users.js"></script>
+</body>
+</html>

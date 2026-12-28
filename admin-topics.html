@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quản lý chuyên đề — MathViz THPT</title>
+  <meta name="description" content="Tạo, sắp xếp, bật/tắt chuyên đề học tập và cấu trúc bài học trong hệ thống." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="../css/responsive.css?v=20261228e" />
+</head>
+<body data-page="admin-topics" data-title="Quản lý chuyên đề" data-crumb="Hệ thống" data-require="admin">
+  <div class="shell">
+    <aside id="app-sidebar"></aside>
+    <div class="main">
+      <header id="app-topbar"></header>
+      <main class="content">
+        <div class="page-head">
+          <div class="titles">
+            <h2>Quản lý chuyên đề</h2>
+            <p>Tạo chuyên đề, đổi thứ tự hiển thị, bật hoặc tạm ẩn khỏi trang học sinh.</p>
+          </div>
+          <div class="actions">
+            <button class="btn btn-primary" id="new-topic">+ Chuyên đề mới</button>
+          </div>
+        </div>
+
+        <div class="grid grid-4 mb-3" id="topic-kpi"></div>
+
+        <div class="card">
+          <div class="card-head"><h3>Danh sách chuyên đề</h3><span class="badge info plain" id="topic-count">—</span></div>
+          <div id="topic-table"></div>
+        </div>
+
+        <div class="callout info small mt-2">
+          Thứ tự chuyên đề ảnh hưởng trực tiếp tới trang Chuyên đề của khách và thanh chọn chuyên đề trong bài giảng.
+          Chuyên đề bị "Tạm ẩn" vẫn còn dữ liệu nhưng không hiện với học sinh.
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-stack" class="toast-stack"></div>
+  <script src="../js/api.js?v=20261228e"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/pages/admin-topics.js"></script>
+</body>
+</html>

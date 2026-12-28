@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Soạn bài giảng — MathViz THPT</title>
+  <meta name="description" content="Giáo viên soạn, sửa, phát hành bài giảng chuyên đề kèm cấu hình đồ thị." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="../css/responsive.css?v=20261228e" />
+</head>
+<body data-page="lesson-editor" data-title="Soạn bài giảng" data-crumb="Giảng dạy" data-require="teacher,admin">
+  <div class="shell">
+    <aside id="app-sidebar"></aside>
+    <div class="main">
+      <header id="app-topbar"></header>
+      <main class="content">
+        <div class="page-head">
+          <div class="titles">
+            <h2>Soạn bài giảng</h2>
+            <p>Tạo và chỉnh sửa bài giảng theo chuyên đề, cấu hình đồ thị minh hoạ, chuyển bản nháp → phát hành.</p>
+          </div>
+          <div class="actions">
+            <select class="select" id="filter-topic" style="width:auto" aria-label="Lọc chuyên đề"></select>
+            <button class="btn btn-primary" id="new-lesson">+ Bài giảng mới</button>
+          </div>
+        </div>
+
+        <div class="grid grid-4 mb-3" id="lesson-stats"></div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>Danh sách bài giảng</h3>
+            <div class="right"><input class="input" id="lesson-search" type="search" placeholder="Tìm theo tiêu đề…" style="width:min(260px,60vw)" /></div>
+          </div>
+          <div id="lesson-table"></div>
+        </div>
+
+        <div class="card mt-2">
+          <div class="card-head">
+            <h3>Xem trước bài đang chọn</h3>
+            <span class="badge plain" id="preview-badge">—</span>
+          </div>
+          <div class="grid grid-2" style="align-items:start">
+            <div class="prose" id="preview-content"><p class="small muted">Chọn một bài giảng trong bảng để xem trước.</p></div>
+            <div class="canvas-card">
+              <canvas id="preview-canvas" aria-label="Đồ thị xem trước" style="height:220px"></canvas>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-stack" class="toast-stack"></div>
+  <script src="../js/api.js?v=20261228e"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/charts.js"></script>
+  <script src="../js/pages/lesson-editor.js"></script>
+</body>
+</html>

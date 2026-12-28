@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thống kê lớp — MathViz THPT</title>
+  <meta name="description" content="Phổ điểm lớp, tỉ lệ đúng theo dạng bài và danh sách học sinh cần hỗ trợ thêm." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="../css/responsive.css?v=20261228e" />
+</head>
+<body data-page="class-stats" data-title="Thống kê lớp" data-crumb="Giảng dạy" data-require="teacher,admin">
+  <div class="shell">
+    <aside id="app-sidebar"></aside>
+    <div class="main">
+      <header id="app-topbar"></header>
+      <main class="content">
+        <div class="page-head">
+          <div class="titles">
+            <h2>Thống kê lớp</h2>
+            <p>Nhìn nhanh phổ điểm, dạng bài cả lớp yếu và học sinh cần hỗ trợ thêm.</p>
+          </div>
+          <div class="actions">
+            <select class="select" id="class-select" style="width:auto" aria-label="Chọn lớp"></select>
+            <button class="btn btn-ghost" onclick="window.print()">In báo cáo</button>
+          </div>
+        </div>
+
+        <div class="grid grid-4 mb-3" id="class-kpi"></div>
+
+        <div class="grid grid-2" style="align-items:start">
+          <div class="card">
+            <div class="card-head"><h3>Phổ điểm</h3><span class="badge plain">thang 0–10</span></div>
+            <div class="bar-list" id="score-dist"></div>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3>Dạng bài yếu nhất của lớp</h3><span class="badge warn plain" id="weak-count">—</span></div>
+            <div class="bar-list" id="dang-weak"></div>
+          </div>
+        </div>
+
+        <div class="grid grid-2 mt-2" style="align-items:start">
+          <div class="card">
+            <div class="card-head"><h3>Học sinh cần hỗ trợ</h3></div>
+            <div id="weak-students"></div>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3>Bảng điểm theo học sinh</h3></div>
+            <div id="student-table"></div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-stack" class="toast-stack"></div>
+  <script src="../js/api.js?v=20261228e"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/pages/class-stats.js"></script>
+</body>
+</html>

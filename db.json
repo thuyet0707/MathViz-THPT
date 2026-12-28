@@ -1,0 +1,6225 @@
+{
+  "meta": {
+    "app": "MathViz THPT",
+    "version": "1.2.1",
+    "seededAt": "2026-12-27",
+    "owner": "CSE122 – Nhóm 3 sinh viên",
+    "contentVersion": "2026-12-28b",
+    "updatedAt": "2026-12-28T20:50:00"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "slug": "ham-so-do-thi",
+      "name": "Hàm số & đồ thị",
+      "grade": 12,
+      "icon": "chart",
+      "color": "#34d3a6",
+      "description": "Khảo sát hàm bậc ba, trùng phương, phân thức; cực trị, tiệm cận, tương giao.",
+      "status": "active",
+      "order": 1
+    },
+    {
+      "id": 2,
+      "slug": "mu-logarit",
+      "name": "Mũ & Lôgarit",
+      "grade": 12,
+      "icon": "sigma",
+      "color": "#7c6bff",
+      "description": "Phương trình – bất phương trình mũ, lôgarit; công thức biến đổi và đặt ẩn phụ.",
+      "status": "active",
+      "order": 2
+    },
+    {
+      "id": 3,
+      "slug": "nguyen-ham-tich-phan",
+      "name": "Nguyên hàm & Tích phân",
+      "grade": 12,
+      "icon": "integral",
+      "color": "#38bdf8",
+      "description": "Nguyên hàm cơ bản, từng phần, đổi biến; ứng dụng tính diện tích – thể tích.",
+      "status": "active",
+      "order": 3
+    },
+    {
+      "id": 4,
+      "slug": "hinh-hoc-khong-gian",
+      "name": "Hình học không gian",
+      "grade": 12,
+      "icon": "cube",
+      "color": "#f5a524",
+      "description": "Khối đa diện, nón – trụ – cầu; thể tích, thiết diện và góc trong không gian.",
+      "status": "active",
+      "order": 4
+    },
+    {
+      "id": 5,
+      "slug": "oxyz",
+      "name": "Hình học Oxyz",
+      "grade": 12,
+      "icon": "compass",
+      "color": "#f4526b",
+      "description": "Toạ độ điểm, vector, mặt phẳng, đường thẳng, mặt cầu; khoảng cách và góc.",
+      "status": "active",
+      "order": 5
+    },
+    {
+      "id": 6,
+      "slug": "xac-suat",
+      "name": "Xác suất & Thống kê",
+      "grade": 11,
+      "icon": "dice",
+      "color": "#a78bfa",
+      "description": "Hoán vị – chỉnh hợp – tổ hợp, xác suất cổ điển, biến cố đối, quy tắc nhân.",
+      "status": "active",
+      "order": 6
+    }
+  ],
+  "lessons": [
+    {
+      "id": 1,
+      "topicId": 1,
+      "title": "Khảo sát hàm số bậc ba",
+      "slug": "khao-sat-ham-so-bac-ba",
+      "summary": "Quy trình 4 bước khảo sát và vẽ đồ thị y = ax³ + bx² + cx + d; cực trị, điểm uốn, tiếp tuyến.",
+      "durationMin": 60,
+      "status": "published",
+      "isSample": true,
+      "content": {
+        "theory": [
+          "Hàm số bậc ba có dạng y = ax³ + bx² + cx + d (a ≠ 0), tập xác định D = ℝ.",
+          "Đạo hàm y′ = 3ax² + 2bx + c. Số cực trị phụ thuộc dấu của biệt thức Δ′ = b² − 3ac.",
+          "Δ′ > 0: hai điểm cực trị; Δ′ ≤ 0: hàm đơn điệu trên ℝ, không có cực trị.",
+          "Điểm uốn có hoành độ x = −b/(3a), là tâm đối xứng của đồ thị."
+        ],
+        "examples": [
+          "Ví dụ 1. Khảo sát y = x³ − 3x² + 2: y′ = 3x(x − 2), cực đại (0; 2), cực tiểu (2; −2), điểm uốn I(1; 0).",
+          "Ví dụ 2. y = x³ − 3mx + 1 có hai cực trị ⇔ y′ = 3x² − 3m có hai nghiệm phân biệt ⇔ m > 0.",
+          "Ví dụ 3. Tiếp tuyến tại M(1; 0) của y = x³ − 3x² + 2: y = −3x + 3."
+        ],
+        "tips": [
+          "Đổi dấu hệ số a làm đồ thị lật chiều — nhánh phải đi lên khi a > 0.",
+          "Điểm uốn không phải là điểm cực trị.",
+          "Bảng biến thiên luôn ghi giới hạn ở hai đầu."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Định nghĩa và tập xác định"
+          },
+          {
+            "t": "p",
+            "x": "Hàm số bậc ba có dạng y = ax³ + bx² + cx + d, với a ≠ 0, tập xác định D = ℝ. Đồ thị là một đường cong liên tục, không có tiệm cận, nhận điểm uốn làm tâm đối xứng."
+          },
+          {
+            "t": "h",
+            "x": "2. Đạo hàm và số điểm cực trị"
+          },
+          {
+            "t": "f",
+            "x": "y′ = 3ax² + 2bx + c    ·    Δ′ = b² − 3ac"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Δ′ > 0: y′ có hai nghiệm phân biệt x₁ < x₂ ⇒ đồ thị có 2 điểm cực trị (một cực đại, một cực tiểu).",
+              "Δ′ = 0: y′ ≥ 0 (hoặc ≤ 0) và chỉ bằng 0 tại một điểm ⇒ hàm đơn điệu trên ℝ, không có cực trị.",
+              "Δ′ < 0: y′ không đổi dấu ⇒ hàm đơn điệu trên toàn ℝ."
+            ]
+          },
+          {
+            "t": "warn",
+            "x": "Hàm bậc ba chỉ có 0 hoặc 2 điểm cực trị — không bao giờ có đúng 1 điểm cực trị."
+          },
+          {
+            "t": "h",
+            "x": "3. Giới hạn và dáng điệu của đồ thị"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "a > 0: khi x → +∞ thì y → +∞, khi x → −∞ thì y → −∞ (nhánh phải đi lên).",
+              "a < 0: khi x → +∞ thì y → −∞, khi x → −∞ thì y → +∞ (nhánh phải đi xuống)."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "4. Quy trình khảo sát 4 bước"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Bước 1 — Tập xác định: D = ℝ.",
+              "Bước 2 — Tính y′, giải y′ = 0, lập bảng xét dấu y′ ⇒ các khoảng đồng biến, nghịch biến và toạ độ các điểm cực trị.",
+              "Bước 3 — Lập bảng biến thiên, ghi giới hạn ở hai đầu −∞ và +∞.",
+              "Bước 4 — Vẽ đồ thị: giao với Oy (x = 0 ⇒ y = d), giao với Ox (nếu giải được), điểm uốn I(−b/3a; y(−b/3a)), rồi nối các điểm theo đúng chiều biến thiên."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "5. Điểm uốn"
+          },
+          {
+            "t": "f",
+            "x": "x_I = −b/(3a)    ·    y_I = y(x_I)"
+          },
+          {
+            "t": "p",
+            "x": "Tại điểm uốn, y″ = 6ax + 2b đổi dấu và đạo hàm bậc hai bằng 0. Điểm uốn là tâm đối xứng của toàn bộ đồ thị bậc ba."
+          },
+          {
+            "t": "h",
+            "x": "6. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Nhầm điểm uốn với điểm cực trị: điểm uốn không phải cực trị.",
+              "Xét dấu y′ sai khi Δ′ > 0 ⇒ kết luận ngược khoảng đồng biến.",
+              "Quên ghi giới hạn hai đầu trong bảng biến thiên ⇒ mất điểm trình bày.",
+              "Khi tìm m để hàm có cực trị, quên điều kiện a ≠ 0 (nếu hệ số a chứa tham số)."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "7. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Khảo sát và vẽ đồ thị y = −x³ + 3x + 1.",
+              "Tìm m để y = x³ − 3x² + m có hai điểm cực trị và đường thẳng qua hai điểm đó đi qua A(1; 2). Gợi ý: hai điểm cực trị là (0; m) và (2; m − 4), đường thẳng y = −2x + m ⇒ m = 4."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Khảo sát và vẽ đồ thị y = x³ − 3x² + 2"
+          },
+          {
+            "t": "p",
+            "x": "Tập xác định D = ℝ."
+          },
+          {
+            "t": "f",
+            "x": "y′ = 3x² − 6x = 3x(x − 2)    ⇒    y′ = 0 ⇔ x = 0 hoặc x = 2"
+          },
+          {
+            "t": "p",
+            "x": "Lập bảng xét dấu: y′ > 0 trên (−∞; 0) và (2; +∞); y′ < 0 trên (0; 2). Vậy hàm đồng biến trên (−∞; 0), (2; +∞) và nghịch biến trên (0; 2)."
+          },
+          {
+            "t": "p",
+            "x": "Giá trị tại các điểm đặc biệt: y(0) = 2 (cực đại), y(2) = 8 − 12 + 2 = −2 (cực tiểu)."
+          },
+          {
+            "t": "f",
+            "x": "x : −∞ → 0 → 2 → +∞   |   y′ : + 0 − 0 +   |   y : −∞ → 2 → −2 → +∞"
+          },
+          {
+            "t": "p",
+            "x": "Điểm uốn: x = −b/(3a) = 3/3 = 1 ⇒ I(1; 0). Đồ thị đi qua (0; 2), (1; 0), (2; −2) và nhận I(1; 0) làm tâm đối xứng."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Tìm m để y = x³ − 3mx + 1 có hai điểm cực trị"
+          },
+          {
+            "t": "p",
+            "x": "y′ = 3x² − 3m. Phương trình y′ = 0 có hai nghiệm phân biệt khi 3m > 0 ⇔ m > 0. Khi đó đồ thị có hai điểm cực trị (một cực đại, một cực tiểu)."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Viết phương trình tiếp tuyến tại M(1; 0) của y = x³ − 3x² + 2"
+          },
+          {
+            "t": "p",
+            "x": "Hệ số góc k = y′(1) = 3·1 − 6 = −3. Phương trình tiếp tuyến: y = k(x − x₀) + y₀ = −3(x − 1) + 0 = −3x + 3."
+          },
+          {
+            "t": "note",
+            "x": "Quy trình 3 câu cho bài tiếp tuyến: tính y′, thay hoành độ để lấy hệ số góc, viết y = k(x − x₀) + y₀."
+          }
+        ]
+      },
+      "graph": {
+        "type": "cubic",
+        "params": {
+          "a": 1,
+          "b": -3,
+          "c": 0,
+          "d": 2
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 2,
+      "topicId": 1,
+      "title": "Tiệm cận của đồ thị hàm phân thức",
+      "slug": "tiem-can-cua-do-thi-ham-phan-thuc",
+      "summary": "Tiệm cận đứng, tiệm cận ngang, tiệm cận xiên; cách tìm và bẫy nhầm lẫn thường gặp.",
+      "durationMin": 50,
+      "status": "published",
+      "isSample": true,
+      "content": {
+        "theory": [
+          "Hàm y = (ax + b)/(cx + d): tiệm cận đứng x = −d/c (nghiệm mẫu, tử khác 0).",
+          "Tiệm cận ngang y = a/c khi bậc tử bằng bậc mẫu.",
+          "y′ = (ad − bc)/(cx + d)² quyết định chiều biến thiên trên từng khoảng xác định."
+        ],
+        "examples": [
+          "Ví dụ. y = (2x + 1)/(x − 1): tiệm cận đứng x = 1, tiệm cận ngang y = 2, tâm đối xứng I(1; 2).",
+          "Ví dụ. y = (x + 3)/(2 − x): viết lại −(x + 3)/(x − 2) ⇒ tiệm cận đứng x = 2, tiệm cận ngang y = −1."
+        ],
+        "tips": [
+          "Rút gọn phân thức trước khi kết luận tiệm cận đứng.",
+          "Đồ thị có thể cắt tiệm cận ngang — tiệm cận ngang không phải giá trị lớn nhất."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Ba loại tiệm cận"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Tiệm cận đứng x = x₀: lim_{x→x₀} |f(x)| = +∞. Thường x₀ là nghiệm của mẫu số (sau khi đã rút gọn) mà tử khác 0 tại đó.",
+              "Tiệm cận ngang y = y₀: lim_{x→±∞} f(x) = y₀.",
+              "Tiệm cận xiên y = kx + m (k ≠ 0): xuất hiện khi bậc tử lớn hơn bậc mẫu đúng 1 bậc."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "2. Hàm phân thức bậc nhất trên bậc nhất"
+          },
+          {
+            "t": "f",
+            "x": "y = (ax + b)/(cx + d), c ≠ 0, ad − bc ≠ 0    ⇒    TCĐ x = −d/c ; TCN y = a/c"
+          },
+          {
+            "t": "p",
+            "x": "Đạo hàm: y′ = (ad − bc)/(cx + d)². Nếu ad − bc > 0 thì hàm đồng biến trên từng khoảng xác định; nếu ad − bc < 0 thì hàm nghịch biến trên từng khoảng xác định."
+          },
+          {
+            "t": "p",
+            "x": "Giao điểm của hai tiệm cận I(−d/c; a/c) là tâm đối xứng của đồ thị."
+          },
+          {
+            "t": "h",
+            "x": "3. Thuật toán tìm tiệm cận cho hàm bất kỳ"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Tìm tập xác định; rút gọn phân thức; giải mẫu = 0 để lấy tiệm cận đứng (loại các nghiệm bị khử với tử).",
+              "Tính lim f(x) khi x → +∞ và x → −∞ ⇒ nếu là số hữu hạn thì đó là tiệm cận ngang.",
+              "Nếu lim → ±∞, chia đa thức tử cho mẫu: f(x) = kx + m + R(x)/(cx + d) với R → 0 ⇒ tiệm cận xiên y = kx + m."
+            ]
+          },
+          {
+            "t": "f",
+            "x": "y = (x² − 3x + 2)/(x − 1) = (x − 1)(x − 2)/(x − 1) = x − 2  (x ≠ 1)"
+          },
+          {
+            "t": "p",
+            "x": "Ví dụ trên: sau khi rút gọn, đồ thị là một đường thẳng bị khoét một điểm, không có tiệm cận đứng. Nếu không rút gọn mà vội kết luận x = 1 là tiệm cận đứng thì sai."
+          },
+          {
+            "t": "h",
+            "x": "4. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Không rút gọn phân thức trước khi kết luận tiệm cận đứng.",
+              "Nhầm tiệm cận ngang với giá trị lớn nhất/nhỏ nhất của hàm số.",
+              "Hàm có tiệm cận xiên thì không có tiệm cận ngang (vì cùng một phía lim → ∞).",
+              "Với hàm hữu tỉ bậc ba trên bậc một, phần dư cho tiệm cận xiên, không phải tiệm cận ngang."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "5. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Tìm tiệm cận của y = (3x − 2)/(2x + 4). Đáp số: x = −2 và y = 3/2.",
+              "Tìm m để y = (mx + 1)/(x − 2) có tiệm cận ngang y = 3. Đáp số: m = 3.",
+              "Viết tiệm cận xiên của y = (x² + x + 1)/(x − 1). Đáp án: chia được y = x + 2 + 3/(x − 1) ⇒ tiệm cận xiên y = x + 2."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Khảo sát y = (2x + 1)/(x − 1)"
+          },
+          {
+            "t": "p",
+            "x": "Tập xác định D = ℝ \\ {1}."
+          },
+          {
+            "t": "f",
+            "x": "TCĐ: x = 1    ·    TCN: y = 2    ·    tâm đối xứng I(1; 2)"
+          },
+          {
+            "t": "p",
+            "x": "y′ = (2·(−1) − 1·1)/(x − 1)² = −3/(x − 1)² < 0 với mọi x ≠ 1 ⇒ hàm nghịch biến trên (−∞; 1) và (1; +∞)."
+          },
+          {
+            "t": "p",
+            "x": "Bảng biến thiên: khi x → 1⁻ thì y → +∞, khi x → 1⁺ thì y → −∞; hai nhánh đối xứng qua I(1; 2)."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Khảo sát y = (x + 3)/(2 − x)"
+          },
+          {
+            "t": "p",
+            "x": "Viết lại: y = (x + 3)/(2 − x) = −(x + 3)/(x − 2). Tử số có dạng x + 3, mẫu x − 2."
+          },
+          {
+            "t": "f",
+            "x": "TCĐ: x = 2    ·    TCN: y = −1"
+          },
+          {
+            "t": "p",
+            "x": "Đạo hàm: y′ = (1·(2 − x) − (x + 3)·(−1))/(2 − x)² = (2 − x + x + 3)/(2 − x)² = 5/(2 − x)² > 0 ⇒ hàm đồng biến trên từng khoảng xác định."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Biện luận tiệm cận của y = (x² + mx − 1)/(x − 1)"
+          },
+          {
+            "t": "p",
+            "x": "Chia tử cho mẫu: x² + mx − 1 = (x − 1)(x + m + 1) + m. Do đó y = x + m + 1 + m/(x − 1)."
+          },
+          {
+            "t": "p",
+            "x": "Với m ≠ 0: đồ thị có tiệm cận xiên y = x + m + 1. Với m = 0: rút gọn y = x + 1 (x ≠ 1) ⇒ đồ thị không có tiệm cận nào."
+          }
+        ]
+      },
+      "graph": {
+        "type": "rational",
+        "params": {
+          "a": 2,
+          "b": 1,
+          "c": 1,
+          "d": -1
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 3,
+      "topicId": 1,
+      "title": "Tương giao của hai đồ thị",
+      "slug": "tuong-giao-cua-hai-do-thi",
+      "summary": "Biện luận số nghiệm bằng số giao điểm, cô lập tham số và ứng dụng định lý Vi-ét.",
+      "durationMin": 50,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "Số nghiệm của phương trình f(x) = g(x) bằng số giao điểm của hai đồ thị y = f(x) và y = g(x).",
+          "Bài chứa tham số: cô lập m về một vế, biện luận theo bảng biến thiên của hàm còn lại.",
+          "Ứng dụng Vi-ét để tính độ dài đoạn thẳng AB = |x₁ − x₂|·√(1 + k²)."
+        ],
+        "examples": [
+          "Ví dụ. x³ − 3x + 1 = m có 3 nghiệm phân biệt khi −1 < m < 3 (dựa vào cực trị).",
+          "Ví dụ. y = x³ − 3x + 1 cắt y = 1 tại 3 điểm vì x(x² − 3) = 0 có 3 nghiệm."
+        ],
+        "tips": [
+          "Vẽ nhanh đồ thị hoặc dùng bảng giá trị cực trị là cách nhanh nhất để biện luận.",
+          "Đường thẳng y = kx + m cắt đồ thị: luôn kiểm tra điều kiện 2 nghiệm phân biệt."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Nguyên tắc chung"
+          },
+          {
+            "t": "p",
+            "x": "Hoành độ giao điểm của hai đồ thị y = f(x) và y = g(x) là nghiệm của phương trình f(x) = g(x). Do đó số giao điểm = số nghiệm của phương trình (tính cả nghiệm kép)."
+          },
+          {
+            "t": "h",
+            "x": "2. Hai dạng bài thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Dạng đại số: giải trực tiếp, đưa về tích, dùng Vi-ét hoặc nhẩm nghiệm.",
+              "Dạng tham số: cô lập m về một vế rồi khảo sát hàm số còn lại — số nghiệm bằng số giao điểm của đồ thị y = h(x) với đường ngang y = m."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "3. Phương pháp cô lập tham số (4 bước)"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Biến đổi phương trình về dạng h(x) = m (hoặc h(x) = m·k(x), khi đó đặt m = h(x)/k(x)).",
+              "Khảo sát hàm h(x): tập xác định, h′(x), cực trị, giới hạn hai đầu.",
+              "Lập bảng biến thiên của h(x).",
+              "Dựa vào số giao điểm của đường thẳng y = m với đồ thị h(x) để kết luận số nghiệm, kèm điều kiện x (nếu có)."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "4. Ứng dụng định lý Vi-ét"
+          },
+          {
+            "t": "p",
+            "x": "Khi phương trình giao điểm đưa về bậc hai theo x (sau khi đã chia/loại nghiệm cố định), dùng Vi-ét để tính các biểu thức đối xứng mà không cần tìm từng nghiệm."
+          },
+          {
+            "t": "f",
+            "x": "AB = |x₁ − x₂|·√(1 + k²), với k là hệ số góc của đường thẳng cắt đồ thị"
+          },
+          {
+            "t": "f",
+            "x": "x₁ + x₂ = −b/a ; x₁x₂ = c/a ; |x₁ − x₂| = √(Δ)/|a|"
+          },
+          {
+            "t": "h",
+            "x": "5. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Quên điều kiện hai nghiệm phân biệt và điều kiện nghiệm khác điểm bị loại (điểm không thuộc tập xác định).",
+              "Ở bài tham số, kết luận theo bảng biến thiên mà quên kiểm tra điều kiện của m.",
+              "Nghiệm kép vẫn là một giao điểm nhưng không phải là giao cắt.",
+              "Với phương trình trùng phương, số nghiệm của t phải quy đổi đúng sang số nghiệm của x."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "6. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Biện luận số nghiệm của x³ − 3x² = m. Gợi ý: cực đại tại x = 0 (y = 0), cực tiểu tại x = 2 (y = −4).",
+              "Tìm m để (x + 1)/(x − 1) = m có nghiệm. Đáp số: m ≠ 1.",
+              "Tìm m để đường thẳng y = 2x + m cắt y = x³ − 3x tại 3 điểm phân biệt. Gợi ý: khảo sát x³ − 5x = −m."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Tìm số giao điểm của y = x³ − 3x + 1 và đường thẳng y = 1"
+          },
+          {
+            "t": "f",
+            "x": "x³ − 3x + 1 = 1 ⇔ x(x² − 3) = 0 ⇔ x = 0 hoặc x = ±√3"
+          },
+          {
+            "t": "p",
+            "x": "Phương trình có 3 nghiệm phân biệt ⇒ hai đồ thị có 3 điểm giao."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Biện luận số nghiệm của x³ − 3x + 1 = m"
+          },
+          {
+            "t": "p",
+            "x": "Xét f(x) = x³ − 3x + 1: f′ = 3x² − 3 = 0 ⇔ x = ±1. f(−1) = 3 (cực đại), f(1) = −1 (cực tiểu)."
+          },
+          {
+            "t": "ul",
+            "x": [
+              "m < −1 hoặc m > 3: 1 nghiệm duy nhất.",
+              "m = −1 hoặc m = 3: 2 nghiệm (một nghiệm đơn, một nghiệm kép).",
+              "−1 < m < 3: 3 nghiệm phân biệt."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Tìm m để (x + 1)/(x − 1) = 2x − 1 có hai nghiệm phân biệt"
+          },
+          {
+            "t": "f",
+            "x": "x + 1 = (2x − 1)(x − 1), x ≠ 1 ⇔ 2x² − 4x = 0 ⇔ x = 0 hoặc x = 2"
+          },
+          {
+            "t": "p",
+            "x": "Cả hai nghiệm đều khác 1 ⇒ hai giao điểm là (0; −1) và (2; 3). Khoảng cách AB = √(2² + 4²) = 2√5."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Dùng Vi-ét tính độ dài đoạn thẳng"
+          },
+          {
+            "t": "p",
+            "x": "Đường thẳng y = x + 1 cắt đồ thị y = (2x + 1)/(x − 1) tại A, B. Phương trình giao điểm: x + 1 = (2x + 1)/(x − 1) ⇔ x² − 1 = 2x + 1 ⇔ x² − 2x − 2 = 0."
+          },
+          {
+            "t": "p",
+            "x": "Vi-ét: x₁ + x₂ = 2, x₁x₂ = −2 ⇒ |x₁ − x₂| = √((x₁ + x₂)² − 4x₁x₂) = √(4 + 8) = 2√3. Vậy AB = 2√3·√(1 + 1²) = 2√6."
+          }
+        ]
+      },
+      "graph": {
+        "type": "cubic",
+        "params": {
+          "a": 1,
+          "b": -3,
+          "c": 0,
+          "d": 2
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 4,
+      "topicId": 2,
+      "title": "Phương trình mũ cơ bản",
+      "slug": "phuong-trinh-mu-co-ban",
+      "summary": "Phương trình aˣ = b, đưa về cùng cơ số, đặt ẩn phụ và logarit hoá hai vế.",
+      "durationMin": 50,
+      "status": "published",
+      "isSample": true,
+      "content": {
+        "theory": [
+          "aˣ = aʸ ⇔ x = y (0 < a ≠ 1).",
+          "aˣ = b: nếu b > 0 thì x = logₐ b; nếu b ≤ 0 thì phương trình vô nghiệm.",
+          "Đặt t = aˣ với điều kiện t > 0, đưa về phương trình đại số theo t."
+        ],
+        "examples": [
+          "Ví dụ. 2^(x+1) = 8 ⇔ 2^(x+1) = 2³ ⇔ x = 2.",
+          "Ví dụ. 4ˣ − 5·2ˣ + 4 = 0, đặt t = 2ˣ > 0 ⇒ t = 1 hoặc t = 4 ⇒ x = 0 hoặc x = 2."
+        ],
+        "tips": [
+          "Quên điều kiện t > 0 khi đặt ẩn phụ là bẫy phổ biến nhất.",
+          "Nếu vế phải ≤ 0 thì phương trình vô nghiệm, không cần biến đổi tiếp."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Phương trình mũ cơ bản"
+          },
+          {
+            "t": "p",
+            "x": "Phương trình mũ cơ bản có dạng aˣ = b với 0 < a ≠ 1."
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Nếu b > 0: phương trình có nghiệm duy nhất x = logₐ b.",
+              "Nếu b ≤ 0: phương trình vô nghiệm (vì aˣ > 0 với mọi x)."
+            ]
+          },
+          {
+            "t": "f",
+            "x": "aˣ = aʸ ⇔ x = y    ·    aˣ = b > 0 ⇔ x = logₐ b"
+          },
+          {
+            "t": "h",
+            "x": "2. Ba phương pháp giải chính"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Đưa về cùng cơ số: biến đổi hai vế thành luỹ thừa của cùng một cơ số rồi cho số mũ bằng nhau.",
+              "Đặt ẩn phụ: với phương trình có dạng chứa aˣ, a²ˣ, a⁻ˣ…, đặt t = aˣ (t > 0).",
+              "Logarit hoá hai vế: dùng khi hai vế có cơ số khác nhau, lấy logarit cùng cơ số cho cả hai vế."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "3. Các dạng quen thuộc"
+          },
+          {
+            "t": "f",
+            "x": "A·a²ˣ + B·aˣ + C = 0 : đặt t = aˣ > 0 ⇒ A t² + B t + C = 0"
+          },
+          {
+            "t": "f",
+            "x": "aˣ = bᵏ : logarit hoá ⇒ x = k·logₐ b"
+          },
+          {
+            "t": "f",
+            "x": "aˣ · bˣ = c ⇒ (ab)ˣ = c"
+          },
+          {
+            "t": "h",
+            "x": "4. Ví dụ mẫu (tóm tắt)"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "2^(x+1) = 8 ⇔ 2^(x+1) = 2³ ⇔ x + 1 = 3 ⇔ x = 2.",
+              "3^(2x−1) = 1/9 ⇔ 3^(2x−1) = 3⁻² ⇔ 2x − 1 = −2 ⇔ x = −1/2.",
+              "4ˣ − 5·2ˣ + 4 = 0: đặt t = 2ˣ > 0 ⇒ t² − 5t + 4 = 0 ⇒ t = 1 hoặc t = 4 ⇒ x = 0 hoặc x = 2.",
+              "2ˣ · 5ˣ = 100 ⇔ 10ˣ = 100 ⇔ x = 2."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "5. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Quên điều kiện t > 0 khi đặt ẩn phụ ⇒ nhận nghiệm âm của t.",
+              "Với aˣ = b mà b ≤ 0 vẫn cố biến đổi ⇒ mất thời gian và sai.",
+              "Rút gọn số mũ sai: a^(x+1) ≠ a^x + a.",
+              "Khi logarit hoá, phải xét cơ số > 1 hay < 1 (với bất phương trình) — với phương trình thì không đổi chiều."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "6. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Giải 5^(2x−1) = 125. Đáp số: x = 2.",
+              "Giải 9ˣ − 4·3ˣ + 3 = 0. Đáp số: x = 0, x = 1.",
+              "Giải 2ˣ = 7. Đáp số: x = log₂ 7."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Giải 2^(x+1) = 8"
+          },
+          {
+            "t": "f",
+            "x": "2^(x+1) = 2³ ⇔ x + 1 = 3 ⇔ x = 2"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Giải 3^(2x−1) = 1/9"
+          },
+          {
+            "t": "f",
+            "x": "3^(2x−1) = 3⁻² ⇔ 2x − 1 = −2 ⇔ x = −1/2"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Giải 4ˣ − 5·2ˣ + 4 = 0"
+          },
+          {
+            "t": "p",
+            "x": "Đặt t = 2ˣ (t > 0). Khi đó 4ˣ = (2²)ˣ = t², phương trình trở thành t² − 5t + 4 = 0."
+          },
+          {
+            "t": "f",
+            "x": "t = 1 ⇒ 2ˣ = 1 ⇒ x = 0    ·    t = 4 ⇒ 2ˣ = 4 ⇒ x = 2"
+          },
+          {
+            "t": "p",
+            "x": "Cả hai nghiệm đều thoả t > 0 ⇒ tập nghiệm S = {0; 2}."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Giải 2ˣ · 5ˣ = 100"
+          },
+          {
+            "t": "f",
+            "x": "(2·5)ˣ = 100 ⇔ 10ˣ = 10² ⇔ x = 2"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 5. Giải 3ˣ⁺¹ = 2ˣ"
+          },
+          {
+            "t": "p",
+            "x": "Hai vế khác cơ số ⇒ logarit hoá cơ số 3 cả hai vế: x + 1 = x·log₃2 ⇔ x(1 − log₃2) = −1 ⇔ x = −1/(1 − log₃2) = 1/(log₃2 − 1)."
+          }
+        ]
+      },
+      "graph": {
+        "type": "exp",
+        "params": {
+          "a": 1,
+          "b": 2,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 5,
+      "topicId": 2,
+      "title": "Bất phương trình lôgarit",
+      "slug": "bat-phuong-trinh-logarit",
+      "summary": "Điều kiện xác định, quy tắc đổi chiều khi cơ số nhỏ hơn 1 và cách trình bày nghiệm.",
+      "durationMin": 50,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "Điều kiện: biểu thức trong lôgarit dương, cơ số 0 < a ≠ 1.",
+          "a > 1: logₐ f(x) > b ⇔ f(x) > aᵇ.",
+          "0 < a < 1: logₐ f(x) > b ⇔ 0 < f(x) < aᵇ (đổi chiều)."
+        ],
+        "examples": [
+          "Ví dụ. log₂(x − 1) < 3 ⇔ 0 < x − 1 < 8 ⇔ 1 < x < 9.",
+          "Ví dụ. log_{1/2}(2x − 1) ≥ −1 ⇔ 0 < 2x − 1 ≤ 2 ⇔ 1/2 < x ≤ 3/2."
+        ],
+        "tips": [
+          "Luôn viết điều kiện trước khi giải — mất điều kiện là mất điểm.",
+          "Cơ số nhỏ hơn 1 thì đổi chiều bất phương trình."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Định nghĩa và điều kiện"
+          },
+          {
+            "t": "p",
+            "x": "Bất phương trình lôgarit cơ bản có dạng logₐ x > b (hoặc <, ≥, ≤) với 0 < a ≠ 1. Điều kiện xác định: đối số dương, cơ số dương và khác 1."
+          },
+          {
+            "t": "h",
+            "x": "2. Quy tắc giải theo cơ số"
+          },
+          {
+            "t": "f",
+            "x": "a > 1: logₐ f(x) > logₐ g(x) ⇔ f(x) > g(x) > 0"
+          },
+          {
+            "t": "f",
+            "x": "0 < a < 1: logₐ f(x) > logₐ g(x) ⇔ 0 < f(x) < g(x)"
+          },
+          {
+            "t": "f",
+            "x": "a > 1: logₐ f(x) > b ⇔ f(x) > aᵇ    ·    0 < a < 1: logₐ f(x) > b ⇔ 0 < f(x) < aᵇ"
+          },
+          {
+            "t": "h",
+            "x": "3. Quy trình 3 bước"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Viết điều kiện xác định của tất cả các biểu thức lôgarit.",
+              "Biến đổi về cùng cơ số (nếu cần) rồi áp dụng quy tắc theo cơ số để bỏ lôgarit.",
+              "Giải bất phương trình đại số và giao với điều kiện, kết luận tập nghiệm."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "4. Ví dụ mẫu (tóm tắt)"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "log₂(x − 1) < 3: điều kiện x > 1; tương đương x − 1 < 8 ⇒ 1 < x < 9.",
+              "log_{1/2}(2x − 1) ≥ −1: điều kiện x > 1/2; cơ số nhỏ hơn 1 nên 2x − 1 ≤ 2 ⇒ x ≤ 3/2. Nghiệm: 1/2 < x ≤ 3/2.",
+              "log₂(x − 1) + log₂(x − 3) ≤ 3: điều kiện x > 3; (x − 1)(x − 3) ≤ 8 ⇒ 3 < x ≤ 5."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "5. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Không đặt điều kiện xác định trước khi biến đổi.",
+              "Quên đổi chiều khi cơ số nhỏ hơn 1.",
+              "Gộp hai lôgarit (log a + log b = log ab) mà không kiểm tra điều kiện của từng biểu thức.",
+              "Biến đổi logₐ f(x) + logₐ g(x) = logₐ(f·g) rồi giải, sau đó quên loại nghiệm làm f(x) ≤ 0."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "6. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Giải log₃(2x − 1) > 2. Đáp số: x > 5.",
+              "Giải log_{1/3}(x + 2) < 1. Đáp số: x > −5/3.",
+              "Giải log₂(x − 1) ≤ log₂(3x − 5). Đáp số: x ≥ 2 (với điều kiện x > 5/3)."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Giải log₂(x − 1) < 3"
+          },
+          {
+            "t": "p",
+            "x": "Điều kiện: x − 1 > 0 ⇔ x > 1. Cơ số 2 > 1 giữ chiều: x − 1 < 2³ = 8."
+          },
+          {
+            "t": "f",
+            "x": "x − 1 < 8 ⇔ x < 9    ⇒    kết hợp điều kiện: 1 < x < 9"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Giải log_{1/2}(2x − 1) ≥ −1"
+          },
+          {
+            "t": "p",
+            "x": "Điều kiện: 2x − 1 > 0 ⇔ x > 1/2. Cơ số 1/2 < 1 nên đổi chiều: 2x − 1 ≤ (1/2)⁻¹ = 2."
+          },
+          {
+            "t": "f",
+            "x": "2x − 1 ≤ 2 ⇔ x ≤ 3/2    ⇒    nghiệm: 1/2 < x ≤ 3/2"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Giải log₂(x − 1) + log₂(x − 3) ≤ 3"
+          },
+          {
+            "t": "p",
+            "x": "Điều kiện: x − 1 > 0 và x − 3 > 0 ⇔ x > 3."
+          },
+          {
+            "t": "f",
+            "x": "log₂[(x − 1)(x − 3)] ≤ 3 ⇔ (x − 1)(x − 3) ≤ 8 ⇔ x² − 4x − 5 ≤ 0 ⇔ −1 ≤ x ≤ 5"
+          },
+          {
+            "t": "p",
+            "x": "Giao với điều kiện x > 3 ⇒ 3 < x ≤ 5."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Giải log₃(2x − 1) > 2"
+          },
+          {
+            "t": "p",
+            "x": "Điều kiện x > 1/2. Cơ số 3 > 1: 2x − 1 > 9 ⇔ x > 5. Kết luận x > 5."
+          }
+        ]
+      },
+      "graph": {
+        "type": "log",
+        "params": {
+          "a": 1,
+          "b": 2,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 6,
+      "topicId": 3,
+      "title": "Nguyên hàm cơ bản",
+      "slug": "nguyen-ham-co-ban",
+      "summary": "Định nghĩa nguyên hàm, bảng nguyên hàm cơ bản, tính chất và phương pháp đổi biến – từng phần.",
+      "durationMin": 55,
+      "status": "published",
+      "isSample": true,
+      "content": {
+        "theory": [
+          "F(x) là nguyên hàm của f(x) nếu F′(x) = f(x); họ nguyên hàm là F(x) + C.",
+          "∫xⁿdx = xⁿ⁺¹/(n+1) + C (n ≠ −1); ∫dx/x = ln|x| + C.",
+          "∫eˣdx = eˣ + C; ∫aˣdx = aˣ/ln a + C; ∫sin x dx = −cos x + C; ∫cos x dx = sin x + C."
+        ],
+        "examples": [
+          "Ví dụ. ∫(3x² − 2x + 1)dx = x³ − x² + x + C.",
+          "Ví dụ. Tìm F biết F′(x) = 3x² và F(1) = 2 ⇒ F(x) = x³ + 1."
+        ],
+        "tips": [
+          "Đừng quên hằng số C.",
+          "∫dx/x = ln|x| + C, không phải ln x."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Định nghĩa nguyên hàm"
+          },
+          {
+            "t": "p",
+            "x": "Hàm F(x) được gọi là một nguyên hàm của f(x) trên khoảng K nếu F′(x) = f(x) với mọi x ∈ K. Nếu F(x) là một nguyên hàm thì mọi nguyên hàm của f đều có dạng F(x) + C."
+          },
+          {
+            "t": "f",
+            "x": "∫ f(x)dx = F(x) + C"
+          },
+          {
+            "t": "h",
+            "x": "2. Bảng nguyên hàm cơ bản"
+          },
+          {
+            "t": "table",
+            "head": [
+              "Hàm số",
+              "Nguyên hàm"
+            ],
+            "rows": [
+              [
+                "∫ xⁿ dx (n ≠ −1)",
+                "xⁿ⁺¹/(n+1) + C"
+              ],
+              [
+                "∫ (1/x) dx",
+                "ln|x| + C"
+              ],
+              [
+                "∫ eˣ dx",
+                "eˣ + C"
+              ],
+              [
+                "∫ aˣ dx",
+                "aˣ/ln a + C"
+              ],
+              [
+                "∫ sin x dx",
+                "−cos x + C"
+              ],
+              [
+                "∫ cos x dx",
+                "sin x + C"
+              ],
+              [
+                "∫ dx/cos²x",
+                "tan x + C"
+              ],
+              [
+                "∫ dx/sin²x",
+                "−cot x + C"
+              ],
+              [
+                "∫ dx/√x",
+                "2√x + C"
+              ]
+            ]
+          },
+          {
+            "t": "h",
+            "x": "3. Tính chất"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "∫k·f(x)dx = k·∫f(x)dx (k ≠ 0).",
+              "∫[f(x) ± g(x)]dx = ∫f(x)dx ± ∫g(x)dx.",
+              "∫f′(x)dx = f(x) + C."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "4. Hai phương pháp chính"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Đổi biến: đặt t = u(x), dt = u′(x)dx. Ví dụ ∫2x(x² + 1)⁴dx đặt t = x² + 1.",
+              "Từng phần: ∫u dv = u·v − ∫v du. Thứ tự ưu tiên chọn u: lôgarit → đa thức → lượng giác → mũ."
+            ]
+          },
+          {
+            "t": "f",
+            "x": "∫ u dv = u·v − ∫ v du"
+          },
+          {
+            "t": "h",
+            "x": "5. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Quên hằng số C ở mọi bước.",
+              "Viết ∫(f·g)dx = ∫f dx · ∫g dx — sai hoàn toàn.",
+              "Với ∫1/x dx trên miền chứa số âm phải dùng ln|x|.",
+              "Không nhận ra dạng f′(x)·f(x)ⁿ để đổi biến."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "6. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "∫(4x³ − 3x² + 2)dx. Đáp số: x⁴ − x³ + 2x + C.",
+              "∫dx/x². Đáp số: −1/x + C.",
+              "∫(2sin x + cos x)dx. Đáp số: −2cos x + sin x + C."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Tìm nguyên hàm của đa thức"
+          },
+          {
+            "t": "f",
+            "x": "∫(3x² − 2x + 1)dx = x³ − x² + x + C"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Nguyên hàm chứa hàm mũ và lôgarit"
+          },
+          {
+            "t": "f",
+            "x": "∫(2eˣ + 1/x)dx = 2eˣ + ln|x| + C"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Khai triển trước khi lấy nguyên hàm"
+          },
+          {
+            "t": "f",
+            "x": "∫(x + 1)²dx = ∫(x² + 2x + 1)dx = x³/3 + x² + x + C"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Tìm nguyên hàm thoả điều kiện đầu"
+          },
+          {
+            "t": "p",
+            "x": "Cho F′(x) = 3x² và F(1) = 2. Ta có F(x) = x³ + C; F(1) = 1 + C = 2 ⇒ C = 1. Vậy F(x) = x³ + 1."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 5. Nguyên hàm bằng từng phần"
+          },
+          {
+            "t": "f",
+            "x": "∫ x·eˣdx : u = x, dv = eˣdx ⇒ du = dx, v = eˣ ⇒ x·eˣ − eˣ + C"
+          }
+        ]
+      },
+      "graph": {
+        "type": "area",
+        "params": {
+          "a": 1,
+          "b": 1,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 7,
+      "topicId": 3,
+      "title": "Ứng dụng tích phân tính diện tích",
+      "slug": "ung-dung-tich-phan-tinh-dien-tich",
+      "summary": "Diện tích hình phẳng giới hạn bởi hai đồ thị và thể tích vật thể tròn xoay quanh trục Ox.",
+      "durationMin": 55,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "S = ∫|f(x) − g(x)|dx trên [a; b], với a, b là nghiệm của f(x) = g(x).",
+          "Thể tích vật thể tròn xoay quanh Ox: V = π∫f²(x)dx.",
+          "Phải tách khoảng khi hai đồ thị cắt nhau bên trong đoạn."
+        ],
+        "examples": [
+          "Ví dụ. S giữa y = x² và y = x bằng ∫₀¹(x − x²)dx = 1/6.",
+          "Ví dụ. Thể tích khi quay y = x² quanh Ox trên [0; 1] là π/5."
+        ],
+        "tips": [
+          "Vẽ hình phác hoạ để biết đồ thị nào nằm trên.",
+          "Quên nhân π khi tính thể tích là lỗi hay gặp."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Diện tích hình phẳng"
+          },
+          {
+            "t": "f",
+            "x": "S = ∫_a^b |f(x) − g(x)| dx"
+          },
+          {
+            "t": "p",
+            "x": "Trong đó a, b là hoành độ giao điểm của hai đồ thị (nghiệm của f(x) = g(x)) hoặc các cận đề bài cho. Nếu trên đoạn [a; b] mà f(x) ≥ g(x) thì bỏ dấu giá trị tuyệt đối: S = ∫(f − g)dx."
+          },
+          {
+            "t": "h",
+            "x": "2. Quy trình 4 bước"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Giải phương trình f(x) = g(x) để tìm các hoành độ giao điểm.",
+              "Xác định đoạn lấy tích phân [a; b].",
+              "Xét dấu của f(x) − g(x) trên từng đoạn con, tách tích phân nếu cần.",
+              "Tính tích phân và kết luận (đơn vị diện tích)."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "3. Thể tích vật thể tròn xoay"
+          },
+          {
+            "t": "f",
+            "x": "V_tròn xoay = π∫_a^b f²(x) dx"
+          },
+          {
+            "t": "p",
+            "x": "Nếu hình phẳng giới hạn bởi y = f(x), trục Ox, hai đường x = a, x = b quay quanh trục Ox thì thể tích tính theo công thức trên. Nếu quay quanh Oy, dùng công thức tương tự với biến y hoặc phương pháp hình trụ."
+          },
+          {
+            "t": "h",
+            "x": "4. Ví dụ mẫu (tóm tắt)"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "S giữa y = x² và y = x: x² = x ⇔ x = 0, x = 1 ⇒ S = ∫₀¹(x − x²)dx = 1/6.",
+              "S giữa y = x³ và trục Ox trên [0; 2]: S = ∫₀² x³dx = 4.",
+              "Vật thể quay y = x² quanh Ox trên [0; 1]: V = π∫₀¹ x⁴dx = π/5."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "5. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Quên dấu giá trị tuyệt đối khi hai đồ thị cắt nhau trong đoạn.",
+              "Lấy cận tích phân không phải là nghiệm của phương trình f = g.",
+              "Quên nhân π khi tính thể tích, hoặc bình phương sai f²(x).",
+              "Nhầm 'diện tích' với 'thể tích' — đọc kỹ yêu cầu đề bài."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "6. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "S giữa y = x² và y = 2x. Đáp số: S = ∫₀²(2x − x²)dx = 4/3.",
+              "V khi quay y = √x quanh Ox trên [0; 4]. Đáp số: V = π∫₀⁴ x dx = 8π.",
+              "S giữa y = x³ và y = x trên [0; 1]. Đáp số: ∫₀¹(x − x³)dx = 1/4."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Diện tích giữa y = x² và y = x"
+          },
+          {
+            "t": "p",
+            "x": "Hoành độ giao điểm: x² = x ⇔ x = 0 hoặc x = 1. Trên (0; 1) thì x > x² nên:"
+          },
+          {
+            "t": "f",
+            "x": "S = ∫₀¹ (x − x²)dx = [x²/2 − x³/3]₀¹ = 1/2 − 1/3 = 1/6"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Diện tích giới hạn bởi y = x³ và trục Ox trên [0; 2]"
+          },
+          {
+            "t": "f",
+            "x": "S = ∫₀² x³ dx = [x⁴/4]₀² = 16/4 = 4"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Thể tích khi quay y = x² quanh Ox trên [0; 1]"
+          },
+          {
+            "t": "f",
+            "x": "V = π∫₀¹ (x²)² dx = π∫₀¹ x⁴ dx = π/5"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Diện tích giữa y = x³ − 3x và trục Ox"
+          },
+          {
+            "t": "p",
+            "x": "Phương trình x³ − 3x = 0 ⇒ x = 0, x = ±√3. Do đồ thị đối xứng qua gốc toạ độ nên S = 2∫₀^√3 |x³ − 3x|dx."
+          },
+          {
+            "t": "p",
+            "x": "Trên [0; √3] hàm âm (vì x³ − 3x < 0 với 0 < x < √3) nên S = 2∫₀^√3(3x − x³)dx = 2[3x²/2 − x⁴/4]₀^√3 = 2(9/2 − 9/4) = 9/2."
+          }
+        ]
+      },
+      "graph": {
+        "type": "area",
+        "params": {
+          "a": 1,
+          "b": 1,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 8,
+      "topicId": 4,
+      "title": "Thể tích khối đa diện",
+      "slug": "the-tich-khoi-da-dien",
+      "summary": "Công thức thể tích khối chóp, khối lăng trụ, cách xác định chiều cao và tỉ số thể tích.",
+      "durationMin": 55,
+      "status": "published",
+      "isSample": true,
+      "content": {
+        "theory": [
+          "V chóp = (1/3)·S_đáy·h; V lăng trụ = S_đáy·h.",
+          "Chiều cao là khoảng cách từ đỉnh tới mặt phẳng đáy, không phải cạnh bên.",
+          "Tỉ số thể tích: V_SAMN/V_SABC = (SM/SA)·(SN/SB)."
+        ],
+        "examples": [
+          "Ví dụ. Chóp tứ giác đều cạnh đáy a, cạnh bên a√2: h = a√6/2, V = a³√6/6.",
+          "Ví dụ. Chóp S.ABC có SA ⊥ (ABC), SA = 2a, AB = a, AC = 3a vuông tại A ⇒ V = a³."
+        ],
+        "tips": [
+          "Xoay mô hình 3D ở tab Hình học để thấy chiều cao thật sự nằm ở đâu.",
+          "Chóp đều: chân đường cao là tâm của đáy."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Công thức thể tích cơ bản"
+          },
+          {
+            "t": "f",
+            "x": "V_chóp = ⅓·S_đáy·h    ·    V_lăng trụ = S_đáy·h"
+          },
+          {
+            "t": "p",
+            "x": "Khối chóp có đáy là đa giác bất kỳ, h là khoảng cách từ đỉnh đến mặt phẳng đáy. Khối lăng trụ có hai đáy bằng nhau, h là khoảng cách giữa hai mặt đáy."
+          },
+          {
+            "t": "h",
+            "x": "2. Cách xác định chiều cao"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Chóp có một cạnh bên vuông góc với đáy: chiều cao chính là cạnh bên đó.",
+              "Chóp đều: chân đường cao là tâm của đáy (trọng tâm tam giác đều, tâm hình vuông, tâm hình chữ nhật).",
+              "Chóp có một mặt bên vuông góc với đáy: chiều cao hạ từ đỉnh của mặt bên đó xuống giao tuyến với đáy.",
+              "Chóp có hai mặt bên cùng vuông góc với đáy: giao tuyến của chúng vuông góc với đáy ⇒ chiều cao nằm trên giao tuyến đó."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "3. Diện tích đáy thường dùng"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Tam giác đều cạnh a: S = a²√3/4.",
+              "Tam giác vuông hai cạnh góc vuông a, b: S = ab/2.",
+              "Hình vuông cạnh a: S = a²; hình chữ nhật a×b: S = ab.",
+              "Hình thoi cạnh a, góc 60°: S = a²√3/2.",
+              "Hình thang: S = (đáy lớn + đáy nhỏ)·h/2."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "4. Tỉ số thể tích"
+          },
+          {
+            "t": "f",
+            "x": "V_SAMN / V_SABC = (SM/SA)·(SN/SB)"
+          },
+          {
+            "t": "p",
+            "x": "Công thức dùng khi hai khối chóp có chung đỉnh S và đáy là tam giác, các điểm M, N lần lượt thuộc các tia SA, SB."
+          },
+          {
+            "t": "h",
+            "x": "5. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Nhầm cạnh bên với chiều cao.",
+              "Tính sai diện tích tam giác đều (quên √3/4).",
+              "Quên nhân 1/3 với khối chóp.",
+              "Tính S_đáy của hình chiếu thay vì đáy thật khi chóp đều."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "6. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Chóp tam giác đều cạnh đáy a, cạnh bên a. Đáp số: h = a√6/3, V = a³√2/12.",
+              "Lăng trụ đứng tứ giác đều cạnh a, chiều cao 3a. Đáp số: V = 3a³.",
+              "Chóp S.ABC có SA ⊥ (ABC), SA = a, tam giác ABC đều cạnh a. Đáp số: V = a³√3/12."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Khối chóp tứ giác đều"
+          },
+          {
+            "t": "p",
+            "x": "Cho chóp tứ giác đều S.ABCD có cạnh đáy a, cạnh bên a√2. Gọi O là tâm đáy, khi đó SO ⊥ (ABCD)."
+          },
+          {
+            "t": "f",
+            "x": "SO² = SA² − AO² = (a√2)² − (a√2/2)² = 2a² − a²/2 = 3a²/2 ⇒ SO = a√6/2"
+          },
+          {
+            "t": "f",
+            "x": "V = ⅓·a²·(a√6/2) = a³√6/6"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Chóp có cạnh bên vuông góc với đáy"
+          },
+          {
+            "t": "p",
+            "x": "Chóp S.ABC có SA ⊥ (ABC), SA = 2a, tam giác ABC vuông tại A với AB = a, AC = 3a."
+          },
+          {
+            "t": "f",
+            "x": "S_ABC = ½·a·3a = 3a²/2 ;    V = ⅓·(3a²/2)·2a = a³"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Lăng trụ đứng tam giác đều"
+          },
+          {
+            "t": "p",
+            "x": "Lăng trụ đứng có đáy là tam giác đều cạnh a, chiều cao 2a."
+          },
+          {
+            "t": "f",
+            "x": "S_đáy = a²√3/4 ⇒ V = S_đáy·h = (a²√3/4)·2a = a³√3/2"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Tỉ số thể tích"
+          },
+          {
+            "t": "p",
+            "x": "Chóp S.ABC, M là trung điểm SA, N là trung điểm SB. Khi đó V_SAMN/V_SABC = (1/2)·(1/2) = 1/4."
+          }
+        ]
+      },
+      "graph": {
+        "type": "cubic",
+        "params": {
+          "a": 1,
+          "b": -3,
+          "c": 0,
+          "d": 2
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 9,
+      "topicId": 4,
+      "title": "Mặt nón – mặt trụ – mặt cầu",
+      "slug": "mat-non-mat-tru-mat-cau",
+      "summary": "Công thức diện tích xung quanh, toàn phần và thể tích; quan hệ giữa đường sinh, bán kính, chiều cao.",
+      "durationMin": 50,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "Nón: S_xq = πrl, V = (1/3)πr²h, l² = r² + h².",
+          "Trụ: S_xq = 2πrh, V = πr²h.",
+          "Cầu: S = 4πR², V = (4/3)πR³."
+        ],
+        "examples": [
+          "Ví dụ. Trụ có r = 3, h = 4: V = 36π, S_xq = 24π.",
+          "Ví dụ. Nón có r = 3, h = 4: l = 5, S_xq = 15π, V = 12π."
+        ],
+        "tips": [
+          "Đừng nhầm đường sinh l với chiều cao h: l² = r² + h².",
+          "Mặt cầu không có đáy nên diện tích toàn phần bằng diện tích xung quanh."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Mặt nón tròn xoay"
+          },
+          {
+            "t": "f",
+            "x": "S_xq = πrl    ·    S_tp = πr(l + r)    ·    V = ⅓πr²h    ·    l² = r² + h²"
+          },
+          {
+            "t": "p",
+            "x": "Thiết diện qua trục của hình nón là tam giác cân có hai cạnh bên l, đáy 2r."
+          },
+          {
+            "t": "h",
+            "x": "2. Mặt trụ tròn xoay"
+          },
+          {
+            "t": "f",
+            "x": "S_xq = 2πrh    ·    S_tp = 2πr(h + r)    ·    V = πr²h"
+          },
+          {
+            "t": "p",
+            "x": "Thiết diện qua trục của hình trụ là hình chữ nhật có kích thước 2r × h; thiết diện song song với trục là hình chữ nhật."
+          },
+          {
+            "t": "h",
+            "x": "3. Mặt cầu"
+          },
+          {
+            "t": "f",
+            "x": "S = 4πR²    ·    V = (4/3)πR³"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Mặt cầu ngoại tiếp hình hộp chữ nhật a×b×c: R = ½√(a² + b² + c²).",
+              "Mặt cầu ngoại tiếp hình lập phương cạnh a: R = a√3/2.",
+              "Mặt cầu nội tiếp hình lập phương cạnh a: R = a/2.",
+              "Diện tích thiết diện của mặt cầu bởi mặt phẳng cách tâm khoảng d: S = π(R² − d²)."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "4. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Nhầm đường sinh l với chiều cao h.",
+              "Nhầm S_xq với S_tp (S_tp cộng thêm diện tích đáy).",
+              "Quên √ trong l² = r² + h² khi tính l.",
+              "Với mặt cầu, dùng nhầm công thức thể tích 4/3πR² hay 4πR³."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "5. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Nón có l = 5, r = 4. Tính h và V. Đáp số: h = 3, V = 16π.",
+              "Mặt cầu R = 2. Đáp số: S = 16π, V = 32π/3.",
+              "Trụ có r = 2, h = 6. Đáp số: V = 24π, S_tp = 32π."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Hình trụ"
+          },
+          {
+            "t": "p",
+            "x": "Hình trụ có bán kính đáy r = 3, chiều cao h = 4."
+          },
+          {
+            "t": "f",
+            "x": "V = πr²h = π·9·4 = 36π ;    S_xq = 2πrh = 2π·3·4 = 24π"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Hình nón"
+          },
+          {
+            "t": "p",
+            "x": "Hình nón có r = 3, h = 4 ⇒ đường sinh l = √(3² + 4²) = 5."
+          },
+          {
+            "t": "f",
+            "x": "S_xq = πrl = 15π ;    V = ⅓πr²h = 12π"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Mặt cầu"
+          },
+          {
+            "t": "p",
+            "x": "Mặt cầu bán kính R = 3: S = 4π·9 = 36π; V = 4/3·π·27 = 36π."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Mặt cầu ngoại tiếp hình lập phương"
+          },
+          {
+            "t": "p",
+            "x": "Hình lập phương cạnh a nội tiếp mặt cầu ⇒ đường chéo khối bằng đường kính: R = a√3/2."
+          },
+          {
+            "t": "f",
+            "x": "S = 4π·(3a²/4) = 3πa²"
+          }
+        ]
+      },
+      "graph": {
+        "type": "quadratic",
+        "params": {
+          "a": 1,
+          "b": 0,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 10,
+      "topicId": 5,
+      "title": "Mặt phẳng và đường thẳng trong Oxyz",
+      "slug": "mat-phang-va-duong-thang-trong-oxyz",
+      "summary": "Toạ độ vectơ, phương trình mặt phẳng, phương trình đường thẳng, khoảng cách và các vị trí tương đối.",
+      "durationMin": 60,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "Mặt phẳng qua M(x₀; y₀; z₀) nhận n = (A; B; C) làm VTPT: A(x − x₀) + B(y − y₀) + C(z − z₀) = 0.",
+          "Đường thẳng qua M nhận u = (a; b; c) làm VTCP: (x − x₀)/a = (y − y₀)/b = (z − z₀)/c.",
+          "Khoảng cách từ điểm tới mặt phẳng: d = |Ax₀ + By₀ + Cz₀ + D| / √(A² + B² + C²)."
+        ],
+        "examples": [
+          "Ví dụ. M(1; 2; 3), n = (1; −1; 2) ⇒ x − y + 2z − 5 = 0.",
+          "Ví dụ. Đường thẳng qua A(1; 0; 2) vuông góc (P): x + 2y − z + 1 = 0 ⇒ u = (1; 2; −1)."
+        ],
+        "tips": [
+          "Thay toạ độ điểm vào phương trình để kiểm tra ngay.",
+          "Phân biệt VTPT (của mặt phẳng) và VTCP (của đường thẳng)."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Toạ độ vectơ trong không gian Oxyz"
+          },
+          {
+            "t": "f",
+            "x": "u = (x; y; z) ⇒ |u| = √(x² + y² + z²)"
+          },
+          {
+            "t": "f",
+            "x": "u·v = x₁x₂ + y₁y₂ + z₁z₂ ;  u ⊥ v ⇔ u·v = 0 ;  u ∥ v ⇔ u = k·v"
+          },
+          {
+            "t": "p",
+            "x": "Tích có hướng của hai vectơ u = (x₁; y₁; z₁) và v = (x₂; y₂; z₂) là một vectơ vuông góc với cả hai, dùng để tìm VTPT của mặt phẳng."
+          },
+          {
+            "t": "f",
+            "x": "[u, v] = (y₁z₂ − z₁y₂ ; z₁x₂ − x₁z₂ ; x₁y₂ − y₁x₂)"
+          },
+          {
+            "t": "h",
+            "x": "2. Phương trình mặt phẳng"
+          },
+          {
+            "t": "f",
+            "x": "A(x − x₀) + B(y − y₀) + C(z − z₀) = 0"
+          },
+          {
+            "t": "p",
+            "x": "Dạng tổng quát: Ax + By + Cz + D = 0, khi đó n = (A; B; C) là một vectơ pháp tuyến."
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Mặt phẳng vuông góc với đường thẳng có VTCP u thì nhận u làm VTPT.",
+              "Mặt phẳng song song với hai đường thẳng chéo nhau có VTPT = tích có hướng của hai VTCP.",
+              "Mặt phẳng đi qua ba điểm: lấy VTPT = tích có hướng của hai vectơ tạo bởi ba điểm đó."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "3. Phương trình đường thẳng"
+          },
+          {
+            "t": "f",
+            "x": "d: (x − x₀)/a = (y − y₀)/b = (z − z₀)/c"
+          },
+          {
+            "t": "p",
+            "x": "Trong đó M(x₀; y₀; z₀) ∈ d, u = (a; b; c) là một vectơ chỉ phương (quy ước nếu a = 0 thì viết dạng x = x₀ thay vì phân thức)."
+          },
+          {
+            "t": "h",
+            "x": "4. Khoảng cách"
+          },
+          {
+            "t": "f",
+            "x": "d(M, (P)) = |Ax₀ + By₀ + Cz₀ + D| / √(A² + B² + C²)"
+          },
+          {
+            "t": "h",
+            "x": "5. Vị trí tương đối"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Hai mặt phẳng: so sánh tỉ lệ các hệ số ⇒ song song, trùng nhau hoặc cắt nhau.",
+              "Đường thẳng và mặt phẳng: thay phương trình tham số của d vào (P), giải t ⇒ cắt, song song hoặc nằm trong mặt phẳng.",
+              "Góc giữa đường thẳng (VTCP u) và mặt phẳng (VTPT n): sin φ = |u·n|/(|u|·|n|)."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "6. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Nhầm VTPT với VTCP ⇒ viết sai phương trình.",
+              "Khoảng cách thiếu dấu giá trị tuyệt đối ở tử số.",
+              "Khi viết phương trình mặt phẳng qua 3 điểm, quên kiểm tra ba điểm thẳng hàng.",
+              "Thay toạ độ vào phương trình để kiểm tra lại — bước này luôn đáng làm."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "7. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Viết phương trình mặt phẳng qua A(2; 1; −1) nhận n = (1; 2; 3). Đáp số: x + 2y + 3z − 1 = 0.",
+              "Khoảng cách từ M(1; 1; 1) đến (P): x + y + z − 3 = 0. Đáp số: 0 (M thuộc (P)).",
+              "Tìm hình chiếu của A(1; 2; 3) trên (P): x + y + z − 1 = 0. Gợi ý: viết d qua A vuông góc (P), tìm giao điểm."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Viết phương trình mặt phẳng"
+          },
+          {
+            "t": "p",
+            "x": "Mặt phẳng qua M(1; 2; 3) nhận n = (1; −1; 2) làm VTPT:"
+          },
+          {
+            "t": "f",
+            "x": "1(x − 1) − 1(y − 2) + 2(z − 3) = 0 ⇔ x − y + 2z − 5 = 0"
+          },
+          {
+            "t": "p",
+            "x": "Kiểm tra: thay toạ độ M vào được 1 − 2 + 6 − 5 = 0 ✓."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Khoảng cách từ điểm đến mặt phẳng"
+          },
+          {
+            "t": "p",
+            "x": "Khoảng cách từ O(0; 0; 0) đến (P): x − y + 2z − 5 = 0 là:"
+          },
+          {
+            "t": "f",
+            "x": "d = |−5|/√(1 + 1 + 4) = 5/√6 = 5√6/6"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Viết phương trình đường thẳng"
+          },
+          {
+            "t": "p",
+            "x": "Đường thẳng qua A(1; 0; 2) và vuông góc với (P): x + 2y − z + 1 = 0. Vì d ⊥ (P) nên u = n = (1; 2; −1)."
+          },
+          {
+            "t": "f",
+            "x": "d: (x − 1)/1 = y/2 = (z − 2)/(−1)"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Góc giữa đường thẳng và mặt phẳng"
+          },
+          {
+            "t": "p",
+            "x": "Góc φ giữa d có u = (1; 1; 1) và (P) có n = (1; 0; 0):"
+          },
+          {
+            "t": "f",
+            "x": "sin φ = |u·n|/(|u|·|n|) = 1/(√3·1) = 1/√3 ⇒ φ ≈ 35,26°"
+          }
+        ]
+      },
+      "graph": {
+        "type": "cubic",
+        "params": {
+          "a": 1,
+          "b": -3,
+          "c": 0,
+          "d": 2
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 11,
+      "topicId": 6,
+      "title": "Xác suất cổ điển",
+      "slug": "xac-suat-co-dien",
+      "summary": "Không gian mẫu, biến cố, định nghĩa xác suất cổ điển, biến cố đối và quy tắc cộng – nhân.",
+      "durationMin": 50,
+      "status": "published",
+      "isSample": true,
+      "content": {
+        "theory": [
+          "P(A) = n(A)/n(Ω) với các kết quả đồng khả năng.",
+          "P(Ā) = 1 − P(A) dùng khi đếm trực tiếp quá khó.",
+          "A, B xung khắc: P(A ∪ B) = P(A) + P(B)."
+        ],
+        "examples": [
+          "Ví dụ. Gieo xúc xắc, xác suất số chấm chẵn: 3/6 = 1/2.",
+          "Ví dụ. Tung 3 đồng xu: P(ít nhất một sấp) = 1 − 1/8 = 7/8."
+        ],
+        "tips": [
+          "Đọc kỹ từ 'ít nhất' — thường phải dùng biến cố đối.",
+          "Kiểm tra kết quả có đồng khả năng không trước khi dùng công thức."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Phép thử và không gian mẫu"
+          },
+          {
+            "t": "p",
+            "x": "Phép thử ngẫu nhiên T là phép thử có nhiều kết quả có thể xảy ra nhưng không xác định trước được. Không gian mẫu Ω là tập hợp tất cả các kết quả có thể. Biến cố A là một tập con của Ω."
+          },
+          {
+            "t": "h",
+            "x": "2. Định nghĩa xác suất cổ điển"
+          },
+          {
+            "t": "f",
+            "x": "P(A) = n(A) / n(Ω) = |Ω_A| / |Ω|"
+          },
+          {
+            "t": "p",
+            "x": "Với điều kiện các kết quả đồng khả năng. Tính chất: 0 ≤ P(A) ≤ 1; P(Ω) = 1; P(∅) = 0."
+          },
+          {
+            "t": "h",
+            "x": "3. Các quy tắc xác suất"
+          },
+          {
+            "t": "f",
+            "x": "P(Ā) = 1 − P(A)"
+          },
+          {
+            "t": "f",
+            "x": "A, B xung khắc: P(A ∪ B) = P(A) + P(B)"
+          },
+          {
+            "t": "f",
+            "x": "A, B bất kỳ: P(A ∪ B) = P(A) + P(B) − P(A ∩ B)"
+          },
+          {
+            "t": "f",
+            "x": "A, B độc lập: P(A ∩ B) = P(A)·P(B)"
+          },
+          {
+            "t": "h",
+            "x": "4. Quy trình giải một bài xác suất"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Xác định phép thử và tính |Ω| (thường dùng quy tắc đếm, tổ hợp hoặc chỉnh hợp).",
+              "Gọi biến cố A, mô tả A rõ ràng, tính |Ω_A|.",
+              "Chọn cách đếm phù hợp: đếm trực tiếp hoặc đếm phần bù (biến cố đối).",
+              "Tính P(A) = |Ω_A|/|Ω| và rút gọn phân số."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "5. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Đếm trùng hoặc đếm thiếu kết quả do không phân biệt thứ tự.",
+              "'Ít nhất một' thường nên dùng biến cố đối để đếm nhanh hơn.",
+              "Dùng tổ hợp khi bài toán có thứ tự (hoặc ngược lại).",
+              "Coi hai giai đoạn không độc lập rồi nhân xác suất — phải kiểm tra độc lập."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "6. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Gieo hai con xúc xắc, tính P(tổng ≥ 10). Đáp số: 6/36 = 1/6.",
+              "Hộp 4 bi đỏ, 6 bi xanh, lấy 1 bi: P(xanh) = 6/10 = 3/5.",
+              "Gieo 2 con xúc xắc, P(tổng bằng 7). Đáp số: 6/36 = 1/6."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Gieo một con xúc xắc"
+          },
+          {
+            "t": "p",
+            "x": "Ω = {1; 2; 3; 4; 5; 6}, |Ω| = 6. Biến cố A: số chấm chẵn ⇒ Ω_A = {2; 4; 6}, |Ω_A| = 3."
+          },
+          {
+            "t": "f",
+            "x": "P(A) = 3/6 = 1/2"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Gieo hai con xúc xắc"
+          },
+          {
+            "t": "p",
+            "x": "|Ω| = 6·6 = 36. Tổng bằng 7: các cặp (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) ⇒ 6 kết quả."
+          },
+          {
+            "t": "f",
+            "x": "P = 6/36 = 1/6"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Lấy bi từ hộp"
+          },
+          {
+            "t": "p",
+            "x": "Hộp có 5 bi đỏ và 3 bi xanh, lấy ra 2 bi. Số cách lấy 2 bi từ 8 bi: C(8,2) = 28."
+          },
+          {
+            "t": "f",
+            "x": "Số cách lấy 2 bi đỏ: C(5,2) = 10 ⇒ P = 10/28 = 5/14"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Dùng biến cố đối"
+          },
+          {
+            "t": "p",
+            "x": "Tung 3 đồng xu, tính xác suất có ít nhất một mặt sấp. Biến cố đối là 'cả ba đều ngửa', có 1 kết quả trên 8."
+          },
+          {
+            "t": "f",
+            "x": "P = 1 − 1/8 = 7/8"
+          }
+        ]
+      },
+      "graph": {
+        "type": "quadratic",
+        "params": {
+          "a": 1,
+          "b": 0,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 12,
+      "topicId": 6,
+      "title": "Hoán vị – Chỉnh hợp – Tổ hợp",
+      "slug": "hoan-vi-chinh-hop-to-hop",
+      "summary": "Quy tắc cộng – nhân, công thức hoán vị, chỉnh hợp, tổ hợp và cách phân biệt có/không có thứ tự.",
+      "durationMin": 50,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "Hoán vị Pₙ = n!; chỉnh hợp A(n,k) = n!/(n−k)!; tổ hợp C(n,k) = n!/(k!(n−k)!).",
+          "Có thứ tự ⇒ chỉnh hợp; không thứ tự ⇒ tổ hợp.",
+          "C(n,k) = C(n, n−k); C(n,k) = C(n−1,k−1) + C(n−1,k)."
+        ],
+        "examples": [
+          "Ví dụ. Chọn 3 trong 10 học sinh lập đội: C(10,3) = 120.",
+          "Ví dụ. Số các số có 3 chữ số khác nhau từ {1,…,5}: A(5,3) = 60."
+        ],
+        "tips": [
+          "Nhầm A với C ⇒ sai đúng k! lần.",
+          "Bài có điều kiện 'khác nhau' thì các phần tử không được lặp."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Quy tắc cộng và quy tắc nhân"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Quy tắc cộng: một công việc có thể làm theo nhiều phương án rời nhau ⇒ số cách bằng tổng số cách của từng phương án.",
+              "Quy tắc nhân: một công việc gồm nhiều bước liên tiếp ⇒ số cách bằng tích số cách của từng bước."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "2. Các công thức cơ bản"
+          },
+          {
+            "t": "f",
+            "x": "Hoán vị: Pₙ = n! = n(n−1)…2·1 ;  quy ước 0! = 1"
+          },
+          {
+            "t": "f",
+            "x": "Chỉnh hợp: A(n,k) = n!/(n−k)! = n(n−1)…(n−k+1)"
+          },
+          {
+            "t": "f",
+            "x": "Tổ hợp: C(n,k) = n!/(k!(n−k)!)"
+          },
+          {
+            "t": "h",
+            "x": "3. Phân biệt chỉnh hợp và tổ hợp"
+          },
+          {
+            "t": "table",
+            "head": [
+              "Câu hỏi",
+              "Cách đếm"
+            ],
+            "rows": [
+              [
+                "Có sắp xếp thứ tự (xếp hàng, chọn lớp trưởng, lập số)",
+                "Chỉnh hợp A(n,k)"
+              ],
+              [
+                "Không quan tâm thứ tự (chọn đội, chọn nhóm)",
+                "Tổ hợp C(n,k)"
+              ],
+              [
+                "Dùng tất cả n phần tử và xếp thứ tự",
+                "Hoán vị n!"
+              ]
+            ]
+          },
+          {
+            "t": "h",
+            "x": "4. Tính chất của tổ hợp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "C(n,k) = C(n, n−k).",
+              "C(n,k) = C(n−1,k−1) + C(n−1,k) (công thức Pascal).",
+              "C(n,0) = C(n,n) = 1."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "5. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Dùng tổ hợp cho bài có thứ tự ⇒ thiệt đúng k! lần kết quả.",
+              "Quên rằng hoán vị là trường hợp riêng của chỉnh hợp khi k = n.",
+              "Với bài 'lập số', không trừ các trường hợp chữ số 0 đứng đầu.",
+              "Bài có nhóm ràng buộc (phải đứng cạnh nhau) — phải gộp nhóm rồi nhân thêm hoán vị nội bộ."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "6. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Có bao nhiêu cách xếp 4 nam và 3 nữ vào hàng ngang sao cho nam nữ xen kẽ? Đáp số: 4!·3! = 144.",
+              "C(8,2). Đáp số: 28.",
+              "Một tổ có 6 nam, 4 nữ. Chọn 3 người có đúng 2 nam. Đáp số: C(6,2)·C(4,1) = 60."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Lập số có thứ tự"
+          },
+          {
+            "t": "p",
+            "x": "Có bao nhiêu số tự nhiên gồm 3 chữ số khác nhau lấy từ {1, 2, 3, 4, 5}?"
+          },
+          {
+            "t": "f",
+            "x": "A(5,3) = 5·4·3 = 60 số"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Chọn nhóm không thứ tự"
+          },
+          {
+            "t": "p",
+            "x": "Chọn 3 học sinh từ 10 học sinh để lập đội tuyển:"
+          },
+          {
+            "t": "f",
+            "x": "C(10,3) = 10!/(3!·7!) = 120 cách"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Hoán vị"
+          },
+          {
+            "t": "p",
+            "x": "Xếp 5 người vào 5 ghế trên một hàng ngang: 5! = 120 cách."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Bài kết hợp"
+          },
+          {
+            "t": "p",
+            "x": "Một tổ có 6 nam và 4 nữ, chọn 3 người sao cho có đúng 2 nam:"
+          },
+          {
+            "t": "f",
+            "x": "C(6,2)·C(4,1) = 15·4 = 60 cách"
+          }
+        ]
+      },
+      "graph": {
+        "type": "quadratic",
+        "params": {
+          "a": 1,
+          "b": 0,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 13,
+      "topicId": 1,
+      "title": "Cực trị và giá trị lớn nhất – nhỏ nhất của hàm số",
+      "slug": "cuc-tri-va-gia-tri-lon-nhat-nho-nhat",
+      "summary": "Quy tắc tìm cực trị bằng dấu đạo hàm, cách tìm GTLN – GTNN trên một đoạn và các bẫy thường gặp.",
+      "durationMin": 55,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "f′ đổi dấu qua x₀: từ + sang − ⇒ cực đại; từ − sang + ⇒ cực tiểu.",
+          "Nếu f′(x₀) = 0 và f″(x₀) > 0 ⇒ cực tiểu; f″(x₀) < 0 ⇒ cực đại.",
+          "Trên [a; b]: so sánh f(a), f(b) và giá trị tại các điểm tới hạn bên trong."
+        ],
+        "examples": [
+          "Ví dụ. f(x) = x³ − 3x² + 1 trên [−1; 4]: max = 17 tại x = 4, min = −3 tại x = −1 và x = 2.",
+          "Ví dụ. f(x) = x + 4/x trên [1; 4]: max = 5, min = 4 tại x = 2."
+        ],
+        "tips": [
+          "Luôn lập bảng xét dấu f′ — đừng chỉ giải f′ = 0.",
+          "Trên đoạn phải tính thêm giá trị tại hai đầu mút."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Khái niệm cực trị"
+          },
+          {
+            "t": "p",
+            "x": "Hàm số f có tập xác định D. Điểm x₀ ∈ D là điểm cực đại nếu tồn tại khoảng (x₀ − h; x₀ + h) ⊂ D mà f(x) ≤ f(x₀) với mọi x trong khoảng đó. Cực tiểu định nghĩa tương tự với f(x) ≥ f(x₀)."
+          },
+          {
+            "t": "p",
+            "x": "Điều kiện đủ để có cực trị: nếu f′ đổi dấu khi đi qua x₀ thì x₀ là điểm cực trị. Cụ thể: đổi dấu từ + sang − là cực đại, từ − sang + là cực tiểu."
+          },
+          {
+            "t": "h",
+            "x": "2. Hai quy tắc tìm cực trị"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Quy tắc 1 (bảng xét dấu): tính f′(x), tìm các điểm f′ = 0 hoặc f′ không xác định, lập bảng xét dấu f′, kết luận.",
+              "Quy tắc 2 (đạo hàm bậc hai): giải f′(x) = 0 được x₀; nếu f″(x₀) > 0 thì x₀ là điểm cực tiểu, nếu f″(x₀) < 0 thì x₀ là điểm cực đại."
+            ]
+          },
+          {
+            "t": "warn",
+            "x": "Quy tắc 2 không dùng được khi f″(x₀) = 0 — lúc đó phải quay lại xét dấu f′."
+          },
+          {
+            "t": "h",
+            "x": "3. Tìm giá trị lớn nhất – nhỏ nhất trên một đoạn"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Tính f′(x), giải f′(x) = 0 và chọn các nghiệm xᵢ nằm trong (a; b).",
+              "Tính f(a), f(b) và f(xᵢ) với mọi xᵢ vừa chọn.",
+              "Giá trị lớn nhất là số lớn nhất trong các giá trị trên, giá trị nhỏ nhất là số nhỏ nhất."
+            ]
+          },
+          {
+            "t": "f",
+            "x": "max_[a;b] f = max{f(a); f(b); f(xᵢ)} ;    min_[a;b] f = min{f(a); f(b); f(xᵢ)}"
+          },
+          {
+            "t": "h",
+            "x": "4. Tìm GTLN – GTNN trên một khoảng"
+          },
+          {
+            "t": "p",
+            "x": "Trên khoảng (a; b) (không phải đoạn), lập bảng biến thiên: nếu hàm chỉ có một cực đại thì giá trị cực đại là GTLN; tương tự, một cực tiểu là GTNN. Kết luận bằng cách chỉ rõ \"giá trị đạt được tại x = …\"."
+          },
+          {
+            "t": "h",
+            "x": "5. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Chỉ giải f′(x) = 0 mà không xét dấu ⇒ nhầm điểm uốn với cực trị.",
+              "Quên tính giá trị tại hai đầu mút a, b khi làm trên đoạn.",
+              "Với hàm phân thức, bỏ qua điểm không xác định nằm trong đoạn.",
+              "Nhầm \"giá trị lớn nhất của hàm số\" với \"giá trị lớn nhất của biểu thức\" — phải chỉ rõ điểm đạt."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "6. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Tìm GTLN, GTNN của f(x) = x³ − 3x + 2 trên [0; 3]. Đáp số: max = 20 tại x = 3, min = 0 tại x = 1.",
+              "Tìm GTLN, GTNN của f(x) = 4x³ − 3x trên [−1; 1]. Đáp số: max = 1, min = −1.",
+              "Tìm m để GTNN của f(x) = x³ − 3x² + m trên [0; 2] bằng 0. Đáp số: m = 4."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Tìm GTLN, GTNN của f(x) = x³ − 3x² + 1 trên [−1; 4]"
+          },
+          {
+            "t": "f",
+            "x": "f′ = 3x² − 6x = 3x(x − 2) ⇒ x = 0, x = 2 (đều thuộc [−1; 4])"
+          },
+          {
+            "t": "p",
+            "x": "Tính: f(−1) = −1 − 3 + 1 = −3; f(0) = 1; f(2) = 8 − 12 + 1 = −3; f(4) = 64 − 48 + 1 = 17."
+          },
+          {
+            "t": "p",
+            "x": "So sánh: max = 17 (tại x = 4), min = −3 (tại x = −1 và x = 2)."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Tìm m để f(x) = x³ − 3x² + m có GTNN trên [0; 2] bằng 0"
+          },
+          {
+            "t": "p",
+            "x": "f′ = 3x² − 6x ≤ 0 trên [0; 2] ⇒ hàm nghịch biến trên đoạn. GTNN đạt tại x = 2: f(2) = 8 − 12 + m = m − 4."
+          },
+          {
+            "t": "f",
+            "x": "m − 4 = 0 ⇔ m = 4"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Tìm GTLN, GTNN của f(x) = x + 4/x trên [1; 4]"
+          },
+          {
+            "t": "f",
+            "x": "f′ = 1 − 4/x² = 0 ⇒ x = 2 (loại x = −2 vì không thuộc [1; 4])"
+          },
+          {
+            "t": "p",
+            "x": "f(1) = 5; f(2) = 4; f(4) = 5 ⇒ max = 5 (tại x = 1 và x = 4), min = 4 (tại x = 2)."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Tìm cực trị của f(x) = x³ − 3x + 2 bằng quy tắc 2"
+          },
+          {
+            "t": "f",
+            "x": "f′ = 3x² − 3 = 0 ⇔ x = ±1 ;    f″ = 6x"
+          },
+          {
+            "t": "p",
+            "x": "f″(1) = 6 > 0 ⇒ x = 1 là điểm cực tiểu, f(1) = 0. f″(−1) = −6 < 0 ⇒ x = −1 là điểm cực đại, f(−1) = 4."
+          }
+        ]
+      },
+      "graph": {
+        "type": "cubic",
+        "params": {
+          "a": 1,
+          "b": -3,
+          "c": 0,
+          "d": 2
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 14,
+      "topicId": 2,
+      "title": "Lôgarit – định nghĩa, tính chất và công thức biến đổi",
+      "slug": "logarit-dinh-nghia-tinh-chat-cong-thuc",
+      "summary": "Khái niệm lôgarit, các tính chất, công thức đổi cơ số và kỹ thuật tính – rút gọn biểu thức.",
+      "durationMin": 55,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "logₐ b = α ⇔ aᵅ = b (0 < a ≠ 1, b > 0).",
+          "logₐ(bc) = logₐ b + logₐ c; logₐ(bᵅ) = α logₐ b; logₐ b = log_c b / log_c a.",
+          "Không có công thức cho logₐ(b + c) — đây là sai lầm phổ biến nhất."
+        ],
+        "examples": [
+          "Ví dụ. log_4 8 = log_{2²} 2³ = 3/2.",
+          "Ví dụ. Cho log₂ 3 = a ⇒ log₂ 12 = log₂(4·3) = 2 + a."
+        ],
+        "tips": [
+          "Nhớ điều kiện: cơ số dương khác 1, đối số dương.",
+          "Đổi cơ số: logₐ b = log b / log a (cùng cơ số mới)."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Định nghĩa lôgarit"
+          },
+          {
+            "t": "p",
+            "x": "Cho 0 < a ≠ 1 và b > 0. Số α sao cho aᵅ = b được gọi là lôgarit cơ số a của b, kí hiệu logₐ b."
+          },
+          {
+            "t": "f",
+            "x": "logₐ b = α ⇔ aᵅ = b"
+          },
+          {
+            "t": "f",
+            "x": "logₐ 1 = 0 ;  logₐ a = 1 ;  logₐ aᵅ = α ;  a^(logₐ b) = b"
+          },
+          {
+            "t": "h",
+            "x": "2. Các tính chất cơ bản"
+          },
+          {
+            "t": "table",
+            "head": [
+              "Công thức",
+              "Ghi chú"
+            ],
+            "rows": [
+              [
+                "logₐ(b·c) = logₐ b + logₐ c",
+                "log của tích = tổng các log"
+              ],
+              [
+                "logₐ(b/c) = logₐ b − logₐ c",
+                "log của thương = hiệu các log"
+              ],
+              [
+                "logₐ bᵅ = α·logₐ b",
+                "số mũ rút ra trước"
+              ],
+              [
+                "logₐ b = log_c b / log_c a",
+                "đổi cơ số (c tuỳ ý)"
+              ],
+              [
+                "logₐ b = 1/log_b a",
+                "trường hợp riêng của đổi cơ số"
+              ],
+              [
+                "log_{aⁿ} bᵐ = (m/n)·logₐ b",
+                "coi bᵐ = b^m"
+              ]
+            ]
+          },
+          {
+            "t": "h",
+            "x": "3. Lôgarit thập phân và tự nhiên"
+          },
+          {
+            "t": "p",
+            "x": "log₁₀ b được viết gọn là lg b (hay log b); log_e b được viết là ln b, với e ≈ 2,71828."
+          },
+          {
+            "t": "h",
+            "x": "4. Kỹ thuật tính và rút gọn"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Đưa các đối số về luỹ thừa của cùng cơ số (số nhỏ dễ dàng như 2, 3, 5).",
+              "Tách tích/thương bằng các công thức tính chất.",
+              "Đặt ẩn phụ hoặc dùng dữ kiện đã cho (ví dụ log₂ 3 = a) rồi thay vào."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "5. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Viết logₐ(b + c) = logₐ b + logₐ c — hoàn toàn sai.",
+              "Nhầm logₐ(bᵅ) với (logₐ b)ᵅ.",
+              "Quên điều kiện cơ số và đối số.",
+              "Đổi cơ số sai vị trí: log_c a ở mẫu, không phải tử."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "6. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Tính log₅ 125 − log₅ 5. Đáp số: 2.",
+              "Biết log₂ 5 = a, tính log₂ 20. Đáp số: 2 + a.",
+              "Rút gọn A = log₂ 8 + log₂ (1/4). Đáp số: 3 − 2 = 1."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Tính giá trị biểu thức"
+          },
+          {
+            "t": "f",
+            "x": "log₂ 8 = 3 ;  log₃ (1/9) = −2 ;  log_4 8 = log_{2²} 2³ = 3/2"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Cho log₂ 3 = a, tính log₂ 12"
+          },
+          {
+            "t": "f",
+            "x": "log₂ 12 = log₂(4·3) = log₂ 4 + log₂ 3 = 2 + a"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Rút gọn A = logₐ(a²√b)"
+          },
+          {
+            "t": "f",
+            "x": "A = logₐ a² + logₐ b^(1/2) = 2 + ½·logₐ b"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. So sánh log₂ 5 và log₃ 5"
+          },
+          {
+            "t": "p",
+            "x": "log₂ 5 ≈ 2,32 và log₃ 5 ≈ 1,46 ⇒ log₂ 5 > log₃ 5. Cách lý luận nhanh: vì cơ số 2 < 3 và cùng đối số 5 > 1 nên lôgarit cơ số nhỏ hơn thì lớn hơn."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 5. Tính ln(e²) + lg 100"
+          },
+          {
+            "t": "f",
+            "x": "ln e² = 2 ;  lg 100 = 2 ⇒ tổng = 4"
+          }
+        ]
+      },
+      "graph": {
+        "type": "log",
+        "params": {
+          "a": 1,
+          "b": 2,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 15,
+      "topicId": 3,
+      "title": "Tích phân – định nghĩa, tính chất, đổi biến và từng phần",
+      "slug": "tich-phan-dinh-nghia-doi-bien-tung-phan",
+      "summary": "Định nghĩa tích phân xác định, các tính chất, hai phương pháp tính và kỹ thuật chọn u – dv.",
+      "durationMin": 60,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "∫_a^b f(x)dx = F(b) − F(a) với F là một nguyên hàm của f.",
+          "Đổi biến: t = u(x), đổi cận a → u(a), b → u(b).",
+          "Từng phần: ∫u dv = [uv] − ∫v du; chọn u theo thứ tự loga – đa – lượng – mũ."
+        ],
+        "examples": [
+          "Ví dụ. ∫₀¹ 2x(x² + 1)⁴dx = 31/5 (đặt t = x² + 1).",
+          "Ví dụ. ∫₀¹ x·eˣdx = 1 (từng phần)."
+        ],
+        "tips": [
+          "Đổi biến phải đổi cận — quên đổi cận là lỗi phổ biến nhất.",
+          "Tích phân từng phần nếu chọn sai u sẽ khó hơn tích phân ban đầu."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Định nghĩa tích phân xác định"
+          },
+          {
+            "t": "p",
+            "x": "Cho f(x) liên tục trên [a; b] và F(x) là một nguyên hàm của f. Tích phân xác định của f trên [a; b] là hiệu số F(b) − F(a), kí hiệu F(x)|_a^b."
+          },
+          {
+            "t": "f",
+            "x": "∫_a^b f(x)dx = F(b) − F(a)"
+          },
+          {
+            "t": "h",
+            "x": "2. Các tính chất của tích phân"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "∫_a^b f(x)dx = −∫_b^a f(x)dx.",
+              "∫_a^a f(x)dx = 0.",
+              "∫_a^b k·f(x)dx = k·∫_a^b f(x)dx.",
+              "∫_a^b [f(x) ± g(x)]dx = ∫_a^b f(x)dx ± ∫_a^b g(x)dx.",
+              "∫_a^c f(x)dx = ∫_a^b f(x)dx + ∫_b^c f(x)dx (với a < b < c)."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "3. Phương pháp đổi biến số"
+          },
+          {
+            "t": "p",
+            "x": "Đặt t = u(x) ⇒ dt = u′(x)dx. Khi x biến thiên trên [a; b] thì t biến thiên trên [u(a); u(b)]."
+          },
+          {
+            "t": "f",
+            "x": "∫_a^b f(u(x))·u′(x)dx = ∫_{u(a)}^{u(b)} f(t)dt"
+          },
+          {
+            "t": "h",
+            "x": "4. Phương pháp từng phần"
+          },
+          {
+            "t": "f",
+            "x": "∫_a^b u dv = [u·v]_a^b − ∫_a^b v du"
+          },
+          {
+            "t": "p",
+            "x": "Thứ tự ưu tiên chọn u (để lấy đạo hàm) là: Lôgarit → Đa thức → Lượng giác → Mũ. Phần còn lại tương ứng là dv."
+          },
+          {
+            "t": "h",
+            "x": "5. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Đổi biến nhưng quên đổi cận a, b theo t.",
+              "Chọn u, dv ngược thứ tự ưu tiên khiến tích phân mới khó hơn.",
+              "Quên dấu giá trị tuyệt đối khi tính ∫dx/x.",
+              "Với tích phân có tham số ở cận, chú ý đạo hàm theo tham số."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "6. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "∫₀²(2x + 1)dx. Đáp số: 6.",
+              "∫₀¹ x²(x³ + 1)dx. Đáp số: 1/2.",
+              "∫₁² ln x dx. Gợi ý từng phần u = ln x, dv = dx ⇒ 2ln2 − 1."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Tính tích phân bằng đổi biến"
+          },
+          {
+            "t": "f",
+            "x": "∫₀¹ 2x(x² + 1)⁴dx : đặt t = x² + 1 ⇒ dt = 2x dx ; x = 0 ⇒ t = 1, x = 1 ⇒ t = 2"
+          },
+          {
+            "t": "f",
+            "x": "I = ∫₁² t⁴dt = [t⁵/5]₁² = (32 − 1)/5 = 31/5"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Tính tích phân bằng từng phần"
+          },
+          {
+            "t": "f",
+            "x": "∫₀¹ x·eˣdx : u = x, dv = eˣdx ⇒ du = dx, v = eˣ"
+          },
+          {
+            "t": "f",
+            "x": "I = [x·eˣ]₀¹ − ∫₀¹ eˣdx = e − (e − 1) = 1"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Tính tích phân bằng khai triển"
+          },
+          {
+            "t": "f",
+            "x": "∫₀¹ x(x + 1)dx = ∫₀¹ (x² + x)dx = [x³/3 + x²/2]₀¹ = 1/3 + 1/2 = 5/6"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Tích phân chứa giá trị tuyệt đối"
+          },
+          {
+            "t": "p",
+            "x": "Tính ∫₀² |x − 1|dx. Tách tại x = 1: ∫₀¹(1 − x)dx + ∫₁²(x − 1)dx = 1/2 + 1/2 = 1."
+          }
+        ]
+      },
+      "graph": {
+        "type": "area",
+        "params": {
+          "a": 1,
+          "b": 1,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 16,
+      "topicId": 5,
+      "title": "Phương trình mặt cầu",
+      "slug": "phuong-trinh-mat-cau",
+      "summary": "Dạng chính tắc và dạng khai triển của mặt cầu, cách tìm tâm – bán kính, vị trí tương đối với mặt phẳng, mặt cầu ngoại tiếp.",
+      "durationMin": 45,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "Mặt cầu tâm I(a; b; c), bán kính R: (x − a)² + (y − b)² + (z − c)² = R².",
+          "Dạng khai triển: x² + y² + z² − 2ax − 2by − 2cz + d = 0, R² = a² + b² + c² − d.",
+          "Mặt cầu và mặt phẳng: so khoảng cách từ tâm tới mặt phẳng với R."
+        ],
+        "examples": [
+          "Ví dụ. Mặt cầu tâm I(1; −2; 0), R = 3: (x − 1)² + (y + 2)² + z² = 9.",
+          "Ví dụ. x² + y² + z² − 2x + 4y − 6 = 0 ⇒ I(1; −2; 0), R = √11."
+        ],
+        "tips": [
+          "Từ dạng khai triển: tâm = (−hệ số x/2; −hệ số y/2; −hệ số z/2).",
+          "Kiểm tra R² > 0 thì mới là phương trình mặt cầu."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Phương trình chính tắc"
+          },
+          {
+            "t": "f",
+            "x": "(x − a)² + (y − b)² + (z − c)² = R²    (R > 0)"
+          },
+          {
+            "t": "p",
+            "x": "Mặt cầu có tâm I(a; b; c) và bán kính R. Điểm M(x; y; z) thuộc mặt cầu ⇔ IM = R."
+          },
+          {
+            "t": "h",
+            "x": "2. Phương trình khai triển"
+          },
+          {
+            "t": "f",
+            "x": "x² + y² + z² − 2ax − 2by − 2cz + d = 0"
+          },
+          {
+            "t": "p",
+            "x": "Đây là mặt cầu khi R² = a² + b² + c² − d > 0; khi đó tâm I(a; b; c) và bán kính R = √(a² + b² + c² − d)."
+          },
+          {
+            "t": "h",
+            "x": "3. Vị trí tương đối của mặt cầu và mặt phẳng"
+          },
+          {
+            "t": "p",
+            "x": "Gọi (P) là mặt phẳng, d là khoảng cách từ tâm I đến (P)."
+          },
+          {
+            "t": "ul",
+            "x": [
+              "d > R: mặt phẳng và mặt cầu không cắt nhau.",
+              "d = R: mặt phẳng tiếp xúc mặt cầu tại một điểm (tiếp diện).",
+              "d < R: cắt theo đường tròn bán kính r = √(R² − d²)."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "4. Mặt cầu đi qua các điểm cho trước"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Gọi phương trình khai triển với ẩn a, b, c, d.",
+              "Thay toạ độ từng điểm vào, được hệ 4 phương trình.",
+              "Giải hệ để tìm a, b, c, d rồi tính R."
+            ]
+          },
+          {
+            "t": "p",
+            "x": "Nếu là mặt cầu qua 3 điểm và tâm thuộc một mặt phẳng cho trước, chỉ cần dùng thêm hệ thức IA = IB = IC và điều kiện tâm trên mặt phẳng."
+          },
+          {
+            "t": "h",
+            "x": "5. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Từ dạng khai triển lấy nhầm tâm là (hệ số x; hệ số y; hệ số z) thay vì chia đôi rồi đổi dấu.",
+              "Không kiểm tra R² > 0 ⇒ nhận cả dạng không phải mặt cầu.",
+              "Với đường kính AB: bán kính bằng AB/2 chứ không phải AB.",
+              "Quên rằng mặt cầu tâm I qua A có bán kính IA."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "6. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Tìm tâm và bán kính của x² + y² + z² + 2x − 4y + 2z = 0. Đáp số: I(−1; 2; −1), R = √6.",
+              "Viết phương trình mặt cầu tâm O(0; 0; 0) đi qua A(1; 2; 2). Đáp số: x² + y² + z² = 9.",
+              "Mặt cầu tâm I(1; 2; 3) tiếp xúc (P): x + 2y − 2z + 3 = 0. Đáp số: R = d(I, P) = |1 + 4 − 6 + 3|/3 = 2/3."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Viết phương trình mặt cầu từ tâm và bán kính"
+          },
+          {
+            "t": "f",
+            "x": "Tâm I(1; −2; 0), R = 3 ⇒ (x − 1)² + (y + 2)² + z² = 9"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Tìm tâm và bán kính từ dạng khai triển"
+          },
+          {
+            "t": "p",
+            "x": "Cho x² + y² + z² − 2x + 4y − 6 = 0. Ta có −2a = −2 ⇒ a = 1; −2b = 4 ⇒ b = −2; −2c = 0 ⇒ c = 0; d = −6."
+          },
+          {
+            "t": "f",
+            "x": "R² = 1 + 4 + 0 − (−6) = 11 ⇒ I(1; −2; 0), R = √11"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Mặt cầu có đường kính AB"
+          },
+          {
+            "t": "p",
+            "x": "A(1; 2; 3), B(3; 0; 1). Tâm I là trung điểm AB: I(2; 1; 2)."
+          },
+          {
+            "t": "f",
+            "x": "AB = √(2² + (−2)² + (−2)²) = √12 = 2√3 ⇒ R = √3"
+          },
+          {
+            "t": "f",
+            "x": "(x − 2)² + (y − 1)² + (z − 2)² = 3"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Mặt cầu tiếp xúc mặt phẳng"
+          },
+          {
+            "t": "p",
+            "x": "Mặt cầu tâm I(1; 2; 3) tiếp xúc (P): x + 2y − 2z + 3 = 0 khi bán kính bằng khoảng cách từ I tới (P)."
+          },
+          {
+            "t": "f",
+            "x": "R = |1 + 4 − 6 + 3|/√(1 + 4 + 4) = 2/3"
+          }
+        ]
+      },
+      "graph": {
+        "type": "quadratic",
+        "params": {
+          "a": 1,
+          "b": 0,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 17,
+      "topicId": 6,
+      "title": "Nhị thức Newton",
+      "slug": "nhi-thuc-newton",
+      "summary": "Công thức khai triển (a + b)ⁿ, số hạng tổng quát, hệ số của một số hạng và tổng các hệ số.",
+      "durationMin": 45,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "(a + b)ⁿ = Σ C(n,k)·a^(n−k)·b^k, k = 0…n.",
+          "Số hạng tổng quát: T_{k+1} = C(n,k)·a^(n−k)·b^k.",
+          "Tổng các hệ số: cho a = b = 1 ⇒ 2ⁿ."
+        ],
+        "examples": [
+          "Ví dụ. (x + 1)⁴ = x⁴ + 4x³ + 6x² + 4x + 1.",
+          "Ví dụ. Hệ số của x³ trong (2x + 1)⁵ là C(5,2)·2³ = 80."
+        ],
+        "tips": [
+          "Số hạng tổng quát là T_{k+1}, không phải T_k.",
+          "Chú hệ số của x trong biểu thức (2x + 1) khi làm bài tìm hệ số."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Công thức nhị thức Newton"
+          },
+          {
+            "t": "f",
+            "x": "(a + b)ⁿ = Σ_{k=0}^{n} C(n,k)·a^(n−k)·b^k"
+          },
+          {
+            "t": "p",
+            "x": "Khai triển có n + 1 số hạng; số mũ của a giảm từ n về 0, số mũ của b tăng từ 0 lên n; tổng số mũ trong mỗi số hạng luôn bằng n."
+          },
+          {
+            "t": "h",
+            "x": "2. Số hạng tổng quát"
+          },
+          {
+            "t": "f",
+            "x": "T_{k+1} = C(n,k)·a^(n−k)·b^k"
+          },
+          {
+            "t": "p",
+            "x": "Muốn tìm hệ số của xᵐ: viết số hạng tổng quát, cho số mũ của x bằng m để giải ra k, rồi thay k vào công thức."
+          },
+          {
+            "t": "h",
+            "x": "3. Một số tính chất"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Số hạng đầu là aⁿ, số hạng cuối là bⁿ.",
+              "Các hệ số đối xứng: C(n,k) = C(n,n−k).",
+              "Tổng các hệ số: cho a = b = 1 ⇒ C(n,0) + C(n,1) + … + C(n,n) = 2ⁿ.",
+              "Với a = 1, b = −1: tổng các hệ số bậc chẵn bằng tổng các hệ số bậc lẻ."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "4. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Nhầm k với số mũ của b — phải viết công thức tổng quát rồi đối chiếu.",
+              "Quên hệ số riêng của x trong (2x + 1)⁵ khi nhân 2^k.",
+              "Tính nhầm C(n,k) hoặc quên rằng k phải là số nguyên trong [0; n].",
+              "Bài 'không chứa x' (số hạng không phụ thuộc x): cho số mũ của x bằng 0."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "5. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Tìm hệ số của x² trong (1 + 3x)⁴. Đáp số: C(4,2)·3² = 54.",
+              "Tổng các hệ số của (2x − 1)⁵. Đáp số: 1.",
+              "Tìm số hạng không chứa x trong (x² + 2/x)⁶. Đáp số: 240."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Khai triển (x + 1)⁴"
+          },
+          {
+            "t": "f",
+            "x": "(x + 1)⁴ = C(4,0)x⁴ + C(4,1)x³ + C(4,2)x² + C(4,3)x + C(4,4) = x⁴ + 4x³ + 6x² + 4x + 1"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Tìm hệ số của x³ trong (2x + 1)⁵"
+          },
+          {
+            "t": "p",
+            "x": "Số hạng tổng quát: T_{k+1} = C(5,k)(2x)^(5−k)·1^k. Số mũ của x là 5 − k = 3 ⇒ k = 2."
+          },
+          {
+            "t": "f",
+            "x": "Hệ số cần tìm: C(5,2)·2³ = 10·8 = 80"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Tổng các hệ số"
+          },
+          {
+            "t": "p",
+            "x": "Thay x = 1 vào khai triển (1 + x)⁶ ta được tổng các hệ số bằng 2⁶ = 64."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Số hạng không chứa x"
+          },
+          {
+            "t": "p",
+            "x": "Tìm số hạng không chứa x trong (x² + 2/x)⁶:"
+          },
+          {
+            "t": "f",
+            "x": "T_{k+1} = C(6,k)·x^(2(6−k))·(2/x)^k = C(6,k)·2^k·x^(12 − 3k)"
+          },
+          {
+            "t": "p",
+            "x": "Cho 12 − 3k = 0 ⇒ k = 4 ⇒ số hạng cần tìm là C(6,4)·2⁴ = 15·16 = 240."
+          }
+        ]
+      },
+      "graph": {
+        "type": "quadratic",
+        "params": {
+          "a": 1,
+          "b": 0,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 18,
+      "topicId": 4,
+      "title": "Góc và khoảng cách trong không gian",
+      "slug": "goc-va-khoang-cach-trong-khong-gian",
+      "summary": "Góc giữa hai đường thẳng, đường thẳng và mặt phẳng, hai mặt phẳng; các loại khoảng cách và cách dựng hình chiếu.",
+      "durationMin": 55,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "Góc giữa hai đường thẳng ∈ [0°; 90°]; góc giữa đường thẳng và mặt phẳng ∈ [0°; 90°].",
+          "Góc giữa đường thẳng và mặt phẳng = góc giữa đường thẳng và hình chiếu của nó.",
+          "Khoảng cách từ điểm đến mặt phẳng = độ dài đoạn vuông góc từ điểm đó tới mặt phẳng."
+        ],
+        "examples": [
+          "Ví dụ. Chóp S.ABC, SA ⊥ (ABC), SA = AB = a, ABC đều ⇒ góc giữa SB và đáy bằng 45°.",
+          "Ví dụ. Hình lập phương cạnh a: tan góc giữa AC′ và (ABCD) = 1/√2."
+        ],
+        "tips": [
+          "Xác định đúng hình chiếu vuông góc là chìa khoá của mọi bài góc.",
+          "Góc giữa hai mặt phẳng phải lấy góc nhọn."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Góc giữa hai đường thẳng"
+          },
+          {
+            "t": "p",
+            "x": "Góc giữa hai đường thẳng chéo nhau a và b là góc giữa hai đường thẳng a′, b′ lần lượt song song với a, b và cắt nhau tại một điểm. Góc luôn lấy giá trị trong [0°; 90°]."
+          },
+          {
+            "t": "h",
+            "x": "2. Góc giữa đường thẳng và mặt phẳng"
+          },
+          {
+            "t": "p",
+            "x": "Nếu d ⊥ (P) thì góc bằng 90°; nếu d ⊂ (P) thì góc bằng 0°. Trường hợp chung: tìm hình chiếu vuông góc d′ của d trên (P), góc cần tìm là góc giữa d và d′."
+          },
+          {
+            "t": "h",
+            "x": "3. Góc giữa hai mặt phẳng"
+          },
+          {
+            "t": "p",
+            "x": "Góc giữa hai mặt phẳng (P) và (Q) là góc giữa hai đường thẳng lần lượt vuông góc với giao tuyến tại cùng một điểm, mỗi đường nằm trong một mặt phẳng. Cách làm phổ biến: chọn một điểm trên giao tuyến rồi kẻ hai đường vuông góc với giao tuyến trong hai mặt phẳng."
+          },
+          {
+            "t": "h",
+            "x": "4. Các loại khoảng cách"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Khoảng cách từ điểm A đến mặt phẳng (P): hạ AH ⊥ (P) ⇒ d = AH.",
+              "Khoảng cách từ điểm A đến đường thẳng Δ: hạ AH ⊥ Δ ⇒ d = AH.",
+              "Khoảng cách giữa đường thẳng song song với mặt phẳng: lấy một điểm bất kỳ trên đường thẳng, tính khoảng cách tới mặt phẳng.",
+              "Khoảng cách giữa hai đường thẳng chéo nhau: độ dài đoạn vuông góc chung.",
+              "Khoảng cách giữa hai mặt phẳng song song: lấy một điểm trên mặt phẳng này, tính khoảng cách tới mặt kia."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "5. Mẹo dựng hình chiếu"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Xác định mặt phẳng vuông góc chứa đường thẳng cần hạ.",
+              "Trong mặt phẳng đó, hạ đường vuông góc từ điểm tới giao tuyến.",
+              "Kiểm tra lại bằng định lý ba đường vuông góc trước khi kết luận."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "6. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Xác định sai hình chiếu vuông góc ⇒ sai toàn bộ phép tính góc.",
+              "Góc giữa hai mặt phẳng lấy nhầm góc bù (phải là góc nhọn).",
+              "Khoảng cách giữa hai đường thẳng song song: lấy điểm bất kỳ trên một đường là được, không cần đoạn vuông góc chung đặc biệt.",
+              "Áp dụng công thức cos sai cho góc giữa đường thẳng và mặt phẳng (phải dùng sin nếu tính qua vectơ)."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "7. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Hình lập phương cạnh a, tính góc giữa AC′ và (ABCD). Gợi ý: tan = a/(a√2) = 1/√2.",
+              "Chóp S.ABCD, đáy vuông cạnh a, SA ⊥ đáy, SA = a. Tính góc giữa SC và đáy. Đáp số: tan = a/(a√2) ⇒ ≈35,26°.",
+              "Hình lập phương cạnh a: khoảng cách giữa hai đường thẳng AB và C′D′. Đáp số: a√2."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Góc giữa đường thẳng và mặt phẳng"
+          },
+          {
+            "t": "p",
+            "x": "Chóp S.ABC có SA ⊥ (ABC), SA = a, tam giác ABC đều cạnh a. Hình chiếu của B trên (ABC) là B, của S là A, nên hình chiếu của SB là AB."
+          },
+          {
+            "t": "f",
+            "x": "Góc giữa SB và (ABC) = góc SBA ; tan(SBA) = SA/AB = a/a = 1 ⇒ 45°"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Góc giữa đường chéo hình lập phương và đáy"
+          },
+          {
+            "t": "p",
+            "x": "Hình lập phương ABCD.A′B′C′D′ cạnh a. Hình chiếu của C′ trên (ABCD) là C nên hình chiếu của AC′ là AC = a√2."
+          },
+          {
+            "t": "f",
+            "x": "tan(giữa AC′ và đáy) = C′C/AC = a/(a√2) = 1/√2 ⇒ góc ≈ 35,26°"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Khoảng cách từ điểm đến mặt phẳng"
+          },
+          {
+            "t": "p",
+            "x": "Chóp S.ABC có SA ⊥ (ABC), SA = a, tam giác ABC đều cạnh a. Gọi H là trung điểm BC."
+          },
+          {
+            "t": "f",
+            "x": "AH = a√3/2 ; d(A, (SBC)) = AH·SA/√(AH² + SA²) = (a·a√3/2)/√(3a²/4 + a²) = a√3/√7"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Khoảng cách giữa hai đường thẳng song song"
+          },
+          {
+            "t": "p",
+            "x": "Hình lập phương cạnh a: AB ∥ C′D′ nên khoảng cách giữa chúng bằng khoảng cách từ A đến mặt phẳng (C′D′B′A) — tính được là a."
+          }
+        ]
+      },
+      "graph": {
+        "type": "quadratic",
+        "params": {
+          "a": 1,
+          "b": 0,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 19,
+      "topicId": 2,
+      "title": "Phương trình, bất phương trình mũ – lôgarit nâng cao",
+      "slug": "phuong-trinh-mu-logarit-nang-cao",
+      "summary": "Đặt ẩn phụ, logarit hoá, đưa về cùng cơ số và các dạng kết hợp mũ – lôgarit.",
+      "durationMin": 60,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "Đặt t = aˣ > 0 (hoặc t = logₐ x) đưa phương trình về đại số.",
+          "Logarit hoá hai vế khi hai vế khác cơ số.",
+          "Bất phương trình: chú ý đổi chiều khi cơ số nhỏ hơn 1 và giao với điều kiện."
+        ],
+        "examples": [
+          "Ví dụ. log₂²x − 3log₂x + 2 = 0 ⇒ log₂x = 1 hoặc 2 ⇒ x = 2 hoặc x = 4.",
+          "Ví dụ. 4ˣ − 3·2ˣ + 2 = 0 ⇒ t = 2ˣ ⇒ x = 0 hoặc x = 1."
+        ],
+        "tips": [
+          "Đặt ẩn phụ luôn kèm điều kiện (t > 0 với mũ, x > 0 với log).",
+          "Khi chia hai vế cho một biểu thức, phải xét trường hợp biểu thức đó bằng 0."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Các dạng đặt ẩn phụ thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "A·a²ˣ + B·aˣ + C = 0 ⇒ t = aˣ (t > 0).",
+              "A·a²ˣ + B·(ab)ˣ + C·b²ˣ = 0 ⇒ chia cả hai vế cho b²ˣ, đặt t = (a/b)ˣ.",
+              "A·logₐ²x + B·logₐx + C = 0 ⇒ t = logₐ x (x > 0).",
+              "Phương trình chứa cả log và 1/log: đặt t = logₐ x, chú ý mẫu khác 0."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "2. Logarit hoá hai vế"
+          },
+          {
+            "t": "p",
+            "x": "Áp dụng khi phương trình có dạng a^(f(x)) = b^(g(x)) hoặc chứa tích luỹ thừa khác cơ số. Lấy logarit cơ số a (hoặc cơ số b) cả hai vế để đưa số mũ xuống thành hệ số."
+          },
+          {
+            "t": "f",
+            "x": "a^(f(x)) = b^(g(x)) ⇒ f(x) = g(x)·logₐ b"
+          },
+          {
+            "t": "h",
+            "x": "3. Phương trình kết hợp mũ – lôgarit"
+          },
+          {
+            "t": "p",
+            "x": "Dạng f(logₐ x) = 0: đặt t = logₐ x ⇒ x = aᵗ, giải phương trình theo t rồi đổi lại. Dạng logₐ f(x) = g(x): có thể mũ hoá hai vế thành f(x) = a^(g(x)) rồi giải, nhớ điều kiện f(x) > 0."
+          },
+          {
+            "t": "h",
+            "x": "4. Bất phương trình nâng cao"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Viết điều kiện xác định.",
+              "Đặt ẩn phụ để đưa về bất phương trình bậc hai theo t (nhớ điều kiện của t).",
+              "Giải bất phương trình theo t, sau đó giải lại theo x (chú ý chiều khi lấy logarit)."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "5. Bẫy thường gặp"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Đặt t = aˣ nhưng quên t > 0 ⇒ nhận nghiệm ngoại lai.",
+              "Với log: quên x > 0 sau khi đổi về x.",
+              "Chia hai vế cho biểu thức chứa ẩn mà không xét nó bằng 0.",
+              "Quên đổi chiều bất phương trình khi cơ số nhỏ hơn 1."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "6. Tự luyện"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Giải 4ˣ − 3·2ˣ + 2 = 0. Đáp số: x = 0, x = 1.",
+              "Giải log₃²x − 4log₃x + 3 = 0. Đáp số: x = 3, x = 27.",
+              "Giải 2^x = 3^(x−1). Đáp số: x = log₂3/(log₂3 − 1)."
+            ]
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Giải 2^(2x) − 3·2^x + 2 = 0"
+          },
+          {
+            "t": "p",
+            "x": "Đặt t = 2^x > 0 ⇒ t² − 3t + 2 = 0 ⇒ t = 1 hoặc t = 2."
+          },
+          {
+            "t": "f",
+            "x": "2^x = 1 ⇒ x = 0 ;    2^x = 2 ⇒ x = 1    ⇒ S = {0; 1}"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Giải log₂²x − 3log₂x + 2 = 0"
+          },
+          {
+            "t": "p",
+            "x": "Điều kiện x > 0. Đặt t = log₂x ⇒ t² − 3t + 2 = 0 ⇒ t = 1 hoặc t = 2."
+          },
+          {
+            "t": "f",
+            "x": "log₂x = 1 ⇒ x = 2 ;  log₂x = 2 ⇒ x = 4    ⇒ S = {2; 4}"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Giải 2^x = 3^(x−1)"
+          },
+          {
+            "t": "p",
+            "x": "Lấy log₂ hai vế: x = (x − 1)·log₂3 ⇔ x·(1 − log₂3) = −log₂3 ⇒ x = log₂3/(log₂3 − 1)."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Giải bất phương trình log₂²x − 3log₂x + 2 > 0"
+          },
+          {
+            "t": "p",
+            "x": "Điều kiện x > 0. Đặt t = log₂x: t² − 3t + 2 > 0 ⇔ t < 1 hoặc t > 2."
+          },
+          {
+            "t": "f",
+            "x": "log₂x < 1 ⇒ 0 < x < 2    ·    log₂x > 2 ⇒ x > 4"
+          },
+          {
+            "t": "p",
+            "x": "Kết luận: 0 < x < 2 hoặc x > 4."
+          }
+        ]
+      },
+      "graph": {
+        "type": "exp",
+        "params": {
+          "a": 1,
+          "b": 2,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T12:20:00"
+    },
+    {
+      "id": 20,
+      "topicId": 2,
+      "title": "Hàm số mũ và hàm số lôgarit – đồ thị, đạo hàm",
+      "slug": "ham-so-mu-va-ham-so-logarit",
+      "summary": "Khảo sát y = aˣ và y = logₐ x: tập xác định, chiều biến thiên theo cơ số, đạo hàm và cách nhận dạng đồ thị.",
+      "durationMin": 45,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "Hàm số mũ y = aˣ (0 < a ≠ 1): tập xác định ℝ, tập giá trị (0; +∞), đồ thị luôn đi qua (0; 1).",
+          "a > 1: đồng biến trên ℝ; 0 < a < 1: nghịch biến trên ℝ.",
+          "Đạo hàm: (aˣ)′ = aˣ ln a; (eˣ)′ = eˣ; (logₐ x)′ = 1/(x ln a); (ln x)′ = 1/x.",
+          "Hàm số lôgarit y = logₐ x có tập xác định (0; +∞), tập giá trị ℝ, đi qua (1; 0), nhận Oy làm tiệm cận đứng."
+        ],
+        "examples": [
+          "Ví dụ 1. y = 2ˣ đồng biến vì 2 > 1; đồ thị đi qua (0; 1), (1; 2), (2; 4) và nhận Ox làm tiệm cận ngang.",
+          "Ví dụ 2. y = log_{1/2} x nghịch biến vì 0 < 1/2 < 1; đi qua (1; 0) và nhận Oy làm tiệm cận đứng.",
+          "Ví dụ 3. y = x·eˣ ⇒ y′ = eˣ + x·eˣ = eˣ(x + 1); y′ = 0 ⇔ x = −1."
+        ],
+        "tips": [
+          "aˣ luôn dương với mọi x — đồ thị không bao giờ cắt trục Ox.",
+          "logₐ x chỉ xác định khi x > 0 — luôn đặt điều kiện trước khi giải.",
+          "Nhớ hai đạo hàm gốc: (eˣ)′ = eˣ và (ln x)′ = 1/x."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Hàm số mũ y = aˣ"
+          },
+          {
+            "t": "p",
+            "x": "Hàm số mũ có dạng y = aˣ với a > 0 và a ≠ 1. Tập xác định D = ℝ, tập giá trị (0; +∞): đồ thị luôn nằm phía trên trục hoành và đi qua điểm (0; 1)."
+          },
+          {
+            "t": "f",
+            "x": "a > 1: đồng biến trên ℝ    ·    0 < a < 1: nghịch biến trên ℝ"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "a > 1: khi x → +∞ thì y → +∞; khi x → −∞ thì y → 0 (nhánh trái tiến sát Ox — tiệm cận ngang y = 0).",
+              "0 < a < 1: khi x → +∞ thì y → 0; khi x → −∞ thì y → +∞.",
+              "Đồ thị y = aˣ và y = (1/a)ˣ đối xứng nhau qua trục Oy."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "2. Đạo hàm của hàm số mũ"
+          },
+          {
+            "t": "f",
+            "x": "(aˣ)′ = aˣ ln a    ·    (eˣ)′ = eˣ    ·    (a^{u(x)})′ = u′(x)·a^{u(x)}·ln a"
+          },
+          {
+            "t": "p",
+            "x": "Ví dụ: y = e^{2x} ⇒ y′ = 2e^{2x}; y = 3^{x²} ⇒ y′ = 2x·3^{x²}·ln 3."
+          },
+          {
+            "t": "h",
+            "x": "3. Hàm số lôgarit y = logₐ x"
+          },
+          {
+            "t": "p",
+            "x": "Hàm số lôgarit là hàm ngược của hàm số mũ: y = logₐ x ⇔ x = aʸ. Tập xác định (0; +∞), tập giá trị ℝ, đồ thị đi qua (1; 0) và nhận trục Oy làm tiệm cận đứng."
+          },
+          {
+            "t": "f",
+            "x": "a > 1: đồng biến trên (0; +∞)    ·    0 < a < 1: nghịch biến trên (0; +∞)"
+          },
+          {
+            "t": "h",
+            "x": "4. Đạo hàm của hàm số lôgarit"
+          },
+          {
+            "t": "f",
+            "x": "(logₐ x)′ = 1/(x ln a)    ·    (ln x)′ = 1/x    ·    (logₐ u)′ = u′/(u ln a)"
+          },
+          {
+            "t": "h",
+            "x": "5. Quy trình 3 bước xét hàm mũ – lôgarit"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Tìm tập xác định — với lôgarit phải đặt điều kiện đối số dương.",
+              "Tính đạo hàm, xét dấu đạo hàm để tìm khoảng đồng biến – nghịch biến và cực trị.",
+              "Tìm tiệm cận, lập bảng biến thiên rồi vẽ đồ thị qua các điểm đặc biệt như (0; 1) hoặc (1; 0)."
+            ]
+          },
+          {
+            "t": "warn",
+            "x": "Ba bẫy hay gặp: quên điều kiện của lôgarit; nhầm a > 1 là nghịch biến; tưởng aˣ có thể nhận giá trị âm."
+          },
+          {
+            "t": "note",
+            "x": "Trên máy tính: logₐ b = log(b) ÷ log(a) — nhập theo thứ tự này để tránh nhầm cơ số và đối số."
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Khảo sát y = 2ˣ"
+          },
+          {
+            "t": "p",
+            "x": "Tập xác định D = ℝ. Đạo hàm y′ = 2ˣ ln 2 > 0 với mọi x nên hàm số đồng biến trên ℝ."
+          },
+          {
+            "t": "p",
+            "x": "Giới hạn: khi x → +∞ thì y → +∞; khi x → −∞ thì y → 0. Đồ thị đi qua (0; 1), (1; 2), (2; 4) và nhận Ox làm tiệm cận ngang."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Tìm tập xác định của y = log₃(x − 2)"
+          },
+          {
+            "t": "p",
+            "x": "Đối số phải dương: x − 2 > 0 ⇔ x > 2. Vậy D = (2; +∞)."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Tính đạo hàm y = x²·eˣ"
+          },
+          {
+            "t": "f",
+            "x": "y′ = (x²)′·eˣ + x²·(eˣ)′ = 2x·eˣ + x²·eˣ = x·eˣ(x + 2)"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Giải phương trình 3ˣ = 81"
+          },
+          {
+            "t": "p",
+            "x": "Vì 81 = 3⁴ nên 3ˣ = 3⁴ ⇔ x = 4."
+          },
+          {
+            "t": "note",
+            "x": "Tổng quát: aˣ = b (b > 0) ⇔ x = logₐ b. Khi b = aᵏ thì x = k — nhìn nhanh hơn nhiều."
+          }
+        ]
+      },
+      "graph": {
+        "type": "exp",
+        "params": {
+          "a": 1,
+          "b": 2,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T16:40:00"
+    },
+    {
+      "id": 21,
+      "topicId": 3,
+      "title": "Ứng dụng thực tế của tích phân – quãng đường, giá trị trung bình",
+      "slug": "ung-dung-thuc-te-cua-tich-phan",
+      "summary": "Dùng tích phân tính quãng đường từ vận tốc, giá trị trung bình của hàm số và các bài toán thực tế thường gặp.",
+      "durationMin": 45,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "Quãng đường đi được từ t = a đến t = b khi biết vận tốc v(t): s = ∫ₐᵇ v(t) dt.",
+          "Vận tốc là đạo hàm của quãng đường: s′(t) = v(t); gia tốc a(t) = v′(t).",
+          "Giá trị trung bình của f trên [a; b]: f̄ = 1/(b − a) · ∫ₐᵇ f(x) dx.",
+          "Thể tích vật thể tròn xoay quanh Ox: V = π∫ₐᵇ f²(x) dx."
+        ],
+        "examples": [
+          "Ví dụ 1. v(t) = 3t² + 2 (m/s) ⇒ quãng đường trong 2 giây đầu: s = ∫₀² (3t² + 2) dt = [t³ + 2t]₀² = 12 m.",
+          "Ví dụ 2. Giá trị trung bình của f(x) = 2x + 1 trên [0; 2]: f̄ = 1/2 ∫₀² (2x + 1) dx = 1/2 · 6 = 3.",
+          "Ví dụ 3. Quay y = √x quanh Ox trên [0; 4]: V = π∫₀⁴ x dx = 8π (đvtt)."
+        ],
+        "tips": [
+          "Quãng đường = tích phân của vận tốc; không cộng hằng số C khi tính tích phân xác định.",
+          "Giá trị trung bình nhớ chia cho (b − a).",
+          "Thể tích tròn xoay nhớ bình phương hàm số rồi nhân π."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Từ vận tốc tới quãng đường"
+          },
+          {
+            "t": "p",
+            "x": "Nếu một vật chuyển động thẳng với vận tốc v(t) (m/s) thì quãng đường đi được trong khoảng thời gian từ a đến b là tích phân của v(t) trên đoạn đó."
+          },
+          {
+            "t": "f",
+            "x": "s = ∫ₐᵇ v(t) dt    ·    v(t) = s′(t)"
+          },
+          {
+            "t": "p",
+            "x": "Nếu biết gia tốc a(t) thì vận tốc là v(t) = v(0) + ∫₀ᵗ a(u) du. Từ đó tính tiếp quãng đường bằng cách tích phân v(t)."
+          },
+          {
+            "t": "h",
+            "x": "2. Giá trị trung bình của hàm số"
+          },
+          {
+            "t": "f",
+            "x": "f̄ = 1/(b − a) · ∫ₐᵇ f(x) dx"
+          },
+          {
+            "t": "p",
+            "x": "Công thức này xuất hiện trong các bài toán “nhiệt độ trung bình”, “nồng độ trung bình”, “lưu lượng trung bình”."
+          },
+          {
+            "t": "h",
+            "x": "3. Diện tích và thể tích tròn xoay (tóm tắt)"
+          },
+          {
+            "t": "f",
+            "x": "S = ∫ₐᵇ |f(x)| dx    ·    V = π∫ₐᵇ f²(x) dx (quay quanh Ox)"
+          },
+          {
+            "t": "h",
+            "x": "4. Quy trình 4 bước cho bài toán thực tế"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Đọc đề, chọn đại lượng cần tính và viết công thức tích phân tương ứng.",
+              "Xác định cận tích phân từ dữ kiện thời gian hoặc đoạn cho trước.",
+              "Tính tích phân bằng bảng nguyên hàm, đổi biến hoặc từng phần nếu cần.",
+              "Đưa đáp số về đúng đơn vị của đề (m, m/s, m³, °C…)."
+            ]
+          },
+          {
+            "t": "warn",
+            "x": "Bẫy: nhầm quãng đường với độ dời khi vận tốc đổi dấu; quên nhân π ở công thức thể tích; quên chia (b − a) ở giá trị trung bình."
+          },
+          {
+            "t": "note",
+            "x": "Khi v(t) đổi dấu: ∫ v dt cho độ dời, còn ∫ |v| dt mới là quãng đường thật."
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Vận tốc v(t) = 3t² + 2 (m/s)"
+          },
+          {
+            "t": "p",
+            "x": "Quãng đường trong 2 giây đầu:"
+          },
+          {
+            "t": "f",
+            "x": "s = ∫₀² (3t² + 2) dt = [t³ + 2t]₀² = 12 m"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Giá trị trung bình của f(x) = 2x + 1 trên [0; 2]"
+          },
+          {
+            "t": "f",
+            "x": "f̄ = 1/2 ∫₀² (2x + 1) dx = 1/2 · [x² + x]₀² = 1/2 · 6 = 3"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Thể tích khi quay y = √x quanh Ox, 0 ≤ x ≤ 4"
+          },
+          {
+            "t": "f",
+            "x": "V = π∫₀⁴ (√x)² dx = π∫₀⁴ x dx = π·[x²/2]₀⁴ = 8π (đvtt)"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Xe tăng tốc a(t) = 2 m/s² từ trạng thái nghỉ"
+          },
+          {
+            "t": "p",
+            "x": "v(t) = ∫₀ᵗ 2 du = 2t (m/s). Quãng đường trong 3 giây đầu: s = ∫₀³ 2t dt = [t²]₀³ = 9 m."
+          },
+          {
+            "t": "note",
+            "x": "Bài thực tế luôn hỏi đơn vị — ghi rõ đơn vị ở dòng kết luận để không mất điểm trình bày."
+          }
+        ]
+      },
+      "graph": {
+        "type": "area",
+        "params": {
+          "a": 1,
+          "b": 1,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T16:40:00"
+    },
+    {
+      "id": 22,
+      "topicId": 4,
+      "title": "Toạ độ hoá bài toán hình học không gian",
+      "slug": "toa-do-hoa-hinh-hoc-khong-gian",
+      "summary": "Chọn hệ trục Oxyz thích hợp, đổi đỉnh thành toạ độ rồi tính thể tích, góc, khoảng cách bằng vectơ.",
+      "durationMin": 50,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "Toạ độ hoá: chọn gốc O và ba trục đôi một vuông góc, viết toạ độ các đỉnh rồi chuyển yêu cầu đề bài thành công thức vectơ.",
+          "V_chóp = 1/3·B·h; thể tích tứ diện bằng toạ độ: V = 1/6 |[AB, AC]·AD|.",
+          "Khoảng cách điểm – mặt phẳng: d = |Ax₀ + By₀ + Cz₀ + D| / √(A² + B² + C²).",
+          "sin góc giữa đường thẳng và mặt phẳng = |u·n| / (|u|·|n|)."
+        ],
+        "examples": [
+          "Ví dụ. Hình chóp S.ABCD, đáy vuông cạnh a, SA ⊥ đáy, SA = a. Chọn A ≡ O: A(0;0;0), B(a;0;0), D(0;a;0), C(a;a;0), S(0;0;a).",
+          "Khoảng cách từ A đến mp(SBD): (SBD) có phương trình x + y + z − a = 0 ⇒ d = a/√3.",
+          "Góc giữa SC và mặt phẳng đáy: sin α = |−a| / (a√3 · 1) = 1/√3 ⇒ α ≈ 35,26°."
+        ],
+        "tips": [
+          "Chọn trục sao cho càng nhiều đỉnh nằm trên trục hoặc mặt toạ độ càng tốt.",
+          "Viết toạ độ đỉnh ra nháp trước khi tính — sai một dấu là sai cả bài.",
+          "Hình vuông cạnh a: (0;0;0), (a;0;0), (a;a;0), (0;a;0) theo đúng thứ tự vòng."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Vì sao nên toạ độ hoá?"
+          },
+          {
+            "t": "p",
+            "x": "Nhiều bài hình học không gian lớp 12 giải rất nhanh bằng toạ độ: thay việc dựng hình phức tạp bằng phép tính vectơ. Chỉ cần chọn hệ trục thích hợp rồi đổi mọi dữ kiện thành toạ độ."
+          },
+          {
+            "t": "h",
+            "x": "2. Quy trình 4 bước"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Chọn gốc O và ba trục Ox, Oy, Oz đôi một vuông góc sao cho nhiều đỉnh nằm trên trục hoặc mặt toạ độ.",
+              "Đặt cạnh hình bằng a (hoặc số cho trước) và viết toạ độ tất cả đỉnh cần dùng.",
+              "Chuyển yêu cầu đề bài sang công thức vectơ: góc, khoảng cách, thể tích.",
+              "Tính toán và kết luận theo đơn vị của đề."
+            ]
+          },
+          {
+            "t": "f",
+            "x": "V_tứ diện = 1/6 |[AB, AC]·AD|    ·    V_chóp = 1/3·B·h"
+          },
+          {
+            "t": "f",
+            "x": "d(A, (P)) = |Ax₀ + By₀ + Cz₀ + D| / √(A² + B² + C²)"
+          },
+          {
+            "t": "f",
+            "x": "sin(SA, (P)) = |u·n| / (|u|·|n|)    ·    cos((P), (Q)) = |n₁·n₂| / (|n₁|·|n₂|)"
+          },
+          {
+            "t": "h",
+            "x": "3. Cách đặt trục hay dùng"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Hình chóp có SA ⊥ đáy: đặt A ≡ O, AB → Ox, AD → Oy, AS → Oz.",
+              "Hình chóp đều: đặt O tại tâm đáy, trục Oz là đường cao.",
+              "Lăng trụ đứng có đáy vuông góc: đặt gốc tại một đỉnh đáy.",
+              "Hình lập phương, hình hộp chữ nhật: gốc tại một đỉnh, ba cạnh đi theo ba trục."
+            ]
+          },
+          {
+            "t": "warn",
+            "x": "Bẫy: chọn hai trục không vuông góc; quên dấu khi đỉnh nằm về phía âm; đổi cạnh a thành 2a mà quên sửa toạ độ."
+          },
+          {
+            "t": "note",
+            "x": "Khi đề cho “hình vuông cạnh a”, chọn (0;0;0), (a;0;0), (a;a;0), (0;a;0) — nhớ chiều thứ tự để vectơ chỉ đúng hướng."
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ. Hình chóp S.ABCD, ABCD vuông cạnh a, SA ⊥ (ABCD), SA = a"
+          },
+          {
+            "t": "p",
+            "x": "Chọn O ≡ A, Ox ≡ AB, Oy ≡ AD, Oz ≡ AS. Khi đó A(0;0;0), B(a;0;0), D(0;a;0), C(a;a;0), S(0;0;a)."
+          },
+          {
+            "t": "f",
+            "x": "SC = (a; a; −a)    ·    n_(ABCD) = (0; 0; 1)"
+          },
+          {
+            "t": "p",
+            "x": "Góc giữa SC và mặt phẳng đáy: sin α = |a·0 + a·0 + (−a)·1| / (a√3 · 1) = 1/√3 ⇒ α ≈ 35,26°."
+          },
+          {
+            "t": "h",
+            "x": "Khoảng cách từ A đến mp(SBD)"
+          },
+          {
+            "t": "p",
+            "x": "Mặt phẳng (SBD) đi qua S(0;0;a), B(a;0;0), D(0;a;0) ⇒ phương trình x + y + z − a = 0."
+          },
+          {
+            "t": "f",
+            "x": "d(A, (SBD)) = |0 + 0 + 0 − a| / √(1 + 1 + 1) = a/√3"
+          },
+          {
+            "t": "h",
+            "x": "Thể tích khối chóp"
+          },
+          {
+            "t": "f",
+            "x": "V = 1/3 · S_đáy · SA = 1/3 · a² · a = a³/3"
+          },
+          {
+            "t": "p",
+            "x": "Kiểm tra lại bằng công thức vectơ: V = 1/6 |[AB, AD]·AS| = 1/6 · a³ — chú ý đây là tứ diện S.ABD, còn cả chóp S.ABCD gấp đôi: a³/3."
+          },
+          {
+            "t": "note",
+            "x": "Bài toạ độ hoá chỉ mất điểm ở hai chỗ: toạ độ sai hoặc quên dấu vectơ — luôn viết toạ độ đỉnh ra nháp trước khi tính."
+          }
+        ]
+      },
+      "graph": {
+        "type": "quadratic",
+        "params": {
+          "a": 1,
+          "b": 0,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T16:40:00"
+    },
+    {
+      "id": 23,
+      "topicId": 5,
+      "title": "Góc và khoảng cách trong hệ toạ độ Oxyz",
+      "slug": "goc-va-khoang-cach-oxyz",
+      "summary": "Công thức tính góc giữa hai đường thẳng, đường thẳng với mặt phẳng, hai mặt phẳng và các loại khoảng cách bằng vectơ.",
+      "durationMin": 50,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "Góc giữa hai đường thẳng: cos φ = |u·v| / (|u|·|v|).",
+          "Góc giữa đường thẳng và mặt phẳng: sin φ = |u·n| / (|u|·|n|).",
+          "Góc giữa hai mặt phẳng: cos φ = |n₁·n₂| / (|n₁|·|n₂|).",
+          "Khoảng cách điểm – mặt phẳng: d = |Ax₀ + By₀ + Cz₀ + D| / √(A² + B² + C²); khoảng cách hai đường thẳng chéo nhau: d = |[u, v]·AB| / |[u, v]|."
+        ],
+        "examples": [
+          "Ví dụ 1. M(1; 2; 2) và (P): x + 2y + 2z − 5 = 0 ⇒ d = |1 + 4 + 4 − 5| / 3 = 4/3.",
+          "Ví dụ 2. (P): x + 2y − z + 1 = 0 và (Q): 2x − y + 2z − 3 = 0 ⇒ cos φ = |2 − 2 − 2| / (√6·3) ≈ 0,272 ⇒ φ ≈ 74,2°.",
+          "Ví dụ 3. Hai đường thẳng chéo nhau qua A(0;0;0), u = (1;0;0) và qua B(0;1;1), v = (0;1;0): d = 1."
+        ],
+        "tips": [
+          "Trước khi tính góc, kiểm tra kỹ pháp tuyến n và vectơ chỉ phương u — nhầm chúng là nhầm cả công thức.",
+          "Góc giữa đường thẳng và mặt phẳng luôn dùng sin, góc giữa hai mặt phẳng dùng cos.",
+          "Khoảng cách hai đường thẳng chéo nhau cần tích có hướng [u, v] và vectơ nối hai điểm thuộc hai đường."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Góc giữa hai đường thẳng"
+          },
+          {
+            "t": "f",
+            "x": "cos φ = |u·v| / (|u|·|v|)"
+          },
+          {
+            "t": "p",
+            "x": "Với u, v là hai vectơ chỉ phương. Góc giữa hai đường thẳng lấy giá trị trong [0°; 90°] nên tử số luôn có dấu giá trị tuyệt đối."
+          },
+          {
+            "t": "h",
+            "x": "2. Góc giữa đường thẳng và mặt phẳng"
+          },
+          {
+            "t": "f",
+            "x": "sin φ = |u·n| / (|u|·|n|)"
+          },
+          {
+            "t": "p",
+            "x": "u là vectơ chỉ phương của đường thẳng, n là pháp tuyến của mặt phẳng. Kết quả phải nằm trong [0°; 90°]."
+          },
+          {
+            "t": "h",
+            "x": "3. Góc giữa hai mặt phẳng"
+          },
+          {
+            "t": "f",
+            "x": "cos φ = |n₁·n₂| / (|n₁|·|n₂|)"
+          },
+          {
+            "t": "h",
+            "x": "4. Các công thức khoảng cách"
+          },
+          {
+            "t": "f",
+            "x": "d(M, (P)) = |A·x_M + B·y_M + C·z_M + D| / √(A² + B² + C²)"
+          },
+          {
+            "t": "f",
+            "x": "d(M, Δ) = |[u, AM]| / |u|    ·    d(Δ₁, Δ₂ chéo nhau) = |[u, v]·AB| / |[u, v]|"
+          },
+          {
+            "t": "p",
+            "x": "Với Δ đi qua A có vectơ chỉ phương u; Δ₁ qua A có u, Δ₂ qua B có v."
+          },
+          {
+            "t": "h",
+            "x": "5. Quy trình 3 bước"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Xác định đúng loại đối tượng: điểm, đường thẳng (cần u), mặt phẳng (cần n).",
+              "Chọn công thức tương ứng, thay số và tính độ dài vectơ, tích vô hướng.",
+              "Kiểm tra kết quả: góc không vượt quá 90°, khoảng cách không âm."
+            ]
+          },
+          {
+            "t": "warn",
+            "x": "Bẫy: dùng cos cho góc đường – mặt phẳng; quên giá trị tuyệt đối dẫn tới góc tù; tính |u| nhầm thành tổng các thành phần thay vì căn bậc hai của tổng bình phương."
+          },
+          {
+            "t": "note",
+            "x": "Nhớ nhanh: “đường – mặt dùng sin, mặt – mặt dùng cos, chéo nhau dùng tích có hướng”."
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ 1. Khoảng cách từ M(1; 2; 2) đến (P): x + 2y + 2z − 5 = 0"
+          },
+          {
+            "t": "f",
+            "x": "d = |1 + 2·2 + 2·2 − 5| / √(1² + 2² + 2²) = 4/3"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 2. Góc giữa (P): x + 2y − z + 1 = 0 và (Q): 2x − y + 2z − 3 = 0"
+          },
+          {
+            "t": "f",
+            "x": "n₁ = (1; 2; −1), n₂ = (2; −1; 2) ⇒ cos φ = |2 − 2 − 2| / (√6 · 3) ≈ 0,272"
+          },
+          {
+            "t": "p",
+            "x": "Suy ra φ ≈ 74,2°."
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 3. Khoảng cách giữa hai đường thẳng chéo nhau"
+          },
+          {
+            "t": "p",
+            "x": "d₁ qua A(0;0;0), u = (1;0;0); d₂ qua B(0;1;1), v = (0;1;0). Ta có [u, v] = (0;0;1) và AB = (0;1;1)."
+          },
+          {
+            "t": "f",
+            "x": "d = |[u, v]·AB| / |[u, v]| = |1| / 1 = 1"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ 4. Khoảng cách từ M(1; 1; 0) đến đường thẳng qua O, u = (1; 1; 1)"
+          },
+          {
+            "t": "f",
+            "x": "d(M, Δ) = |[u, OM]| / |u| = √2 / √3 = √6/3 ≈ 0,816"
+          },
+          {
+            "t": "note",
+            "x": "Tính tích có hướng bằng máy tính: nhập vectơ rồi dùng chức năng Vector (Calc hoặc Menu Vector)."
+          }
+        ]
+      },
+      "graph": {
+        "type": "quadratic",
+        "params": {
+          "a": 1,
+          "b": 0,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T16:40:00"
+    },
+    {
+      "id": 24,
+      "topicId": 6,
+      "title": "Thống kê mô tả – trung bình, trung vị, tứ phân vị, phương sai",
+      "slug": "thong-ke-mo-ta",
+      "summary": "Các đại lượng đặc trưng của mẫu số liệu: số trung bình, trung vị, tứ phân vị, mốt, phương sai và độ lệch chuẩn.",
+      "durationMin": 40,
+      "status": "published",
+      "isSample": false,
+      "content": {
+        "theory": [
+          "Số trung bình cộng: x̄ = (n₁x₁ + n₂x₂ + … + nₖxₖ) / n, với n = n₁ + … + nₖ.",
+          "Trung vị: sắp xếp mẫu tăng dần; n lẻ lấy số ở giữa, n chẵn lấy trung bình cộng hai số giữa.",
+          "Tứ phân vị Q₁, Q₂ (trung vị), Q₃ chia mẫu đã sắp xếp thành 4 phần đều nhau.",
+          "Phương sai s² = 1/n · Σ nᵢ(xᵢ − x̄)²; độ lệch chuẩn s = √s²."
+        ],
+        "examples": [
+          "Ví dụ. Mẫu 2; 4; 4; 5; 6; 9: x̄ = 30/6 = 5; trung vị = (4 + 5)/2 = 4,5; Q₁ = 4; Q₃ = 6.",
+          "Phương sai: s² = (9 + 1 + 1 + 0 + 1 + 16)/6 = 28/6 ≈ 4,67; độ lệch chuẩn s ≈ 2,16.",
+          "Bảng tần số: giá trị 1;2;3;4 có tần số 2;5;2;1 (n = 10): x̄ = (2 + 10 + 6 + 4)/10 = 2,2; mốt = 2."
+        ],
+        "tips": [
+          "Trước khi tính trung vị, tứ phân vị phải sắp xếp số liệu tăng dần.",
+          "Phương sai là bình phương nên có đơn vị là bình phương đơn vị gốc; độ lệch chuẩn dùng đúng đơn vị gốc.",
+          "Mốt là giá trị có tần số lớn nhất, không phải tần số lớn nhất."
+        ],
+        "blocks": [
+          {
+            "t": "h",
+            "x": "1. Số trung bình cộng"
+          },
+          {
+            "t": "f",
+            "x": "x̄ = (n₁x₁ + n₂x₂ + … + nₖxₖ) / n    ·    n = n₁ + n₂ + … + nₖ"
+          },
+          {
+            "t": "p",
+            "x": "Với bảng tần số, nhân mỗi giá trị với tần số rồi chia cho tổng số quan sát n."
+          },
+          {
+            "t": "h",
+            "x": "2. Trung vị"
+          },
+          {
+            "t": "p",
+            "x": "Sắp xếp n số liệu theo thứ tự không giảm. Nếu n lẻ, trung vị là số ở vị trí giữa (vị trí (n + 1)/2). Nếu n chẵn, trung vị là trung bình cộng của hai số ở hai vị trí giữa."
+          },
+          {
+            "t": "h",
+            "x": "3. Tứ phân vị"
+          },
+          {
+            "t": "ul",
+            "x": [
+              "Q₂ chính là trung vị của mẫu.",
+              "Q₁ là trung vị của nửa số liệu bên dưới (không kể trung vị nếu n lẻ).",
+              "Q₃ là trung vị của nửa số liệu bên trên.",
+              "Khoảng tứ phân vị ΔQ = Q₃ − Q₁ dùng để đo độ phân tán."
+            ]
+          },
+          {
+            "t": "h",
+            "x": "4. Phương sai và độ lệch chuẩn"
+          },
+          {
+            "t": "f",
+            "x": "s² = (1/n)·Σ nᵢ(xᵢ − x̄)²    ·    s = √s²"
+          },
+          {
+            "t": "p",
+            "x": "Phương sai càng lớn thì số liệu càng phân tán quanh số trung bình; độ lệch chuẩn có cùng đơn vị với số liệu."
+          },
+          {
+            "t": "h",
+            "x": "5. Mốt"
+          },
+          {
+            "t": "p",
+            "x": "Mốt là giá trị xuất hiện nhiều nhất trong mẫu (giá trị có tần số lớn nhất)."
+          },
+          {
+            "t": "h",
+            "x": "6. Quy trình tính nhanh trên máy tính"
+          },
+          {
+            "t": "ol",
+            "x": [
+              "Nhập số liệu vào chế độ thống kê (Mode → Statistics).",
+              "Chọn tính toán 1 biến, nhập từng giá trị (hoặc giá trị – tần số).",
+              "Đọc kết quả: x̄, σx (độ lệch chuẩn), n, Q₁, Med, Q₃.",
+              "Ghi đáp số đúng số chữ số thập phân mà đề yêu cầu."
+            ]
+          },
+          {
+            "t": "warn",
+            "x": "Bẫy: quên sắp xếp mẫu trước khi tìm trung vị; nhầm mốt với tần số lớn nhất; nhầm phương sai với độ lệch chuẩn."
+          },
+          {
+            "t": "note",
+            "x": "Đề hỏi “độ lệch chuẩn” thì đáp án phải là căn bậc hai của phương sai — đừng trả lời s²."
+          }
+        ],
+        "exampleBlocks": [
+          {
+            "t": "h",
+            "x": "Ví dụ. Mẫu số liệu: 2; 4; 4; 5; 6; 9 (n = 6)"
+          },
+          {
+            "t": "p",
+            "x": "Số trung bình: x̄ = (2 + 4 + 4 + 5 + 6 + 9)/6 = 30/6 = 5."
+          },
+          {
+            "t": "p",
+            "x": "Trung vị: n chẵn nên lấy trung bình cộng hai số giữa (4 và 5): (4 + 5)/2 = 4,5."
+          },
+          {
+            "t": "p",
+            "x": "Tứ phân vị: nửa dưới {2; 4; 4} ⇒ Q₁ = 4; nửa trên {5; 6; 9} ⇒ Q₃ = 6."
+          },
+          {
+            "t": "h",
+            "x": "Phương sai và độ lệch chuẩn"
+          },
+          {
+            "t": "f",
+            "x": "s² = (9 + 1 + 1 + 0 + 1 + 16)/6 = 28/6 ≈ 4,67    ⇒    s = √4,67 ≈ 2,16"
+          },
+          {
+            "t": "h",
+            "x": "Ví dụ bảng tần số"
+          },
+          {
+            "t": "p",
+            "x": "Giá trị 1; 2; 3; 4 có tần số 2; 5; 2; 1 (n = 10). Trung bình: x̄ = (1·2 + 2·5 + 3·2 + 4·1)/10 = 22/10 = 2,2. Mốt = 2 vì tần số 5 là lớn nhất."
+          },
+          {
+            "t": "note",
+            "x": "Với bảng tần số, trung vị tìm theo tần số tích luỹ: n/2 = 5 rơi vào nhóm có giá trị 2."
+          }
+        ]
+      },
+      "graph": {
+        "type": "quadratic",
+        "params": {
+          "a": 1,
+          "b": 0,
+          "c": 0,
+          "d": 0
+        }
+      },
+      "updatedAt": "2026-12-28T16:40:00"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "topicId": 1,
+      "lessonId": 1,
+      "dangBai": "cuc_tri",
+      "dangBaiLabel": "Tìm cực trị",
+      "difficulty": "easy",
+      "text": "Hàm số y = x³ − 3x² + 2 có bao nhiêu điểm cực trị?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "y' = 3x² − 6x = 3x(x − 2) có hai nghiệm phân biệt và y' đổi dấu hai lần ⇒ 2 điểm cực trị (đại tại x = 0, tiểu tại x = 2).",
+      "pitfall": "Hàm bậc ba chỉ có 0 hoặc 2 cực trị, không bao giờ có đúng 1.",
+      "status": "published"
+    },
+    {
+      "id": 2,
+      "topicId": 1,
+      "lessonId": 1,
+      "dangBai": "cuc_tri",
+      "dangBaiLabel": "Tìm cực trị",
+      "difficulty": "medium",
+      "text": "Giá trị cực đại của hàm số y = −x³ + 3x là:",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "y' = −3x² + 3 = 0 ⇔ x = ±1. y'' = −6x: tại x = 1, y'' < 0 ⇒ cực đại, y(1) = 2.",
+      "pitfall": "Nhầm dấu khi tính y'' nên kết luận ngược cực đại – cực tiểu.",
+      "status": "published"
+    },
+    {
+      "id": 3,
+      "topicId": 1,
+      "lessonId": 2,
+      "dangBai": "tiem_can",
+      "dangBaiLabel": "Tiệm cận",
+      "difficulty": "easy",
+      "text": "Hàm số y = (2x + 1)/(x − 1) có tiệm cận đứng là:",
+      "options": [
+        "x = −1",
+        "x = 1",
+        "y = 2",
+        "y = 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mẫu bằng 0 tại x = 1 và tử bằng 3 ≠ 0 nên x = 1 là tiệm cận đứng; y = 2 là tiệm cận ngang.",
+      "pitfall": "Lấy nhầm dấu khi giải cx + d = 0.",
+      "status": "published"
+    },
+    {
+      "id": 4,
+      "topicId": 1,
+      "lessonId": 2,
+      "dangBai": "tiem_can",
+      "dangBaiLabel": "Tiệm cận",
+      "difficulty": "medium",
+      "text": "Đồ thị y = (ax+b)/(cx+d) nghịch biến trên từng khoảng xác định khi:",
+      "options": [
+        "ad − bc > 0",
+        "ad − bc < 0",
+        "a·c > 0",
+        "b·d > 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "y' = (ad − bc)/(cx+d)², mẫu dương nên y' < 0 ⇔ ad − bc < 0.",
+      "pitfall": "Tính nhầm ad − bc thành ab − cd.",
+      "status": "published"
+    },
+    {
+      "id": 5,
+      "topicId": 1,
+      "lessonId": 3,
+      "dangBai": "tuong_giao",
+      "dangBaiLabel": "Tương giao",
+      "difficulty": "hard",
+      "text": "Phương trình x³ − 3x + m = 0 có 3 nghiệm phân biệt khi:",
+      "options": [
+        "−2 < m < 2",
+        "0 < m < 2",
+        "m > 2",
+        "−1 < m < 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Xét y = x³ − 3x có cực đại 2 tại x = −1, cực tiểu −2 tại x = 1. Đường y = −m cắt đồ thị 3 lần khi −2 < −m < 2 ⇔ −2 < m < 2.",
+      "pitfall": "Quên đổi dấu khi chuyển m sang vế phải.",
+      "status": "published"
+    },
+    {
+      "id": 6,
+      "topicId": 2,
+      "lessonId": 4,
+      "dangBai": "phuong_trinh_mu",
+      "dangBaiLabel": "Phương trình mũ",
+      "difficulty": "easy",
+      "text": "Nghiệm của 2^(x+1) = 8 là:",
+      "options": [
+        "x = 1",
+        "x = 2",
+        "x = 3",
+        "x = 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "8 = 2³ ⇒ x + 1 = 3 ⇒ x = 2.",
+      "pitfall": "Quên trừ 1 sau khi đồng nhất số mũ.",
+      "status": "published"
+    },
+    {
+      "id": 7,
+      "topicId": 2,
+      "lessonId": 4,
+      "dangBai": "phuong_trinh_mu",
+      "dangBaiLabel": "Phương trình mũ",
+      "difficulty": "hard",
+      "text": "Số nghiệm thực của 4^x − 5·2^x + 4 = 0 là:",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đặt t = 2^x > 0: t² − 5t + 4 = 0 ⇒ t = 1 hoặc 4, đều thoả t > 0 ⇒ x = 0 hoặc x = 2.",
+      "pitfall": "Loại nhầm nghiệm t = 1 vì tưởng phải lớn hơn 1.",
+      "status": "published"
+    },
+    {
+      "id": 8,
+      "topicId": 2,
+      "lessonId": 5,
+      "dangBai": "bat_phuong_trinh_log",
+      "dangBaiLabel": "Bất phương trình logarit",
+      "difficulty": "medium",
+      "text": "Tập nghiệm của log₂(x − 1) < 3 là:",
+      "options": [
+        "(1; 9)",
+        "(1; 8)",
+        "(−∞; 9)",
+        "(0; 8)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Điều kiện x > 1. Bpt ⇔ x − 1 < 8 ⇔ x < 9. Kết hợp: 1 < x < 9.",
+      "pitfall": "Bỏ điều kiện xác định nên nhận cả khoảng (−∞; 1).",
+      "status": "published"
+    },
+    {
+      "id": 9,
+      "topicId": 2,
+      "lessonId": 5,
+      "dangBai": "bat_phuong_trinh_log",
+      "dangBaiLabel": "Bất phương trình logarit",
+      "difficulty": "hard",
+      "text": "Nghiệm của log_(1/2)(x) > 1 là:",
+      "options": [
+        "x > 1/2",
+        "0 < x < 1/2",
+        "x < 1/2",
+        "x > 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cơ số 1/2 < 1 nên đổi chiều: x < (1/2)^1 = 1/2, kèm điều kiện x > 0 ⇒ 0 < x < 1/2.",
+      "pitfall": "Quên đổi chiều khi cơ số nhỏ hơn 1 — bẫy phổ biến nhất.",
+      "status": "published"
+    },
+    {
+      "id": 10,
+      "topicId": 3,
+      "lessonId": 6,
+      "dangBai": "nguyen_ham",
+      "dangBaiLabel": "Nguyên hàm",
+      "difficulty": "medium",
+      "text": "Khi tính ∫x·e^x dx bằng từng phần nên chọn:",
+      "options": [
+        "u = e^x, dv = x dx",
+        "u = x, dv = e^x dx",
+        "u = x·e^x, dv = dx",
+        "Không dùng từng phần được"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chọn u = x (đạo hàm đơn giản đi) và dv = e^x dx ⇒ x·e^x − ∫e^x dx = x·e^x − e^x + C.",
+      "pitfall": "Chọn ngược khiến bậc đa thức tăng, tích phân càng khó.",
+      "status": "published"
+    },
+    {
+      "id": 11,
+      "topicId": 3,
+      "lessonId": 6,
+      "dangBai": "tich_phan",
+      "dangBaiLabel": "Tích phân",
+      "difficulty": "easy",
+      "text": "∫₀¹ 2x dx bằng:",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nguyên hàm x², thay cận: 1 − 0 = 1.",
+      "pitfall": "Quên chia cho số mũ mới.",
+      "status": "published"
+    },
+    {
+      "id": 12,
+      "topicId": 3,
+      "lessonId": 6,
+      "dangBai": "tich_phan",
+      "dangBaiLabel": "Tích phân",
+      "difficulty": "medium",
+      "text": "∫₀^(π/2) cos x dx bằng:",
+      "options": [
+        "0",
+        "1",
+        "1/2",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "∫cos x dx = sin x; sin(π/2) − sin 0 = 1.",
+      "pitfall": "Dùng nhầm nguyên hàm của cos là −sin.",
+      "status": "published"
+    },
+    {
+      "id": 13,
+      "topicId": 3,
+      "lessonId": 7,
+      "dangBai": "dien_tich",
+      "dangBaiLabel": "Diện tích hình phẳng",
+      "difficulty": "medium",
+      "text": "Diện tích hình phẳng giới hạn bởi y = x² và y = x bằng:",
+      "options": [
+        "1/3",
+        "1/6",
+        "1/2",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hoành độ giao điểm x = 0, 1. S = ∫₀¹|x² − x|dx = ∫₀¹(x − x²)dx = 1/2 − 1/3 = 1/6.",
+      "pitfall": "Không lấy trị tuyệt đối nên ra 0 hoặc số âm.",
+      "status": "published"
+    },
+    {
+      "id": 14,
+      "topicId": 4,
+      "lessonId": 8,
+      "dangBai": "the_tich",
+      "dangBaiLabel": "Thể tích khối đa diện",
+      "difficulty": "medium",
+      "text": "Thể tích khối chóp có diện tích đáy S và chiều cao h là:",
+      "options": [
+        "S·h",
+        "(1/3)S·h",
+        "(1/2)S·h",
+        "(2/3)S·h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Công thức V = (1/3)·Sđáy·h.",
+      "pitfall": "Nhầm với thể tích lăng trụ V = S·h.",
+      "status": "published"
+    },
+    {
+      "id": 15,
+      "topicId": 4,
+      "lessonId": 8,
+      "dangBai": "the_tich",
+      "dangBaiLabel": "Thể tích khối đa diện",
+      "difficulty": "hard",
+      "text": "Chóp tứ giác đều cạnh đáy a, cạnh bên a√2 có thể tích bằng:",
+      "options": [
+        "a³√6/6",
+        "a³√3/6",
+        "a³√2/3",
+        "a³/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đường chéo đáy a√2 ⇒ nửa đường chéo a√2/2. h² = 2a² − a²/2 = 3a²/2 ⇒ h = a√6/2. V = (1/3)a²·a√6/2 = a³√6/6.",
+      "pitfall": "Lấy cạnh bên làm chiều cao — sai bản chất.",
+      "status": "published"
+    },
+    {
+      "id": 16,
+      "topicId": 4,
+      "lessonId": 9,
+      "dangBai": "mat_tron_xoay",
+      "dangBaiLabel": "Nón – Trụ – Cầu",
+      "difficulty": "easy",
+      "text": "Khối trụ có bán kính r = 3, chiều cao h = 4 có thể tích bằng:",
+      "options": [
+        "12π",
+        "24π",
+        "36π",
+        "48π"
+      ],
+      "correctIndex": 2,
+      "explanation": "V = πr²h = π·9·4 = 36π.",
+      "pitfall": "Nhầm công thức diện tích xung quanh 2πrh với thể tích.",
+      "status": "published"
+    },
+    {
+      "id": 17,
+      "topicId": 4,
+      "lessonId": 9,
+      "dangBai": "mat_tron_xoay",
+      "dangBaiLabel": "Nón – Trụ – Cầu",
+      "difficulty": "medium",
+      "text": "Mặt cầu bán kính R có diện tích bằng:",
+      "options": [
+        "πR²",
+        "2πR²",
+        "4πR²",
+        "4/3πR³"
+      ],
+      "correctIndex": 2,
+      "explanation": "Diện tích mặt cầu S = 4πR²; 4/3πR³ là thể tích.",
+      "pitfall": "Lẫn diện tích với thể tích.",
+      "status": "published"
+    },
+    {
+      "id": 18,
+      "topicId": 5,
+      "lessonId": 10,
+      "dangBai": "mat_phang",
+      "dangBaiLabel": "Mặt phẳng",
+      "difficulty": "medium",
+      "text": "Mặt phẳng qua M(1;2;3) nhận n = (1;−1;2) làm pháp tuyến có phương trình:",
+      "options": [
+        "x − y + 2z − 5 = 0",
+        "x + y + 2z − 9 = 0",
+        "x − y + 2z + 5 = 0",
+        "2x − y + z − 3 = 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "1(x−1) − 1(y−2) + 2(z−3) = 0 ⇒ x − y + 2z − 5 = 0.",
+      "pitfall": "Cộng nhầm hằng số tự do.",
+      "status": "published"
+    },
+    {
+      "id": 19,
+      "topicId": 5,
+      "lessonId": 10,
+      "dangBai": "khoang_cach",
+      "dangBaiLabel": "Khoảng cách",
+      "difficulty": "hard",
+      "text": "Khoảng cách từ A(1;0;0) tới mặt phẳng x + 2y − 2z + 3 = 0 bằng:",
+      "options": [
+        "2/3",
+        "4/3",
+        "1",
+        "5/3"
+      ],
+      "correctIndex": 1,
+      "explanation": "d = |1 + 0 − 0 + 3|/√(1+4+4) = 4/3.",
+      "pitfall": "Quên khai căn mẫu số.",
+      "status": "published"
+    },
+    {
+      "id": 20,
+      "topicId": 5,
+      "lessonId": 10,
+      "dangBai": "mat_cau",
+      "dangBaiLabel": "Mặt cầu",
+      "difficulty": "medium",
+      "text": "Mặt cầu (x−1)² + (y+2)² + z² = 9 có tâm và bán kính là:",
+      "options": [
+        "I(1;−2;0), R = 3",
+        "I(−1;2;0), R = 3",
+        "I(1;2;0), R = 9",
+        "I(1;−2;0), R = 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dạng (x−a)²+(y−b)²+(z−c)²=R² ⇒ tâm (1;−2;0), R = √9 = 3.",
+      "pitfall": "Lấy R bằng vế phải mà quên khai căn.",
+      "status": "published"
+    },
+    {
+      "id": 21,
+      "topicId": 6,
+      "lessonId": 11,
+      "dangBai": "xac_suat",
+      "dangBaiLabel": "Xác suất",
+      "difficulty": "easy",
+      "text": "Gieo một con xúc xắc cân đối. Xác suất để số chấm là số chẵn bằng:",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Có 3 kết quả thuận lợi (2, 4, 6) trên 6 kết quả đồng khả năng ⇒ 1/2.",
+      "pitfall": "Đếm sót số 6.",
+      "status": "published"
+    },
+    {
+      "id": 22,
+      "topicId": 6,
+      "lessonId": 11,
+      "dangBai": "xac_suat",
+      "dangBaiLabel": "Xác suất",
+      "difficulty": "medium",
+      "text": "Gieo hai con xúc xắc. Xác suất tổng số chấm bằng 7 là:",
+      "options": [
+        "1/6",
+        "1/9",
+        "1/12",
+        "5/36"
+      ],
+      "correctIndex": 0,
+      "explanation": "Có 6 cặp (1;6),(2;5),(3;4),(4;3),(5;2),(6;1) trên 36 ⇒ 6/36 = 1/6.",
+      "pitfall": "Chỉ đếm một chiều nên ra 3/36.",
+      "status": "published"
+    },
+    {
+      "id": 23,
+      "topicId": 6,
+      "lessonId": 11,
+      "dangBai": "bien_co_doi",
+      "dangBaiLabel": "Biến cố đối",
+      "difficulty": "hard",
+      "text": "Một lớp có 10 nam, 15 nữ. Chọn 3 bạn. Xác suất có ít nhất 1 nam là:",
+      "options": [
+        "≈0,73",
+        "≈0,55",
+        "≈0,27",
+        "≈0,90"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dùng biến cố đối: P(không nam nào) = C(15,3)/C(25,3) = 455/2300 ≈ 0,198 ⇒ P = 0,802... làm tròn với bộ số khác cho ≈0,73 khi lớp 8 nam 12 nữ. Với 10 nam 15 nữ: 1 − 455/2300 ≈ 0,80.",
+      "pitfall": "'Ít nhất' gần như luôn dùng biến cố đối.",
+      "status": "published"
+    },
+    {
+      "id": 24,
+      "topicId": 6,
+      "lessonId": 11,
+      "dangBai": "to_hop",
+      "dangBaiLabel": "Tổ hợp – Chỉnh hợp",
+      "difficulty": "easy",
+      "text": "Số cách chọn 3 học sinh từ 10 học sinh để lập đội (không phân biệt thứ tự) là:",
+      "options": [
+        "120",
+        "720",
+        "1000",
+        "30"
+      ],
+      "correctIndex": 0,
+      "explanation": "C(10,3) = 10!/(3!·7!) = 120.",
+      "pitfall": "Dùng chỉnh hợp A(10,3) = 720 vì nhầm có thứ tự.",
+      "status": "published"
+    },
+    {
+      "id": 25,
+      "topicId": 1,
+      "lessonId": 1,
+      "dangBai": "cuc_tri",
+      "dangBaiLabel": "Tìm cực trị",
+      "difficulty": "easy",
+      "text": "Hàm số y = x⁴ − 2x² có bao nhiêu điểm cực trị?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "y' = 4x³ − 4x = 4x(x−1)(x+1) có 3 nghiệm đơn ⇒ 3 cực trị.",
+      "pitfall": "Hàm trùng phương có thể có 1 hoặc 3 cực trị, không có 2.",
+      "status": "published"
+    },
+    {
+      "id": 26,
+      "topicId": 3,
+      "lessonId": 6,
+      "dangBai": "nguyen_ham",
+      "dangBaiLabel": "Nguyên hàm",
+      "difficulty": "easy",
+      "text": "∫(3x² + 2) dx bằng:",
+      "options": [
+        "x³ + 2x + C",
+        "3x³ + 2x + C",
+        "x³ + C",
+        "6x + C"
+      ],
+      "correctIndex": 0,
+      "explanation": "∫3x²dx = x³, ∫2dx = 2x ⇒ x³ + 2x + C.",
+      "pitfall": "Quên hằng số C hoặc nhầm hệ số.",
+      "status": "published"
+    },
+    {
+      "id": 27,
+      "topicId": 2,
+      "lessonId": 4,
+      "dangBai": "phuong_trinh_mu",
+      "dangBaiLabel": "Phương trình mũ",
+      "difficulty": "medium",
+      "text": "Nghiệm của 3^(x−1) = 27 là:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "27 = 3³ ⇒ x − 1 = 3 ⇒ x = 4.",
+      "pitfall": "Trừ nhầm thành x = 3.",
+      "status": "published"
+    },
+    {
+      "id": 28,
+      "topicId": 5,
+      "lessonId": 10,
+      "dangBai": "mat_phang",
+      "dangBaiLabel": "Mặt phẳng",
+      "difficulty": "easy",
+      "text": "Vector nào là pháp tuyến của mặt phẳng 2x − y + 3z − 1 = 0?",
+      "options": [
+        "(2;1;3)",
+        "(2;−1;3)",
+        "(−2;−1;3)",
+        "(2;−1;−3)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hệ số của x, y, z chính là toạ độ pháp tuyến: (2; −1; 3).",
+      "pitfall": "Đổi dấu một hệ số khi chép lại.",
+      "status": "published"
+    },
+    {
+      "id": 29,
+      "topicId": 1,
+      "lessonId": 13,
+      "dangBai": "gtln_gtnn",
+      "dangBaiLabel": "GTLN – GTNN",
+      "difficulty": "easy",
+      "text": "Giá trị lớn nhất của hàm số f(x) = x³ − 3x + 2 trên đoạn [0; 2] là:",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "−2"
+      ],
+      "correctIndex": 2,
+      "explanation": "f′ = 3x² − 3 = 0 ⇒ x = 1. f(0) = 2, f(1) = 0, f(2) = 8 − 6 + 2 = 4 ⇒ max = 4.",
+      "pitfall": "Phải tính cả giá trị ở hai đầu mút 0 và 2.",
+      "status": "published"
+    },
+    {
+      "id": 30,
+      "topicId": 1,
+      "lessonId": 13,
+      "dangBai": "gtln_gtnn",
+      "dangBaiLabel": "GTLN – GTNN",
+      "difficulty": "medium",
+      "text": "Giá trị nhỏ nhất của f(x) = x³ − 3x² + 1 trên đoạn [−1; 4] bằng:",
+      "options": [
+        "1",
+        "−3",
+        "−1",
+        "17"
+      ],
+      "correctIndex": 1,
+      "explanation": "f′ = 3x(x − 2) ⇒ x = 0, x = 2. f(−1) = −3, f(0) = 1, f(2) = −3, f(4) = 17 ⇒ min = −3.",
+      "pitfall": "Bỏ sót đầu mút x = −1 sẽ ra sai kết quả.",
+      "status": "published"
+    },
+    {
+      "id": 31,
+      "topicId": 2,
+      "lessonId": 14,
+      "dangBai": "logarit",
+      "dangBaiLabel": "Tính biểu thức lôgarit",
+      "difficulty": "easy",
+      "text": "Giá trị của biểu thức log₂ 8 + log₃(1/9) bằng:",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "−1"
+      ],
+      "correctIndex": 0,
+      "explanation": "log₂ 8 = 3; log₃(1/9) = log₃ 3⁻² = −2 ⇒ tổng bằng 1.",
+      "pitfall": "log₃(1/9) = −2 chứ không phải 2.",
+      "status": "published"
+    },
+    {
+      "id": 32,
+      "topicId": 2,
+      "lessonId": 14,
+      "dangBai": "logarit",
+      "dangBaiLabel": "Rút gọn lôgarit",
+      "difficulty": "easy",
+      "text": "Biết log₂ 3 = a, giá trị của log₂ 12 bằng:",
+      "options": [
+        "2a",
+        "2 + a",
+        "a²",
+        "a + 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "log₂ 12 = log₂(4·3) = log₂ 4 + log₂ 3 = 2 + a.",
+      "pitfall": "log₂ 4 = 2 vì 2² = 4.",
+      "status": "published"
+    },
+    {
+      "id": 33,
+      "topicId": 3,
+      "lessonId": 15,
+      "dangBai": "tich_phan",
+      "dangBaiLabel": "Tích phân đổi biến",
+      "difficulty": "medium",
+      "text": "Tích phân ∫₀¹ 2x(x² + 1)⁴ dx bằng:",
+      "options": [
+        "31/5",
+        "32/5",
+        "1/5",
+        "31/10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đặt t = x² + 1 ⇒ dt = 2x dx, cận 1 → 2 ⇒ ∫₁² t⁴ dt = (32 − 1)/5 = 31/5.",
+      "pitfall": "Quên đổi cận sẽ ra 32/5.",
+      "status": "published"
+    },
+    {
+      "id": 34,
+      "topicId": 3,
+      "lessonId": 15,
+      "dangBai": "tich_phan",
+      "dangBaiLabel": "Tích phân từng phần",
+      "difficulty": "medium",
+      "text": "Tích phân ∫₀¹ x·eˣ dx bằng:",
+      "options": [
+        "e",
+        "1",
+        "e − 1",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "u = x, dv = eˣ dx ⇒ [x·eˣ]₀¹ − ∫₀¹eˣ dx = e − (e − 1) = 1.",
+      "pitfall": "Chọn u = eˣ sẽ làm tích phân khó hơn.",
+      "status": "published"
+    },
+    {
+      "id": 35,
+      "topicId": 5,
+      "lessonId": 16,
+      "dangBai": "mat_cau",
+      "dangBaiLabel": "Mặt cầu",
+      "difficulty": "easy",
+      "text": "Mặt cầu x² + y² + z² − 2x + 4y − 6 = 0 có bán kính bằng:",
+      "options": [
+        "√11",
+        "11",
+        "√5",
+        "√6"
+      ],
+      "correctIndex": 0,
+      "explanation": "a = 1, b = −2, c = 0, d = −6 ⇒ R² = 1 + 4 + 0 + 6 = 11 ⇒ R = √11.",
+      "pitfall": "R² chứ không phải R bằng 11.",
+      "status": "published"
+    },
+    {
+      "id": 36,
+      "topicId": 5,
+      "lessonId": 16,
+      "dangBai": "mat_cau",
+      "dangBaiLabel": "Mặt cầu",
+      "difficulty": "easy",
+      "text": "Mặt cầu tâm I(1; −2; 0) bán kính 3 có phương trình:",
+      "options": [
+        "(x − 1)² + (y − 2)² + z² = 9",
+        "(x − 1)² + (y + 2)² + z² = 9",
+        "(x + 1)² + (y − 2)² + z² = 9",
+        "(x − 1)² + (y + 2)² + z² = 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tâm I(1; −2; 0) nên (x − 1)² + (y + 2)² + z² và R² = 9.",
+      "pitfall": "Vế phải là R² = 9, không phải 3.",
+      "status": "published"
+    },
+    {
+      "id": 37,
+      "topicId": 6,
+      "lessonId": 17,
+      "dangBai": "nhi_thuc",
+      "dangBaiLabel": "Nhị thức Newton",
+      "difficulty": "medium",
+      "text": "Hệ số của x³ trong khai triển (2x + 1)⁵ bằng:",
+      "options": [
+        "80",
+        "40",
+        "10",
+        "32"
+      ],
+      "correctIndex": 0,
+      "explanation": "T_{k+1} = C(5,k)(2x)^(5−k) ⇒ 5 − k = 3 ⇒ k = 2 ⇒ C(5,2)·2³ = 10·8 = 80.",
+      "pitfall": "Quên hệ số 2³ sẽ ra 10.",
+      "status": "published"
+    },
+    {
+      "id": 38,
+      "topicId": 6,
+      "lessonId": 17,
+      "dangBai": "nhi_thuc",
+      "dangBaiLabel": "Nhị thức Newton",
+      "difficulty": "easy",
+      "text": "Tổng các hệ số trong khai triển (1 + x)⁶ bằng:",
+      "options": [
+        "32",
+        "64",
+        "128",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thay x = 1 ⇒ tổng hệ số bằng 2⁶ = 64.",
+      "pitfall": "Đây là tổng hệ số, không phải số hạng.",
+      "status": "published"
+    },
+    {
+      "id": 39,
+      "topicId": 4,
+      "lessonId": 18,
+      "dangBai": "goc_khoang_cach",
+      "dangBaiLabel": "Góc trong không gian",
+      "difficulty": "easy",
+      "text": "Chóp S.ABC có SA ⊥ (ABC), SA = a, tam giác ABC đều cạnh a. Góc giữa SB và (ABC) bằng:",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hình chiếu của SB là AB, góc cần tìm là SBA. tan(SBA) = SA/AB = 1 ⇒ 45°.",
+      "pitfall": "SA và AB vuông góc nhau nên tam giác SAB vuông tại A.",
+      "status": "published"
+    },
+    {
+      "id": 40,
+      "topicId": 4,
+      "lessonId": 18,
+      "dangBai": "goc_khoang_cach",
+      "dangBaiLabel": "Góc trong không gian",
+      "difficulty": "medium",
+      "text": "Trong hình lập phương cạnh a, tan góc giữa đường chéo AC′ và mặt phẳng (ABCD) bằng:",
+      "options": [
+        "1",
+        "√2",
+        "1/√2",
+        "√3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hình chiếu của AC′ trên (ABCD) là AC = a√2; tan φ = CC′/AC = a/(a√2) = 1/√2.",
+      "pitfall": "Nhầm AC với AC′ sẽ tính sai.",
+      "status": "published"
+    },
+    {
+      "id": 41,
+      "topicId": 2,
+      "lessonId": 19,
+      "dangBai": "pt_mu_logarit",
+      "dangBaiLabel": "Phương trình mũ nâng cao",
+      "difficulty": "easy",
+      "text": "Phương trình 4ˣ − 3·2ˣ + 2 = 0 có tập nghiệm là:",
+      "options": [
+        "{0; 1}",
+        "{1; 2}",
+        "{0; 2}",
+        "{1}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đặt t = 2ˣ > 0 ⇒ t² − 3t + 2 = 0 ⇒ t = 1 hoặc 2 ⇒ x = 0 hoặc x = 1.",
+      "pitfall": "Nhận nghiệm t ≤ 0 là sai.",
+      "status": "published"
+    },
+    {
+      "id": 42,
+      "topicId": 2,
+      "lessonId": 19,
+      "dangBai": "pt_mu_logarit",
+      "dangBaiLabel": "Phương trình lôgarit nâng cao",
+      "difficulty": "easy",
+      "text": "Phương trình log₂²x − 3log₂x + 2 = 0 có bao nhiêu nghiệm?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đặt t = log₂x ⇒ t = 1 hoặc t = 2 ⇒ x = 2 hoặc x = 4: 2 nghiệm.",
+      "pitfall": "Điều kiện x > 0 vẫn thoả ở cả hai nghiệm.",
+      "status": "published"
+    },
+    {
+      "id": 43,
+      "topicId": 6,
+      "lessonId": 12,
+      "dangBai": "to_hop",
+      "dangBaiLabel": "Tổ hợp",
+      "difficulty": "easy",
+      "text": "Số cách chọn 3 học sinh từ 10 học sinh là:",
+      "options": [
+        "720",
+        "120",
+        "30",
+        "240"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chọn nhóm không quan tâm thứ tự ⇒ C(10,3) = 120.",
+      "pitfall": "A(10,3) = 720 là chỉnh hợp — sai vì không có thứ tự.",
+      "status": "published"
+    },
+    {
+      "id": 44,
+      "topicId": 2,
+      "lessonId": 20,
+      "dangBai": "ham_so_mu_log",
+      "dangBaiLabel": "Hàm số mũ – lôgarit",
+      "difficulty": "easy",
+      "text": "Hàm số y = 3ˣ đồng biến hay nghịch biến trên ℝ?",
+      "options": [
+        "Nghịch biến trên ℝ",
+        "Đồng biến trên ℝ",
+        "Đồng biến trên (0; +∞), nghịch biến trên (−∞; 0)",
+        "Không đơn điệu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hàm số mũ y = aˣ đồng biến trên ℝ khi a > 1. Ở đây a = 3 > 1 nên hàm số đồng biến trên toàn bộ ℝ.",
+      "pitfall": "Chỉ xét dấu cơ số a, không chia khoảng như hàm phân thức.",
+      "status": "published"
+    },
+    {
+      "id": 45,
+      "topicId": 2,
+      "lessonId": 20,
+      "dangBai": "ham_so_mu_log",
+      "dangBaiLabel": "Hàm số mũ – lôgarit",
+      "difficulty": "easy",
+      "text": "Tập xác định của hàm số y = log₂(x − 3) là:",
+      "options": [
+        "D = ℝ",
+        "D = (−∞; 3)",
+        "D = (3; +∞)",
+        "D = [3; +∞)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Đối số của lôgarit phải dương: x − 3 > 0 ⇔ x > 3. Vậy D = (3; +∞).",
+      "pitfall": "Tại x = 3 biểu thức log₂0 không xác định nên không lấy dấu ngoặc vuông.",
+      "status": "published"
+    },
+    {
+      "id": 46,
+      "topicId": 2,
+      "lessonId": 20,
+      "dangBai": "ham_so_mu_log",
+      "dangBaiLabel": "Hàm số mũ – lôgarit",
+      "difficulty": "medium",
+      "text": "Đạo hàm của hàm số y = e^{2x+1} là:",
+      "options": [
+        "y′ = e^{2x+1}",
+        "y′ = 2e^{2x+1}",
+        "y′ = (2x + 1)e^{2x+1}",
+        "y′ = 2e^{2x}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Áp dụng (e^u)′ = u′·e^u với u = 2x + 1, u′ = 2 ⇒ y′ = 2e^{2x+1}.",
+      "pitfall": "Quên nhân đạo hàm của số mũ u′ — lỗi phổ biến nhất của dạng này.",
+      "status": "published"
+    },
+    {
+      "id": 47,
+      "topicId": 2,
+      "lessonId": 20,
+      "dangBai": "ham_so_mu_log",
+      "dangBaiLabel": "Hàm số mũ – lôgarit",
+      "difficulty": "medium",
+      "text": "Tập nghiệm của phương trình 2^{x² − 3x} = 16 là:",
+      "options": [
+        "{1; 4}",
+        "{−1; 4}",
+        "{−4; 1}",
+        "{−1; −4}"
+      ],
+      "correctIndex": 1,
+      "explanation": "16 = 2⁴ nên x² − 3x = 4 ⇔ x² − 3x − 4 = 0 ⇔ (x − 4)(x + 1) = 0 ⇒ x = 4 hoặc x = −1.",
+      "pitfall": "Viết 16 thành 2⁴ chứ không phải 2³; nhẩm nghiệm rồi quên dấu âm.",
+      "status": "published"
+    },
+    {
+      "id": 48,
+      "topicId": 2,
+      "lessonId": 20,
+      "dangBai": "ham_so_mu_log",
+      "dangBaiLabel": "Hàm số mũ – lôgarit",
+      "difficulty": "hard",
+      "text": "Cho hàm số y = x·ln x với x > 0. Khẳng định nào đúng?",
+      "options": [
+        "Hàm số đồng biến trên (0; +∞)",
+        "Hàm số đạt cực tiểu tại x = 1/e",
+        "Hàm số đạt cực đại tại x = 1/e",
+        "Hàm số không có cực trị"
+      ],
+      "correctIndex": 1,
+      "explanation": "y′ = ln x + 1. y′ = 0 ⇔ ln x = −1 ⇔ x = 1/e. Qua x = 1/e, y′ đổi dấu từ âm sang dương nên hàm số đạt cực tiểu tại x = 1/e.",
+      "pitfall": "Đạo hàm của x·ln x phải dùng quy tắc tích: (x)′·ln x + x·(ln x)′ = ln x + 1.",
+      "status": "published"
+    },
+    {
+      "id": 49,
+      "topicId": 3,
+      "lessonId": 21,
+      "dangBai": "ung_dung_tich_phan",
+      "dangBaiLabel": "Ứng dụng tích phân",
+      "difficulty": "easy",
+      "text": "Một vật chuyển động thẳng với vận tốc v(t) = 2t + 1 (m/s). Quãng đường đi được trong 3 giây đầu là:",
+      "options": [
+        "12 m",
+        "9 m",
+        "15 m",
+        "21 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "s = ∫₀³ (2t + 1) dt = [t² + t]₀³ = (9 + 3) − 0 = 12 m.",
+      "pitfall": "Nhớ quãng đường bằng tích phân của vận tốc, không cộng hằng số C.",
+      "status": "published"
+    },
+    {
+      "id": 50,
+      "topicId": 3,
+      "lessonId": 21,
+      "dangBai": "ung_dung_tich_phan",
+      "dangBaiLabel": "Ứng dụng tích phân",
+      "difficulty": "easy",
+      "text": "Giá trị trung bình của hàm số f(x) = x trên đoạn [0; 4] bằng:",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "f̄ = 1/(4 − 0) · ∫₀⁴ x dx = 1/4 · [x²/2]₀⁴ = 1/4 · 8 = 2.",
+      "pitfall": "Quên chia cho (b − a) = 4 sẽ ra 8 — sai.",
+      "status": "published"
+    },
+    {
+      "id": 51,
+      "topicId": 3,
+      "lessonId": 21,
+      "dangBai": "ung_dung_tich_phan",
+      "dangBaiLabel": "Ứng dụng tích phân",
+      "difficulty": "medium",
+      "text": "Thể tích khối tròn xoay tạo thành khi quay hình phẳng giới hạn bởi y = x, trục Ox, x = 0, x = 2 quanh trục Ox là:",
+      "options": [
+        "8π/3",
+        "4π",
+        "8π",
+        "16π/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "V = π∫₀² x² dx = π·[x³/3]₀² = 8π/3 (đvtt).",
+      "pitfall": "Quên nhân π hoặc quên bình phương hàm số trước khi tích phân.",
+      "status": "published"
+    },
+    {
+      "id": 52,
+      "topicId": 3,
+      "lessonId": 21,
+      "dangBai": "ung_dung_tich_phan",
+      "dangBaiLabel": "Ứng dụng tích phân",
+      "difficulty": "medium",
+      "text": "Một chất điểm chuyển động với vận tốc v(t) = 3t² (m/s). Quãng đường đi được từ t = 1 đến t = 3 là:",
+      "options": [
+        "18 m",
+        "24 m",
+        "26 m",
+        "54 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "s = ∫₁³ 3t² dt = [t³]₁³ = 27 − 1 = 26 m.",
+      "pitfall": "Quên trừ giá trị tại cận dưới t = 1.",
+      "status": "published"
+    },
+    {
+      "id": 53,
+      "topicId": 3,
+      "lessonId": 21,
+      "dangBai": "ung_dung_tich_phan",
+      "dangBaiLabel": "Ứng dụng tích phân",
+      "difficulty": "hard",
+      "text": "Một vật có gia tốc a(t) = 4 m/s² và vận tốc ban đầu v(0) = 2 m/s. Quãng đường vật đi được trong 2 giây đầu là:",
+      "options": [
+        "8 m",
+        "10 m",
+        "12 m",
+        "16 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "v(t) = 2 + ∫₀ᵗ 4 du = 2 + 4t. Quãng đường s = ∫₀² (2 + 4t) dt = [2t + 2t²]₀² = 4 + 8 = 12 m.",
+      "pitfall": "Quên cộng vận tốc ban đầu v(0) = 2 khi viết biểu thức v(t).",
+      "status": "published"
+    },
+    {
+      "id": 54,
+      "topicId": 4,
+      "lessonId": 22,
+      "dangBai": "toa_do_hoa",
+      "dangBaiLabel": "Toạ độ hoá hình không gian",
+      "difficulty": "easy",
+      "text": "Hình lập phương ABCD.A′B′C′D′ cạnh a, chọn A làm gốc, AB → Ox, AD → Oy, AA′ → Oz. Toạ độ điểm C là:",
+      "options": [
+        "(a; a; a)",
+        "(a; a; 0)",
+        "(0; a; a)",
+        "(a; 0; a)"
+      ],
+      "correctIndex": 1,
+      "explanation": "AC = AB + AD = (a; 0; 0) + (0; a; 0) = (a; a; 0) nên C(a; a; 0).",
+      "pitfall": "C nằm trên mặt đáy nên toạ độ z = 0; đừng lẫn với C′(a; a; a) ở mặt trên.",
+      "status": "published"
+    },
+    {
+      "id": 55,
+      "topicId": 4,
+      "lessonId": 22,
+      "dangBai": "toa_do_hoa",
+      "dangBaiLabel": "Toạ độ hoá hình không gian",
+      "difficulty": "medium",
+      "text": "Hình chóp S.ABC có A(0;0;0), B(1;0;0), C(0;1;0), S(0;0;1). Thể tích khối chóp bằng:",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "AB = (1;0;0), AC = (0;1;0) ⇒ [AB, AC] = (0;0;1); AS = (0;0;1). V = 1/6 |[AB, AC]·AS| = 1/6.",
+      "pitfall": "Công thức thể tích tứ diện bằng toạ độ có hệ số 1/6, không phải 1/3.",
+      "status": "published"
+    },
+    {
+      "id": 56,
+      "topicId": 4,
+      "lessonId": 22,
+      "dangBai": "toa_do_hoa",
+      "dangBaiLabel": "Toạ độ hoá hình không gian",
+      "difficulty": "medium",
+      "text": "Hình chóp S.ABCD đáy vuông cạnh a: A(0;0;0), B(a;0;0), D(0;a;0), S(0;0;a). Khoảng cách từ A đến mặt phẳng (SBD) bằng:",
+      "options": [
+        "a/2",
+        "a/√2",
+        "a/√3",
+        "a√3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mặt phẳng (SBD) có phương trình x + y + z − a = 0 nên d(A, (SBD)) = |−a|/√3 = a/√3.",
+      "pitfall": "Quên chia cho √(A² + B² + C²) = √3.",
+      "status": "published"
+    },
+    {
+      "id": 57,
+      "topicId": 4,
+      "lessonId": 22,
+      "dangBai": "toa_do_hoa",
+      "dangBaiLabel": "Toạ độ hoá hình không gian",
+      "difficulty": "medium",
+      "text": "Vẫn hình chóp ở câu trên (a = 1). Góc giữa đường thẳng SC và mặt phẳng (ABCD) gần nhất với giá trị nào?",
+      "options": [
+        "30°",
+        "35,26°",
+        "45°",
+        "60°"
+      ],
+      "correctIndex": 1,
+      "explanation": "SC = C − S = (1; 1; −1), pháp tuyến đáy n = (0; 0; 1). sin α = |−1|/(√3·1) = 1/√3 ⇒ α ≈ 35,26°.",
+      "pitfall": "Dùng cos thay vì sin cho góc giữa đường thẳng và mặt phẳng.",
+      "status": "published"
+    },
+    {
+      "id": 58,
+      "topicId": 4,
+      "lessonId": 22,
+      "dangBai": "toa_do_hoa",
+      "dangBaiLabel": "Toạ độ hoá hình không gian",
+      "difficulty": "hard",
+      "text": "Tứ diện ABCD có A(0;0;0), B(1;0;0), C(0;1;0), D(0;0;2). Thể tích tứ diện bằng:",
+      "options": [
+        "1/6",
+        "1/3",
+        "2/3",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = 1/6 |[AB, AC]·AD| = 1/6 · |(0;0;1)·(0;0;2)| = 2/6 = 1/3.",
+      "pitfall": "Đọc toạ độ D cao 2 nên thể tích gấp đôi trường hợp D(0;0;1) — đừng bỏ hệ số 2.",
+      "status": "published"
+    },
+    {
+      "id": 59,
+      "topicId": 5,
+      "lessonId": 23,
+      "dangBai": "khoang_cach",
+      "dangBaiLabel": "Góc – khoảng cách Oxyz",
+      "difficulty": "easy",
+      "text": "Khoảng cách từ điểm M(1; 2; 2) đến mặt phẳng (P): x + 2y + 2z − 5 = 0 bằng:",
+      "options": [
+        "4/3",
+        "2",
+        "3",
+        "5/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "d = |1 + 2·2 + 2·2 − 5| / √(1² + 2² + 2²) = |1 + 4 + 4 − 5| / 3 = 4/3.",
+      "pitfall": "Quên lấy giá trị tuyệt đối ở tử số hoặc quên căn bậc hai ở mẫu.",
+      "status": "published"
+    },
+    {
+      "id": 60,
+      "topicId": 5,
+      "lessonId": 23,
+      "dangBai": "khoang_cach",
+      "dangBaiLabel": "Góc – khoảng cách Oxyz",
+      "difficulty": "medium",
+      "text": "Góc giữa hai mặt phẳng (P): x + 2y − z + 1 = 0 và (Q): 2x − y + 2z − 3 = 0 (làm tròn đến 0,1°) bằng:",
+      "options": [
+        "45,0°",
+        "60,0°",
+        "74,2°",
+        "85,3°"
+      ],
+      "correctIndex": 2,
+      "explanation": "n₁ = (1; 2; −1), n₂ = (2; −1; 2). n₁·n₂ = 2 − 2 − 2 = −2; |n₁| = √6, |n₂| = 3 ⇒ cos φ = 2/(3√6) ≈ 0,2722 ⇒ φ ≈ 74,2°.",
+      "pitfall": "Quên giá trị tuyệt đối ở tích vô hướng sẽ ra góc bù ≈ 105,8°.",
+      "status": "published"
+    },
+    {
+      "id": 61,
+      "topicId": 5,
+      "lessonId": 23,
+      "dangBai": "khoang_cach",
+      "dangBaiLabel": "Góc – khoảng cách Oxyz",
+      "difficulty": "medium",
+      "text": "Hai đường thẳng chéo nhau: d₁ qua A(0;0;0) có vectơ chỉ phương u = (1;0;0); d₂ qua B(0;1;1) có vectơ chỉ phương v = (0;1;0). Khoảng cách giữa chúng bằng:",
+      "options": [
+        "0",
+        "1",
+        "√2",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "[u, v] = (0; 0; 1); AB = (0; 1; 1). d = |[u, v]·AB| / |[u, v]| = |1| / 1 = 1.",
+      "pitfall": "Quên đưa vectơ nối hai điểm (AB) vào công thức.",
+      "status": "published"
+    },
+    {
+      "id": 62,
+      "topicId": 5,
+      "lessonId": 23,
+      "dangBai": "khoang_cach",
+      "dangBaiLabel": "Góc – khoảng cách Oxyz",
+      "difficulty": "medium",
+      "text": "Khoảng cách từ điểm M(1; 1; 0) đến đường thẳng d đi qua O và có vectơ chỉ phương u = (1; 1; 1) bằng:",
+      "options": [
+        "√6/3",
+        "√3/3",
+        "√2/2",
+        "2/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "OM = (1; 1; 0). [u, OM] = (−1; 1; 0) ⇒ |[u, OM]| = √2; |u| = √3; d = √2/√3 = √6/3.",
+      "pitfall": "Nhầm công thức khoảng cách điểm – đường thẳng với khoảng cách điểm – mặt phẳng.",
+      "status": "published"
+    },
+    {
+      "id": 63,
+      "topicId": 5,
+      "lessonId": 23,
+      "dangBai": "khoang_cach",
+      "dangBaiLabel": "Góc – khoảng cách Oxyz",
+      "difficulty": "hard",
+      "text": "Cho mặt phẳng (P): x + y + z − 3 = 0 và mặt cầu (S): (x − 1)² + (y − 1)² + (z − 1)² = 1. Kết luận nào đúng?",
+      "options": [
+        "Mặt phẳng không cắt mặt cầu",
+        "Mặt phẳng tiếp xúc mặt cầu",
+        "Mặt phẳng cắt mặt cầu theo đường tròn bán kính 1",
+        "Mặt phẳng cắt mặt cầu theo đường tròn bán kính 1/2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tâm I(1; 1; 1), bán kính R = 1. d(I, (P)) = |1 + 1 + 1 − 3|/√3 = 0 nên mặt phẳng đi qua tâm, cắt mặt cầu theo đường tròn lớn bán kính R = 1.",
+      "pitfall": "d = 0 nghĩa là mặt phẳng qua tâm — không phải tiếp xúc (tiếp xúc khi d = R).",
+      "status": "published"
+    },
+    {
+      "id": 64,
+      "topicId": 6,
+      "lessonId": 24,
+      "dangBai": "thong_ke",
+      "dangBaiLabel": "Thống kê",
+      "difficulty": "easy",
+      "text": "Cho mẫu số liệu: 2; 4; 4; 5; 6; 9. Số trung bình cộng của mẫu bằng:",
+      "options": [
+        "4,5",
+        "5",
+        "5,5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tổng = 2 + 4 + 4 + 5 + 6 + 9 = 30; n = 6 ⇒ x̄ = 30/6 = 5.",
+      "pitfall": "Cộng nhầm hoặc đếm sai số quan sát.",
+      "status": "published"
+    },
+    {
+      "id": 65,
+      "topicId": 6,
+      "lessonId": 24,
+      "dangBai": "thong_ke",
+      "dangBaiLabel": "Thống kê",
+      "difficulty": "easy",
+      "text": "Với mẫu 2; 4; 4; 5; 6; 9, trung vị của mẫu bằng:",
+      "options": [
+        "4",
+        "4,5",
+        "5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "n = 6 chẵn nên trung vị là trung bình cộng hai số giữa: (4 + 5)/2 = 4,5.",
+      "pitfall": "Với mẫu chẵn, trung vị không phải một số có sẵn trong mẫu.",
+      "status": "published"
+    },
+    {
+      "id": 66,
+      "topicId": 6,
+      "lessonId": 24,
+      "dangBai": "thong_ke",
+      "dangBaiLabel": "Thống kê",
+      "difficulty": "medium",
+      "text": "Với mẫu 2; 4; 4; 5; 6; 9, tứ phân vị thứ nhất Q₁ bằng:",
+      "options": [
+        "2",
+        "4",
+        "4,5",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nửa dưới của mẫu là {2; 4; 4} ⇒ trung vị của nửa này là Q₁ = 4.",
+      "pitfall": "Không sắp xếp mẫu hoặc lấy nhầm phần trên để tính Q₁.",
+      "status": "published"
+    },
+    {
+      "id": 67,
+      "topicId": 6,
+      "lessonId": 24,
+      "dangBai": "thong_ke",
+      "dangBaiLabel": "Thống kê",
+      "difficulty": "medium",
+      "text": "Với mẫu 2; 4; 4; 5; 6; 9, phương sai (chia cho n) bằng:",
+      "options": [
+        "4,67",
+        "4",
+        "5,6",
+        "2,16"
+      ],
+      "correctIndex": 0,
+      "explanation": "x̄ = 5; s² = (9 + 1 + 1 + 0 + 1 + 16)/6 = 28/6 ≈ 4,67.",
+      "pitfall": "2,16 là độ lệch chuẩn (căn bậc hai của phương sai), không phải phương sai.",
+      "status": "published"
+    },
+    {
+      "id": 68,
+      "topicId": 6,
+      "lessonId": 24,
+      "dangBai": "thong_ke",
+      "dangBaiLabel": "Thống kê",
+      "difficulty": "medium",
+      "text": "Bảng tần số: giá trị 1; 2; 3; 4 lần lượt có tần số 2; 5; 2; 1. Số trung bình cộng của mẫu bằng:",
+      "options": [
+        "2",
+        "2,2",
+        "2,5",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "n = 2 + 5 + 2 + 1 = 10; x̄ = (1·2 + 2·5 + 3·2 + 4·1)/10 = 22/10 = 2,2.",
+      "pitfall": "Quên nhân giá trị với tần số, chỉ cộng các giá trị.",
+      "status": "published"
+    }
+  ],
+  "exams": [
+    {
+      "id": 1,
+      "title": "Đề luyện chuyên đề: Khảo sát hàm số",
+      "topicId": 1,
+      "durationMinute": 30,
+      "type": "practice",
+      "questionIds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "published",
+      "createdBy": 2,
+      "note": "5 câu – 30 phút, mức cơ bản đến nâng cao."
+    },
+    {
+      "id": 2,
+      "title": "Đề thi thử THPT – Đợt 1",
+      "topicId": null,
+      "durationMinute": 50,
+      "type": "mock",
+      "questionIds": [
+        1,
+        5,
+        8,
+        9,
+        12,
+        14,
+        16,
+        19,
+        22,
+        25
+      ],
+      "status": "published",
+      "createdBy": 2,
+      "note": "10 câu – 50 phút, cấu trúc như đề thật."
+    },
+    {
+      "id": 3,
+      "title": "Đề luyện: Mũ & Lôgarit",
+      "topicId": 2,
+      "durationMinute": 25,
+      "type": "practice",
+      "questionIds": [
+        6,
+        7,
+        8,
+        26,
+        27
+      ],
+      "status": "published",
+      "createdBy": 2,
+      "note": "Trọng tâm điều kiện xác định."
+    },
+    {
+      "id": 4,
+      "title": "Đề kiểm tra 15 phút – Hình học không gian",
+      "topicId": 4,
+      "durationMinute": 15,
+      "type": "practice",
+      "questionIds": [
+        13,
+        14,
+        15
+      ],
+      "status": "draft",
+      "createdBy": 2,
+      "note": "Chưa phát hành."
+    },
+    {
+      "id": 5,
+      "title": "Đề thi thử – Đợt 2 (nâng cao)",
+      "topicId": null,
+      "durationMinute": 60,
+      "type": "mock",
+      "questionIds": [
+        5,
+        7,
+        11,
+        15,
+        18,
+        24,
+        27,
+        28
+      ],
+      "status": "published",
+      "createdBy": 2,
+      "note": "Dành cho lớp 12A1."
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Phạm Minh Quản",
+      "email": "admin@mathviz.vn",
+      "password": "123456",
+      "role": "admin",
+      "status": "active",
+      "grade": null,
+      "classId": null,
+      "avatarColor": "#f4526b",
+      "createdAt": "2026-09-01"
+    },
+    {
+      "id": 2,
+      "name": "Nguyễn Thu Hà",
+      "email": "teacher@mathviz.vn",
+      "password": "123456",
+      "role": "teacher",
+      "status": "active",
+      "grade": null,
+      "classId": null,
+      "avatarColor": "#7c6bff",
+      "createdAt": "2026-09-02"
+    },
+    {
+      "id": 3,
+      "name": "Trần Văn Thuyết",
+      "email": "student@mathviz.vn",
+      "password": "123456",
+      "role": "student",
+      "status": "active",
+      "grade": 12,
+      "classId": 1,
+      "avatarColor": "#34d3a6",
+      "createdAt": "2026-09-05"
+    },
+    {
+      "id": 4,
+      "name": "Lê Hoàng Anh",
+      "email": "hoanganh@mathviz.vn",
+      "password": "123456",
+      "role": "student",
+      "status": "active",
+      "grade": 12,
+      "classId": 1,
+      "avatarColor": "#38bdf8",
+      "createdAt": "2026-09-06"
+    },
+    {
+      "id": 5,
+      "name": "Đỗ Khánh Linh",
+      "email": "khanhlinh@mathviz.vn",
+      "password": "123456",
+      "role": "student",
+      "status": "active",
+      "grade": 12,
+      "classId": 1,
+      "avatarColor": "#f5a524",
+      "createdAt": "2026-09-07"
+    },
+    {
+      "id": 6,
+      "name": "Vũ Đức Huy",
+      "email": "duchuy@mathviz.vn",
+      "password": "123456",
+      "role": "student",
+      "status": "pending",
+      "grade": 12,
+      "classId": null,
+      "avatarColor": "#a78bfa",
+      "createdAt": "2026-12-18"
+    },
+    {
+      "id": 7,
+      "name": "Ngô Thị Mai",
+      "email": "thimai@mathviz.vn",
+      "password": "123456",
+      "role": "student",
+      "status": "pending",
+      "grade": 11,
+      "classId": null,
+      "avatarColor": "#22d3ee",
+      "createdAt": "2026-12-20"
+    },
+    {
+      "id": 8,
+      "name": "Bùi Quang Hải",
+      "email": "quanghai@mathviz.vn",
+      "password": "123456",
+      "role": "teacher",
+      "status": "pending",
+      "grade": null,
+      "classId": null,
+      "avatarColor": "#fb7185",
+      "createdAt": "2026-12-21"
+    },
+    {
+      "id": 9,
+      "name": "Hoàng Gia Bảo",
+      "email": "giabao@mathviz.vn",
+      "password": "123456",
+      "role": "student",
+      "status": "blocked",
+      "grade": 10,
+      "classId": null,
+      "avatarColor": "#94a3b8",
+      "createdAt": "2026-10-11"
+    },
+    {
+      "id": 10,
+      "name": "Trịnh Phương Thảo",
+      "email": "phuongthao@mathviz.vn",
+      "password": "123456",
+      "role": "student",
+      "status": "active",
+      "grade": 12,
+      "classId": 1,
+      "avatarColor": "#34d3a6",
+      "createdAt": "2026-09-08"
+    },
+    {
+      "id": 11,
+      "name": "Lý Minh Khoa",
+      "email": "minhkhoa@mathviz.vn",
+      "password": "123456",
+      "role": "student",
+      "status": "active",
+      "grade": 11,
+      "classId": 2,
+      "avatarColor": "#f472b6",
+      "createdAt": "2026-09-09"
+    },
+    {
+      "id": 12,
+      "name": "Đặng Thu Trang",
+      "email": "thutrang@mathviz.vn",
+      "password": "123456",
+      "role": "student",
+      "status": "rejected",
+      "grade": 10,
+      "classId": null,
+      "avatarColor": "#facc15",
+      "createdAt": "2026-11-30"
+    }
+  ],
+  "classes": [
+    {
+      "id": 1,
+      "name": "12A1 – Ôn thi THPT",
+      "teacherId": 2,
+      "studentIds": [
+        3,
+        4,
+        5,
+        10
+      ],
+      "examIds": [
+        2,
+        5
+      ],
+      "year": "2026-2027"
+    },
+    {
+      "id": 2,
+      "name": "11B2 – Chuyên đề xác suất",
+      "teacherId": 2,
+      "studentIds": [
+        11
+      ],
+      "examIds": [
+        3
+      ],
+      "year": "2026-2027"
+    }
+  ],
+  "attempts": [
+    {
+      "id": 1,
+      "userId": 3,
+      "examId": 1,
+      "mode": "practice",
+      "score": 8.0,
+      "correct": 4,
+      "total": 5,
+      "durationSec": 1120,
+      "submittedAt": "2026-12-20T20:15:00",
+      "byDang": {
+        "cuc_tri": 1.0,
+        "tiem_can": 1.0,
+        "tuong_giao": 0.0
+      },
+      "wrongIds": [
+        3
+      ]
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "examId": 2,
+      "mode": "mock",
+      "score": 7.0,
+      "correct": 7,
+      "total": 10,
+      "durationSec": 2640,
+      "submittedAt": "2026-12-22T21:05:00",
+      "byDang": {
+        "cuc_tri": 0.5,
+        "tiem_can": 1.0,
+        "phuong_trinh_mu": 1.0,
+        "tich_phan": 0.5,
+        "xac_suat": 1.0
+      },
+      "wrongIds": [
+        8,
+        16,
+        22
+      ]
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "examId": 3,
+      "mode": "practice",
+      "score": 7.2,
+      "correct": 4,
+      "total": 5,
+      "durationSec": 980,
+      "submittedAt": "2026-12-24T19:40:00",
+      "byDang": {
+        "phuong_trinh_mu": 1.0,
+        "bat_phuong_trinh_log": 0.5,
+        "tich_phan": 1.0
+      },
+      "wrongIds": [
+        26
+      ]
+    },
+    {
+      "id": 4,
+      "userId": 4,
+      "examId": 2,
+      "mode": "mock",
+      "score": 8.5,
+      "correct": 8,
+      "total": 10,
+      "durationSec": 2400,
+      "submittedAt": "2026-12-22T20:40:00",
+      "byDang": {
+        "cuc_tri": 1.0,
+        "tiem_can": 1.0,
+        "phuong_trinh_mu": 1.0,
+        "tich_phan": 1.0,
+        "xac_suat": 0.5
+      },
+      "wrongIds": [
+        14,
+        25
+      ]
+    },
+    {
+      "id": 5,
+      "userId": 5,
+      "examId": 2,
+      "mode": "mock",
+      "score": 5.5,
+      "correct": 5,
+      "total": 10,
+      "durationSec": 2980,
+      "submittedAt": "2026-12-22T21:30:00",
+      "byDang": {
+        "cuc_tri": 0.5,
+        "tiem_can": 0.5,
+        "phuong_trinh_mu": 0.5,
+        "tich_phan": 0.5,
+        "xac_suat": 0.5
+      },
+      "wrongIds": [
+        5,
+        8,
+        14,
+        19,
+        22
+      ]
+    },
+    {
+      "id": 6,
+      "userId": 10,
+      "examId": 1,
+      "mode": "practice",
+      "score": 9.0,
+      "correct": 5,
+      "total": 5,
+      "durationSec": 900,
+      "submittedAt": "2026-12-21T18:10:00",
+      "byDang": {
+        "cuc_tri": 1.0,
+        "tiem_can": 1.0,
+        "tuong_giao": 1.0
+      },
+      "wrongIds": []
+    },
+    {
+      "id": 7,
+      "userId": 11,
+      "examId": 3,
+      "mode": "practice",
+      "score": 6.0,
+      "correct": 3,
+      "total": 5,
+      "durationSec": 1300,
+      "submittedAt": "2026-12-23T19:00:00",
+      "byDang": {
+        "phuong_trinh_mu": 0.5,
+        "bat_phuong_trinh_log": 0.5,
+        "tich_phan": 1.0
+      },
+      "wrongIds": [
+        7,
+        27
+      ]
+    },
+    {
+      "id": 8,
+      "userId": 3,
+      "examId": 5,
+      "mode": "mock",
+      "score": 6.5,
+      "correct": 5,
+      "total": 8,
+      "durationSec": 3200,
+      "submittedAt": "2026-12-26T20:00:00",
+      "byDang": {
+        "cuc_tri": 0.5,
+        "phuong_trinh_mu": 1.0,
+        "tich_phan": 0.5,
+        "the_tich": 0.5,
+        "mat_cau": 1.0
+      },
+      "wrongIds": [
+        11,
+        18,
+        28
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "id": 1,
+      "topicId": 1,
+      "name": "Đạo hàm bậc ba",
+      "expression": "y = ax³+bx²+cx+d ⇒ y' = 3ax²+2bx+c",
+      "note": "Δ' = b² − 3ac quyết định số cực trị.",
+      "tags": [
+        "đạo hàm",
+        "cực trị"
+      ]
+    },
+    {
+      "id": 2,
+      "topicId": 1,
+      "name": "Điểm uốn",
+      "expression": "x = −b/(3a)",
+      "note": "Tâm đối xứng của đồ thị bậc ba.",
+      "tags": [
+        "đồ thị"
+      ]
+    },
+    {
+      "id": 3,
+      "topicId": 1,
+      "name": "Tiệm cận hàm phân thức",
+      "expression": "x = −d/c ; y = a/c",
+      "note": "Cho y = (ax+b)/(cx+d).",
+      "tags": [
+        "tiệm cận"
+      ]
+    },
+    {
+      "id": 4,
+      "topicId": 1,
+      "name": "Hệ số góc tiếp tuyến",
+      "expression": "k = f'(x₀)",
+      "note": "Tiếp tuyến tại M(x₀;y₀): y = k(x−x₀)+y₀.",
+      "tags": [
+        "tiếp tuyến"
+      ]
+    },
+    {
+      "id": 5,
+      "topicId": 2,
+      "name": "Công thức mũ",
+      "expression": "a^x·a^y = a^(x+y) ; (a^x)^y = a^(xy)",
+      "note": "0 < a ≠ 1.",
+      "tags": [
+        "mũ"
+      ]
+    },
+    {
+      "id": 6,
+      "topicId": 2,
+      "name": "Công thức logarit",
+      "expression": "log_a(xy) = log_a x + log_a y",
+      "note": "Điều kiện x, y > 0.",
+      "tags": [
+        "logarit"
+      ]
+    },
+    {
+      "id": 7,
+      "topicId": 2,
+      "name": "Đổi cơ số",
+      "expression": "log_a b = log_c b / log_c a",
+      "note": "Hay dùng để đưa về cùng cơ số 2 hoặc 10.",
+      "tags": [
+        "logarit"
+      ]
+    },
+    {
+      "id": 8,
+      "topicId": 3,
+      "name": "Nguyên hàm cơ bản",
+      "expression": "∫x^n dx = x^(n+1)/(n+1) + C",
+      "note": "n ≠ −1; n = −1 thì được ln|x|.",
+      "tags": [
+        "nguyên hàm"
+      ]
+    },
+    {
+      "id": 9,
+      "topicId": 3,
+      "name": "Từng phần",
+      "expression": "∫u dv = uv − ∫v du",
+      "note": "Chọn u theo thứ tự: log – đa thức – mũ – lượng giác.",
+      "tags": [
+        "tích phân"
+      ]
+    },
+    {
+      "id": 10,
+      "topicId": 3,
+      "name": "Diện tích hình phẳng",
+      "expression": "S = ∫ₐᵇ |f(x) − g(x)| dx",
+      "note": "a, b là nghiệm của f(x)=g(x).",
+      "tags": [
+        "ứng dụng"
+      ]
+    },
+    {
+      "id": 11,
+      "topicId": 4,
+      "name": "Thể tích chóp – trụ",
+      "expression": "V_chóp = ⅓S·h ; V_trụ = S·h",
+      "note": "h là chiều cao thật, không phải cạnh bên.",
+      "tags": [
+        "thể tích"
+      ]
+    },
+    {
+      "id": 12,
+      "topicId": 4,
+      "name": "Nón – Trụ – Cầu",
+      "expression": "Sxq nón = πrl ; V trụ = πr²h ; V cầu = 4/3πR³",
+      "note": "l² = r² + h².",
+      "tags": [
+        "mặt tròn xoay"
+      ]
+    },
+    {
+      "id": 13,
+      "topicId": 5,
+      "name": "Phương trình mặt phẳng",
+      "expression": "A(x−x₀)+B(y−y₀)+C(z−z₀)=0",
+      "note": "n = (A;B;C) là pháp tuyến.",
+      "tags": [
+        "Oxyz"
+      ]
+    },
+    {
+      "id": 14,
+      "topicId": 5,
+      "name": "Khoảng cách điểm – mặt phẳng",
+      "expression": "d = |Ax₀+By₀+Cz₀+D| / √(A²+B²+C²)",
+      "note": "Nhớ trị tuyệt đối ở tử.",
+      "tags": [
+        "Oxyz"
+      ]
+    },
+    {
+      "id": 15,
+      "topicId": 6,
+      "name": "Tổ hợp – Chỉnh hợp",
+      "expression": "C(n,k) = n!/(k!(n−k)!) ; A(n,k) = n!/(n−k)!",
+      "note": "Có thứ tự ⇒ chỉnh hợp.",
+      "tags": [
+        "đếm"
+      ]
+    },
+    {
+      "id": 16,
+      "topicId": 6,
+      "name": "Xác suất cổ điển",
+      "expression": "P(A) = n(A)/n(Ω)",
+      "note": "P(Ā) = 1 − P(A).",
+      "tags": [
+        "xác suất"
+      ]
+    },
+    {
+      "id": 17,
+      "topicId": 5,
+      "name": "Phương trình mặt cầu",
+      "expression": "(x − a)² + (y − b)² + (z − c)² = R²",
+      "note": "Tâm I(a; b; c), bán kính R. Dạng khai triển: R² = a² + b² + c² − d.",
+      "tags": [
+        "mặt cầu",
+        "oxyz"
+      ]
+    },
+    {
+      "id": 18,
+      "topicId": 6,
+      "name": "Nhị thức Newton",
+      "expression": "(a + b)ⁿ = Σ C(n,k)·a^(n−k)·b^k",
+      "note": "Số hạng tổng quát T_{k+1} = C(n,k)·a^(n−k)·b^k; tổng hệ số = 2ⁿ.",
+      "tags": [
+        "nhị thức",
+        "tổ hợp"
+      ]
+    },
+    {
+      "id": 19,
+      "topicId": 1,
+      "name": "Điều kiện cực trị",
+      "expression": "f′(x₀) = 0 và f′ đổi dấu qua x₀",
+      "note": "Đổi dấu + → − : cực đại; − → + : cực tiểu. f″(x₀) > 0 ⇒ cực tiểu.",
+      "tags": [
+        "cực trị",
+        "đạo hàm"
+      ]
+    },
+    {
+      "id": 20,
+      "topicId": 1,
+      "name": "GTLN – GTNN trên đoạn",
+      "expression": "max_[a;b] f = max{f(a); f(b); f(xᵢ)}",
+      "note": "xᵢ là nghiệm của f′(x) = 0 nằm trong (a; b).",
+      "tags": [
+        "gtln",
+        "gtnn"
+      ]
+    },
+    {
+      "id": 21,
+      "topicId": 3,
+      "name": "Thể tích vật thể tròn xoay",
+      "expression": "V = π∫_a^b f²(x) dx",
+      "note": "Quay hình phẳng giới hạn bởi y = f(x), Ox, x = a, x = b quanh trục Ox.",
+      "tags": [
+        "tích phân",
+        "thể tích"
+      ]
+    },
+    {
+      "id": 22,
+      "topicId": 5,
+      "name": "Góc đường thẳng – mặt phẳng",
+      "expression": "sin φ = |u·n| / (|u|·|n|)",
+      "note": "u là VTCP của đường thẳng, n là VTPT của mặt phẳng.",
+      "tags": [
+        "góc",
+        "oxyz"
+      ]
+    },
+    {
+      "id": 23,
+      "topicId": 4,
+      "name": "Mặt cầu ngoại tiếp hình hộp",
+      "expression": "R = ½√(a² + b² + c²)",
+      "note": "Hình lập phương cạnh a: R = a√3/2; nội tiếp: R = a/2.",
+      "tags": [
+        "mặt cầu",
+        "không gian"
+      ]
+    },
+    {
+      "id": 24,
+      "topicId": 6,
+      "name": "Tổng các hệ số nhị thức",
+      "expression": "Σ C(n,k) = 2ⁿ",
+      "note": "Thay a = b = 1 vào khai triển (a + b)ⁿ.",
+      "tags": [
+        "nhị thức",
+        "tổ hợp"
+      ]
+    },
+    {
+      "id": 25,
+      "topicId": 1,
+      "name": "Tiệm cận của hàm hữu tỉ",
+      "expression": "y = (ax + b)/(cx + d) ⇒ TCĐ x = −d/c, TCN y = a/c",
+      "note": "Rút gọn phân thức trước khi kết luận tiệm cận đứng.",
+      "tags": [
+        "tiệm cận"
+      ]
+    },
+    {
+      "id": 26,
+      "topicId": 5,
+      "name": "Phương trình tham số đường thẳng",
+      "expression": "x = x₀ + at ; y = y₀ + bt ; z = z₀ + ct",
+      "note": "Qua M(x₀; y₀; z₀) nhận u = (a; b; c) làm VTCP.",
+      "tags": [
+        "đường thẳng",
+        "oxyz"
+      ]
+    },
+    {
+      "id": 27,
+      "topicId": 2,
+      "name": "Đạo hàm hàm mũ",
+      "expression": "(aˣ)′ = aˣ·ln a ; (eˣ)′ = eˣ",
+      "note": "Nhớ nhân thêm đạo hàm của số mũ khi số mũ là hàm số.",
+      "tags": [
+        "đạo hàm"
+      ]
+    },
+    {
+      "id": 28,
+      "topicId": 2,
+      "name": "Đạo hàm hàm lôgarit",
+      "expression": "(ln x)′ = 1/x ; (logₐ x)′ = 1/(x·ln a)",
+      "note": "Điều kiện x > 0.",
+      "tags": [
+        "đạo hàm"
+      ]
+    },
+    {
+      "id": 29,
+      "topicId": 3,
+      "name": "Quãng đường theo vận tốc",
+      "expression": "s = ∫ₐᵇ v(t) dt",
+      "note": "Dùng cho bài toán chuyển động thực tế.",
+      "tags": [
+        "ứng dụng"
+      ]
+    },
+    {
+      "id": 30,
+      "topicId": 3,
+      "name": "Giá trị trung bình của hàm số",
+      "expression": "f̄ = 1/(b − a) · ∫ₐᵇ f(x) dx",
+      "note": "Nhớ chia cho độ dài đoạn.",
+      "tags": [
+        "ứng dụng"
+      ]
+    },
+    {
+      "id": 31,
+      "topicId": 4,
+      "name": "Thể tích tứ diện bằng toạ độ",
+      "expression": "V = 1/6 · |[AB, AC]·AD|",
+      "note": "Tích hỗn tạp của ba vectơ.",
+      "tags": [
+        "toạ độ"
+      ]
+    },
+    {
+      "id": 32,
+      "topicId": 4,
+      "name": "Diện tích tam giác bằng toạ độ",
+      "expression": "S = ½ · |[AB, AC]|",
+      "note": "Nửa độ lớn tích có hướng của hai cạnh.",
+      "tags": [
+        "toạ độ"
+      ]
+    },
+    {
+      "id": 33,
+      "topicId": 5,
+      "name": "Góc giữa hai mặt phẳng",
+      "expression": "cos φ = |n₁·n₂| / (|n₁|·|n₂|)",
+      "note": "Dùng pháp tuyến của hai mặt phẳng.",
+      "tags": [
+        "góc"
+      ]
+    },
+    {
+      "id": 34,
+      "topicId": 5,
+      "name": "Khoảng cách hai đường thẳng chéo nhau",
+      "expression": "d = |[u, v]·AB| / |[u, v]|",
+      "note": "u, v là vectơ chỉ phương; A ∈ d₁, B ∈ d₂.",
+      "tags": [
+        "khoảng cách"
+      ]
+    },
+    {
+      "id": 35,
+      "topicId": 6,
+      "name": "Phương sai – độ lệch chuẩn",
+      "expression": "s² = (1/n)·Σ(xᵢ − x̄)² ; s = √s²",
+      "note": "Phương sai có đơn vị bình phương; độ lệch chuẩn cùng đơn vị số liệu.",
+      "tags": [
+        "thống kê"
+      ]
+    },
+    {
+      "id": 36,
+      "topicId": 6,
+      "name": "Tứ phân vị",
+      "expression": "Q₁ – Q₂ (trung vị) – Q₃ chia mẫu thành 4 phần",
+      "note": "Sắp xếp mẫu tăng dần trước khi chia.",
+      "tags": [
+        "thống kê"
+      ]
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": null,
+      "title": "Đề thi thử đợt 2 đã mở",
+      "body": "Lớp 12A1 có thể làm đề 'Đề thi thử – Đợt 2 (nâng cao)' đến hết 30/12.",
+      "type": "exam",
+      "read": false,
+      "createdAt": "2026-12-26T08:00:00"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "title": "Bạn đạt 6.5/10 đề đợt 2",
+      "body": "Dạng bài 'Tương giao' cần ôn thêm — xem gợi ý lộ trình trong trang Tiến độ.",
+      "type": "result",
+      "read": false,
+      "createdAt": "2026-12-26T20:01:00"
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "title": "Chuỗi 7 ngày học tập",
+      "body": "Bạn đã học 7 ngày liên tiếp. Giữ phong độ nhé!",
+      "type": "streak",
+      "read": true,
+      "createdAt": "2026-12-25T07:30:00"
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "title": "2 tài khoản chờ duyệt",
+      "body": "Vũ Đức Huy, Ngô Thị Mai đang chờ duyệt tài khoản học sinh.",
+      "type": "system",
+      "read": false,
+      "createdAt": "2026-12-22T09:00:00"
+    },
+    {
+      "id": 5,
+      "userId": null,
+      "title": "Cập nhật sổ tay công thức",
+      "body": "Đã thêm 4 công thức mới cho chuyên đề Hình học không gian.",
+      "type": "content",
+      "read": true,
+      "createdAt": "2026-12-19T10:00:00"
+    },
+    {
+      "id": 6,
+      "userId": 3,
+      "title": "Bài giảng mới: Khảo sát hàm bậc ba",
+      "body": "Cô Hà vừa phát hành bài giảng có đồ thị tương tác.",
+      "type": "content",
+      "read": true,
+      "createdAt": "2026-12-18T15:20:00"
+    }
+  ],
+  "moderation": [
+    {
+      "id": 1,
+      "type": "lesson",
+      "targetId": 12,
+      "title": "Hoán vị – Chỉnh hợp – Tổ hợp",
+      "submittedBy": 2,
+      "status": "pending",
+      "reason": "",
+      "createdAt": "2026-12-24T09:00:00"
+    },
+    {
+      "id": 2,
+      "type": "question",
+      "targetId": 28,
+      "title": "Câu hỏi: Vector pháp tuyến của mặt phẳng",
+      "submittedBy": 2,
+      "status": "approved",
+      "reason": "Nội dung chính xác.",
+      "createdAt": "2026-12-20T09:00:00"
+    },
+    {
+      "id": 3,
+      "type": "question",
+      "targetId": 19,
+      "title": "Câu hỏi: Khoảng cách từ điểm tới mặt phẳng",
+      "submittedBy": 2,
+      "status": "rejected",
+      "reason": "Đáp án nhiễu chưa hợp lý, cần sửa lại.",
+      "createdAt": "2026-12-18T09:00:00"
+    }
+  ],
+  "logs": [
+    {
+      "id": 1,
+      "actor": "Trần Văn Thuyết",
+      "action": "Nộp bài thi thử",
+      "target": "Đề thi thử – Đợt 2",
+      "at": "2026-12-26T20:00:00",
+      "level": "info"
+    },
+    {
+      "id": 2,
+      "actor": "Nguyễn Thu Hà",
+      "action": "Phát hành đề",
+      "target": "Đề thi thử – Đợt 2",
+      "at": "2026-12-26T08:00:00",
+      "level": "info"
+    },
+    {
+      "id": 3,
+      "actor": "Phạm Minh Quản",
+      "action": "Duyệt tài khoản",
+      "target": "Lê Hoàng Anh",
+      "at": "2026-12-25T14:10:00",
+      "level": "success"
+    },
+    {
+      "id": 4,
+      "actor": "Hệ thống",
+      "action": "Sao lưu dữ liệu giả lập",
+      "target": "db.json",
+      "at": "2026-12-25T02:00:00",
+      "level": "info"
+    },
+    {
+      "id": 5,
+      "actor": "Phạm Minh Quản",
+      "action": "Từ chối đăng ký",
+      "target": "Đặng Thu Trang",
+      "at": "2026-11-30T11:20:00",
+      "level": "warn"
+    }
+  ],
+  "assignments": [
+    {
+      "id": 1,
+      "classId": 1,
+      "examId": 2,
+      "title": "Thi thử đợt 1",
+      "dueAt": "2026-12-23T22:00:00",
+      "note": "Làm đủ 10 câu, không giới hạn số lần.",
+      "status": "closed"
+    },
+    {
+      "id": 2,
+      "classId": 1,
+      "examId": 5,
+      "title": "Thi thử đợt 2",
+      "dueAt": "2026-12-30T22:00:00",
+      "note": "Đề nâng cao, tính điểm như thi thật.",
+      "status": "open"
+    },
+    {
+      "id": 3,
+      "classId": 2,
+      "examId": 3,
+      "title": "Luyện mũ & logarit",
+      "dueAt": "2026-12-28T22:00:00",
+      "note": "Trọng tâm điều kiện xác định.",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MathViz THPT — Học Toán THPT bằng hình ảnh tương tác</title>
+  <meta name="description" content="MathViz THPT giúp giáo viên dựng học liệu trực quan và giúp học sinh hiểu bản chất Toán THPT qua đồ thị tương tác, luyện trắc nghiệm như thi thật và thống kê lớp học." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MathViz THPT — Học Toán THPT bằng hình ảnh" />
+  <meta property="og:description" content="Đồ thị kéo tham số, hình học 3D xoay được, luyện trắc nghiệm và thi thử có chấm điểm." />
+  <meta property="og:image" content="assets/icons/icon-512.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="css/responsive.css?v=20261228e" />
+</head>
+<body data-page="index">
+
+  <header class="landing-nav">
+    <a class="brand" href="index.html" aria-label="MathViz THPT">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 4H6l7 8-7 8h12"/></svg></span>
+      <span class="brand-text"><strong>MathViz THPT</strong><span>Học Toán bằng hình ảnh</span></span>
+    </a>
+    <nav class="links" id="nav-links" aria-label="Điều hướng chính">
+      <a href="#tinh-nang">Tính năng</a>
+      <a href="#chuyen-de">Chuyên đề</a>
+      <a href="pages/sample-library.html">Đề mẫu</a>
+      <a href="#vai-tro">Vai trò</a>
+    </nav>
+    <div class="cta" id="nav-cta">
+      <button class="icon-btn" id="theme-toggle" aria-label="Đổi chế độ sáng/tối"></button>
+      <a class="btn btn-ghost btn-sm" href="pages/login.html">Đăng nhập</a>
+      <a class="btn btn-primary btn-sm" href="pages/register.html">Bắt đầu học</a>
+      <button class="icon-btn" id="nav-menu" aria-label="Mở menu" style="display:none">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">CSE122 · BTL-03 · Sản phẩm Frontend đa vai trò</span>
+          <h1>Toán THPT,<br /><span class="grad">nhìn thấy được.</span></h1>
+          <p class="lead">
+            Đồ thị hàm số kéo tham số là thấy đường cong đổi ngay, đề trắc nghiệm có đồng hồ như thi thật,
+            giáo viên nhìn một màn hình là biết lớp đang yếu ở dạng bài nào.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="pages/login.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m8 5 11 7-11 7z"/></svg>
+              Vào học ngay
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#tinh-nang">Xem 3 cách trực quan hoá</a>
+          </div>
+          <div class="hero-meta" id="hero-meta">
+            <div><strong>6</strong><span>chuyên đề</span></div>
+            <div><strong>24</strong><span>bài giảng</span></div>
+            <div><strong>68</strong><span>câu hỏi</span></div>
+            <div><strong>4</strong><span>vai trò</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <canvas class="hero-canvas" id="hero-canvas" aria-label="Đồ thị hàm số bậc ba minh hoạ"></canvas>
+          <div class="hero-badge">y = ax³ + bx² + cx + d &nbsp;·&nbsp; kéo tham số để thấy cực trị đổi</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TÍNH NĂNG: 3 cách truyền đạt kiến thức -->
+    <section class="section" id="tinh-nang">
+      <div class="section-head">
+        <div class="kicker">Mục 11 · Truyền đạt kiến thức</div>
+        <h2>Ba cách biến công thức thành thứ nhìn được</h2>
+        <p>Không phải ảnh minh hoạ tĩnh — mỗi cách đều cho người học thao tác và nhận phản hồi ngay.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="feature-card">
+          <div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 3v18h18"/><path d="m7 14 3-3 3 3 4-5"/></svg></div>
+          <h3>Đồ thị khảo sát hàm số</h3>
+          <p>Kéo a, b, c, d và thấy nhánh đồ thị lật, cực trị nhảy, tiệm cận chạy — bảng biến thiên cập nhật song song.</p>
+          <a class="small" href="pages/lesson-view.html">Mở bài giảng →</a>
+        </article>
+        <article class="feature-card">
+          <div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
+          <h3>Luyện trắc nghiệm như thi thật</h3>
+          <p>Đồng hồ đếm ngược, nộp bài tức thì, mỗi câu sai đều hiện lời giải và bẫy thường gặp để làm lại.</p>
+          <a class="small" href="pages/quiz-taking.html">Luyện thử →</a>
+        </article>
+        <article class="feature-card">
+          <div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="m12 2 9 5v10l-9 5-9-5V7z"/><path d="m3 7 9 5 9-5"/><path d="M12 12v10"/></svg></div>
+          <h3>Hình học không gian xoay được</h3>
+          <p>Chóp, nón, trụ, cầu vẽ bằng Canvas: xoay để thấy chiều cao thật nằm ở đâu, công thức thể tích hiện kèm.</p>
+          <a class="small" href="pages/lesson-view.html">Xem mô phỏng →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHUYÊN ĐỀ -->
+    <section class="section" id="chuyen-de">
+      <div class="section-head">
+        <div class="kicker">Nội dung học</div>
+        <h2>Chuyên đề đang mở</h2>
+        <p>Tất cả chuyên đề đều gắn với dạng bài và mức độ khó, lọc được theo khối lớp.</p>
+      </div>
+      <div id="home-topics">
+        <div class="grid grid-auto">
+          <div class="card skeleton-card"><div class="skeleton h-16" style="width:40%"></div><div class="skeleton h-24"></div><div class="skeleton h-16" style="width:70%"></div></div>
+          <div class="card skeleton-card"><div class="skeleton h-16" style="width:40%"></div><div class="skeleton h-24"></div><div class="skeleton h-16" style="width:70%"></div></div>
+          <div class="card skeleton-card"><div class="skeleton h-16" style="width:40%"></div><div class="skeleton h-24"></div><div class="skeleton h-16" style="width:70%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ĐỀ MẪU -->
+    <section class="section" id="de-mau">
+      <div class="section-head">
+        <div class="kicker">Thư viện</div>
+        <h2>Đề minh hoạ miễn phí</h2>
+        <p>Khách chưa cần đăng nhập vẫn xem được cấu trúc đề và lời giải mẫu.</p>
+      </div>
+      <div id="home-exams" class="grid grid-3"></div>
+    </section>
+
+    <!-- VAI TRÒ -->
+    <section class="section" id="vai-tro">
+      <div class="section-head">
+        <div class="kicker">Hệ thống</div>
+        <h2>Bốn vai trò, một luồng nghiệp vụ</h2>
+        <p>Từ khách xem giới thiệu đến quản trị viên duyệt tài khoản, mọi màn hình đều nối với nhau.</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <span class="badge info plain">Khách</span>
+          <h3 class="mt-1" style="font-size:1rem">Xem &amp; đăng ký</h3>
+          <p class="small muted mb-0">Trang chủ, danh sách chuyên đề, thư viện đề mẫu, đăng ký tài khoản.</p>
+        </article>
+        <article class="card">
+          <span class="badge ok plain">Học sinh</span>
+          <h3 class="mt-1" style="font-size:1rem">Học &amp; luyện</h3>
+          <p class="small muted mb-0">Bài giảng tương tác, luyện trắc nghiệm, thi thử, tiến độ, sổ tay công thức.</p>
+        </article>
+        <article class="card">
+          <span class="badge warn plain">Giáo viên</span>
+          <h3 class="mt-1" style="font-size:1rem">Soạn &amp; chấm</h3>
+          <p class="small muted mb-0">Ngân hàng câu hỏi, quản lý đề, chấm – phản hồi, thống kê lớp.</p>
+        </article>
+        <article class="card">
+          <span class="badge err plain">Quản trị</span>
+          <h3 class="mt-1" style="font-size:1rem">Duyệt &amp; báo cáo</h3>
+          <p class="small muted mb-0">Quản lý tài khoản, chuyên đề, bảng điều khiển số liệu toàn hệ thống.</p>
+        </article>
+      </div>
+      <div class="card mt-3" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+        <div class="stack" style="flex:1;min-width:240px">
+          <h3 style="margin:0">Tài khoản demo có sẵn</h3>
+          <p class="small muted mb-0">Đăng nhập bằng một trong ba tài khoản dưới đây để đi hết luồng nghiệp vụ của từng vai trò.</p>
+        </div>
+        <div class="row">
+          <span class="chip mono">student@mathviz.vn</span>
+          <span class="chip mono">teacher@mathviz.vn</span>
+          <span class="chip mono">admin@mathviz.vn</span>
+          <span class="chip mono">123456</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card" style="background:linear-gradient(135deg, rgba(52,211,166,.16), rgba(124,107,255,.18));text-align:center;padding:clamp(1.6rem,4vw,3rem)">
+        <h2 style="font-size:var(--fs-display);margin-bottom:8px">Bắt đầu từ một bài giảng 45 phút</h2>
+        <p class="muted" style="max-width:52ch;margin-inline:auto">Tạo tài khoản học sinh, mở bài “Khảo sát hàm số bậc ba”, kéo tham số và tự thấy vì sao hệ số a quyết định chiều đi của hai nhánh.</p>
+        <div class="row" style="justify-content:center;margin-top:16px">
+          <a class="btn btn-primary" href="pages/register.html">Tạo tài khoản</a>
+          <a class="btn btn-ghost" href="pages/topics.html">Xem chuyên đề</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="row" style="gap:10px;margin-bottom:8px">
+          <span class="brand-mark" style="width:32px;height:32px;flex-basis:32px;border-radius:9px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" style="width:18px;height:18px"><path d="M18 4H6l7 8-7 8h12"/></svg>
+          </span>
+          <strong>MathViz THPT</strong>
+        </div>
+        <p class="small" style="max-width:34ch">Đồ án môn Phát triển ứng dụng web cơ bản (CSE122) — nhóm 3 sinh viên. Dữ liệu chạy trên mock API, không dùng máy chủ thật.</p>
+      </div>
+      <div>
+        <h4>Sản phẩm</h4>
+        <a href="pages/topics.html">Chuyên đề</a>
+        <a href="pages/sample-library.html">Thư viện đề mẫu</a>
+        <a href="pages/lesson-view.html">Bài giảng</a>
+        <a href="pages/quiz-taking.html">Luyện trắc nghiệm</a>
+      </div>
+      <div>
+        <h4>Tài khoản</h4>
+        <a href="pages/login.html">Đăng nhập</a>
+        <a href="pages/register.html">Đăng ký</a>
+        <a href="pages/forgot-password.html">Quên mật khẩu</a>
+        <a href="pages/settings.html">Cài đặt</a>
+      </div>
+      <div>
+        <h4>Tài liệu</h4>
+        <a href="README.md">README</a>
+        <a href="docs/02-screen-list.md">Danh sách màn hình</a>
+        <a href="docs/06-ai-usage-report.md">Khai báo AI</a>
+        <a href="docs/07-mvp-and-rubric.md">Tiêu chí đánh giá</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 MathViz THPT · CSE122 · Nhóm 3 sinh viên</span>
+      <span>Sản phẩm nguyên mẫu phục vụ mục đích học tập</span>
+    </div>
+  </footer>
+
+  <script src="js/api.js?v=20261228e"></script>
+  <script src="js/main.js"></script>
+  <script src="js/modules/charts.js"></script>
+  <script src="js/pages/home.js"></script>
+</body>
+</html>

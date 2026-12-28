@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Đăng nhập — MathViz THPT</title>
+  <meta name="description" content="Đăng nhập MathViz THPT theo vai trò học sinh, giáo viên hoặc quản trị viên." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="../css/responsive.css?v=20261228e" />
+</head>
+<body data-page="login">
+
+  <div class="auth-wrap">
+    <aside class="auth-side">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 4H6l7 8-7 8h12"/></svg></span>
+        <span class="brand-text"><strong>MathViz THPT</strong><span>Học Toán bằng hình ảnh</span></span>
+      </a>
+
+      <div class="quote">
+        <h2>“Nhìn thấy đường cong đổi chiều trước khi học thuộc công thức.”</h2>
+        <p class="muted small">Mỗi bài giảng đều có đồ thị kéo được, mỗi đề luyện đều có lời giải ngay sau khi chọn đáp án.</p>
+        <canvas class="auth-canvas" id="auth-canvas" aria-label="Đồ thị minh hoạ"></canvas>
+      </div>
+
+      <div class="row tight small muted">
+        <span class="badge plain">HTML5 semantic</span>
+        <span class="badge plain">CSS responsive</span>
+        <span class="badge plain">JavaScript DOM</span>
+        <span class="badge plain">Mock API</span>
+      </div>
+    </aside>
+
+    <main class="auth-main">
+      <div class="auth-card">
+        <h1>Đăng nhập</h1>
+        <p class="sub">Dùng tài khoản của bạn, hoặc chọn một tài khoản demo bên dưới.</p>
+
+        <form id="login-form" novalidate>
+          <div class="field" data-field="email">
+            <label for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" autocomplete="username" placeholder="ten@mathviz.vn" />
+            <span class="error">Nhập email hợp lệ.</span>
+          </div>
+          <div class="field" data-field="password">
+            <label for="password">Mật khẩu</label>
+            <input class="input" id="password" name="password" type="password" autocomplete="current-password" placeholder="Tối thiểu 6 ký tự" />
+            <span class="error">Mật khẩu tối thiểu 6 ký tự.</span>
+          </div>
+          <div class="row between mb-2">
+            <label class="check"><input type="checkbox" id="remember" checked /> Ghi nhớ đăng nhập</label>
+            <a class="small" href="forgot-password.html">Quên mật khẩu?</a>
+          </div>
+          <div id="login-alert" class="callout warn hide" role="alert"></div>
+          <button class="btn btn-primary btn-block btn-lg" type="submit" id="submit-btn">Đăng nhập</button>
+        </form>
+
+        <div class="divider"></div>
+        <p class="xs muted mb-1">Tài khoản demo (mật khẩu <span class="mono">123456</span>)</p>
+        <div class="demo-accounts" id="demo-accounts"></div>
+
+        <p class="small muted mt-2 mb-0">Chưa có tài khoản? <a href="register.html">Đăng ký ngay</a></p>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast-stack" class="toast-stack"></div>
+  <script src="../js/api.js?v=20261228e"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/charts.js"></script>
+  <script src="../js/pages/auth.js"></script>
+</body>
+</html>

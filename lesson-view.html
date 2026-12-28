@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bài giảng tương tác — MathViz THPT</title>
+  <meta name="description" content="Bài giảng Toán THPT có đồ thị kéo tham số, bảng biến thiên tự cập nhật và mô phỏng hình học không gian." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="../css/responsive.css?v=20261228e" />
+</head>
+<body data-page="lesson-view" data-title="Bài giảng" data-crumb="Học tập" data-require="student,teacher,admin">
+  <div class="shell">
+    <aside id="app-sidebar"></aside>
+    <div class="main">
+      <header id="app-topbar"></header>
+      <main class="content">
+        <div class="page-head">
+          <div class="titles">
+            <h2 id="lesson-title">Bài giảng</h2>
+            <p id="lesson-summary">Chọn một bài giảng ở danh sách bên trái.</p>
+          </div>
+          <div class="actions">
+            <select class="select" id="topic-select" style="width:auto" aria-label="Chọn chuyên đề"></select>
+            <button class="btn btn-ghost" id="mark-learned">Đánh dấu đã học</button>
+            <a class="btn btn-primary" id="practice-btn" href="quiz-taking.html">Luyện ngay</a>
+          </div>
+        </div>
+
+        <div class="lesson-layout">
+          <aside class="card lesson-list" aria-label="Danh sách bài giảng">
+            <div class="card-head" style="margin-bottom:6px">
+              <h3 style="font-size:var(--fs-sm)">Nội dung chuyên đề</h3>
+              <span class="badge plain" id="lesson-count">—</span>
+            </div>
+            <div id="lesson-list"></div>
+            <div class="divider"></div>
+            <div class="progress-row"><span>Tiến độ chuyên đề</span><span class="mono" id="topic-progress-text">0%</span></div>
+            <div class="progress mt-1" id="topic-progress"><i style="width:0%"></i></div>
+          </aside>
+
+          <div>
+            <div class="tabs" role="tablist" id="lesson-tabs">
+              <button class="tab is-active" data-tab="theory" role="tab">Lý thuyết</button>
+              <button class="tab" data-tab="example" role="tab">Ví dụ</button>
+              <button class="tab" data-tab="graph" role="tab">Đồ thị tương tác</button>
+              <button class="tab" data-tab="solid" role="tab">Hình học 3D</button>
+              <button class="tab" data-tab="tip" role="tab">Mẹo &amp; bẫy</button>
+            </div>
+
+            <!-- Lý thuyết -->
+            <section class="card" data-panel="theory">
+              <div class="prose" id="lesson-theory"></div>
+              <div class="callout mt-2" id="lesson-note"></div>
+            </section>
+
+            <!-- Ví dụ -->
+            <section class="card hide" data-panel="example">
+              <div class="prose" id="lesson-examples"></div>
+              <div class="divider"></div>
+              <h3 style="font-size:var(--fs-h2)">Ví dụ có đồ thị</h3>
+              <p class="small muted">Đồ thị dưới đây dựng từ chính hàm số trong ví dụ — kéo tham số để so sánh với lời giải.</p>
+              <div class="canvas-card">
+                <canvas id="example-canvas" aria-label="Đồ thị của ví dụ"></canvas>
+              </div>
+            </section>
+
+            <!-- Đồ thị tương tác -->
+            <section class="hide" data-panel="graph">
+              <div class="grid grid-2" style="align-items:start">
+                <div class="canvas-card span-2" style="grid-column:span 2">
+                  <div class="canvas-toolbar">
+                    <label class="row tight" style="gap:6px">
+                      Kiểu hàm
+                      <select class="select" id="fn-kind" style="width:auto;padding:5px 28px 5px 10px;font-size:var(--fs-xs)">
+                        <option value="cubic">Bậc ba</option>
+                        <option value="quadratic">Bậc hai</option>
+                        <option value="rational">Phân thức</option>
+                        <option value="exp">Mũ</option>
+                        <option value="log">Lôgarit</option>
+                        <option value="area">Diện tích dưới parabol</option>
+                      </select>
+                    </label>
+                    <label class="check"><input type="checkbox" id="show-extrema" checked /> Cực trị</label>
+                    <label class="check"><input type="checkbox" id="show-asym" /> Tiệm cận</label>
+                    <button class="btn btn-quiet btn-sm" id="reset-graph" style="margin-left:auto">Về mặc định</button>
+                  </div>
+                  <canvas id="main-canvas" aria-label="Đồ thị hàm số tương tác"></canvas>
+                </div>
+              </div>
+
+              <div class="grid grid-2 mt-2" style="align-items:start">
+                <div class="card">
+                  <div class="card-head"><h3 style="font-size:var(--fs-h2)">Tham số</h3><span class="badge plain" id="fn-expr">y = ax³ + bx² + cx + d</span></div>
+                  <div class="slider-row"><label for="pa">a</label><input type="range" id="pa" min="-3" max="3" step="0.1" value="1" /><output id="pa-v">1,0</output></div>
+                  <div class="slider-row"><label for="pb">b</label><input type="range" id="pb" min="-6" max="6" step="0.1" value="-3" /><output id="pb-v">-3,0</output></div>
+                  <div class="slider-row"><label for="pc">c</label><input type="range" id="pc" min="-6" max="6" step="0.1" value="0" /><output id="pc-v">0,0</output></div>
+                  <div class="slider-row"><label for="pd">d</label><input type="range" id="pd" min="-6" max="6" step="0.1" value="2" /><output id="pd-v">2,0</output></div>
+                  <div class="callout info mt-2" id="graph-comment">Kéo thanh trượt để xem nhận xét tự động.</div>
+                </div>
+
+                <div class="card">
+                  <div class="card-head"><h3 style="font-size:var(--fs-h2)">Bảng biến thiên</h3></div>
+                  <div class="scroll-x" id="variation-table"></div>
+                  <div class="divider"></div>
+                  <div class="row tight">
+                    <span class="badge plain">Cực trị: <span id="extrema-count">2</span></span>
+                    <span class="badge plain">Điểm uốn: <span id="inflection">x = 1</span></span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Hình học 3D -->
+            <section class="hide" data-panel="solid">
+              <div class="grid grid-2" style="align-items:start">
+                <div class="canvas-card">
+                  <div class="canvas-toolbar">
+                    <select class="select" id="solid-kind" style="width:auto;padding:5px 28px 5px 10px;font-size:var(--fs-xs)">
+                      <option value="pyramid">Chóp tứ giác đều</option>
+                      <option value="cube">Hình lập phương</option>
+                      <option value="tetra">Tứ diện đều</option>
+                      <option value="cone">Mặt nón</option>
+                      <option value="cylinder">Mặt trụ</option>
+                      <option value="sphere">Mặt cầu</option>
+                    </select>
+                    <label class="check" style="margin-left:auto"><input type="checkbox" id="auto-rotate" checked /> Tự xoay</label>
+                  </div>
+                  <canvas id="solid-canvas" aria-label="Mô phỏng hình học không gian" style="height:clamp(260px,34vw,360px)"></canvas>
+                </div>
+                <div class="card">
+                  <h3 style="font-size:var(--fs-h2)">Đọc hình trước khi tính</h3>
+                  <ul class="small muted" id="solid-notes"></ul>
+                  <div class="divider"></div>
+                  <div class="formula-line" id="solid-formula">V = ⅓·Sđáy·h</div>
+                  <div class="callout warn small">Chiều cao là khoảng cách từ đỉnh tới mặt phẳng đáy — không phải cạnh bên. Xoay hình để thấy rõ đường cao nét đứt.</div>
+                  <button class="btn btn-ghost btn-sm mt-2" id="solid-reset">Xoay lại từ đầu</button>
+                </div>
+              </div>
+            </section>
+
+            <!-- Mẹo -->
+            <section class="card hide" data-panel="tip">
+              <h3 style="font-size:var(--fs-h2)">Mẹo giải &amp; bẫy thường gặp</h3>
+              <div id="lesson-tips"></div>
+              <div class="divider"></div>
+              <h4 class="small">Câu hỏi liên quan trong ngân hàng</h4>
+              <div id="related-questions" class="stack"></div>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-stack" class="toast-stack"></div>
+  <script src="../js/api.js?v=20261228e"></script>
+  <script src="../js/main.js?v=20261228e"></script>
+  <script src="../js/modules/charts.js"></script>
+  <script src="../js/modules/geometry.js"></script>
+  <script src="../js/pages/lesson.js?v=20261228e"></script>
+</body>
+</html>

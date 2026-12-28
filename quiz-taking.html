@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Luyện trắc nghiệm — MathViz THPT</title>
+  <meta name="description" content="Luyện trắc nghiệm Toán THPT theo chuyên đề, có lời giải và bẫy thường gặp ngay sau mỗi câu." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#080d18" />
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css?v=20261228e" />
+  <link rel="stylesheet" href="../css/responsive.css?v=20261228e" />
+</head>
+<body data-page="quiz-taking" data-title="Luyện trắc nghiệm" data-crumb="Học tập" data-require="student,teacher,admin">
+  <div class="shell">
+    <aside id="app-sidebar"></aside>
+    <div class="main">
+      <header id="app-topbar"></header>
+      <main class="content">
+        <div class="quiz-shell">
+
+          <!-- Cấu hình -->
+          <section id="setup-panel">
+            <div class="page-head">
+              <div class="titles">
+                <h2>Luyện trắc nghiệm theo chuyên đề</h2>
+                <p>Mỗi câu trả lời sẽ hiện lời giải và bẫy thường gặp ngay lập tức — đây là chế độ luyện, không tính điểm thi.</p>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-head"><h3>Chọn bộ câu hỏi</h3><span class="badge info plain" id="pool-count">—</span></div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="setup-topic">Chuyên đề</label>
+                  <select class="select" id="setup-topic"></select>
+                </div>
+                <div class="field">
+                  <label for="setup-diff">Độ khó</label>
+                  <select class="select" id="setup-diff">
+                    <option value="all">Tất cả mức độ</option>
+                    <option value="easy">Cơ bản</option>
+                    <option value="medium">Trung bình</option>
+                    <option value="hard">Nâng cao</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="setup-count">Số câu</label>
+                  <select class="select" id="setup-count">
+                    <option value="5">5 câu</option>
+                    <option value="10" selected>10 câu</option>
+                    <option value="all">Toàn bộ câu của chuyên đề</option>
+                  </select>
+                </div>
+              </div>
+              <div class="callout info small" id="setup-hint">Chọn chuyên đề để xem số câu hiện có.</div>
+              <div class="row mt-2">
+                <button class="btn btn-primary" id="start-btn">Bắt đầu luyện</button>
+                <a class="btn btn-ghost" href="lesson-view.html">Xem lại bài giảng</a>
+              </div>
+            </div>
+          </section>
+
+          <!-- Làm bài -->
+          <section id="quiz-panel" class="hide">
+            <div class="quiz-top">
+              <span class="badge plain" id="quiz-progress-label">Câu 1/10</span>
+              <div class="timer" id="quiz-timer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>00:00</span></div>
+              <button class="btn btn-ghost btn-sm" id="quit-btn">Thoát</button>
+            </div>
+            <div id="quiz-progress" class="mb-2"></div>
+            <div class="card q-card" id="quiz-card"></div>
+            <div class="row between mt-2">
+              <span class="xs muted">Chọn đáp án — lời giải hiện ngay khi chọn. <span class="kbd-hint"><kbd>1</kbd>–<kbd>4</kbd> hoặc <kbd>A</kbd>–<kbd>D</kbd> để chọn, <kbd>←</kbd> <kbd>→</kbd> chuyển câu.</span></span>
+              <button class="btn btn-primary btn-sm" id="finish-btn">Kết thúc &amp; xem kết quả</button>
+            </div>
+          </section>
+
+          <!-- Kết quả -->
+          <section id="result-panel" class="hide">
+            <div class="card">
+              <div class="result-head">
+                <div class="score-ring" id="result-ring"></div>
+                <div style="flex:1;min-width:220px">
+                  <h3 style="margin:0 0 4px" id="result-title">Hoàn thành lượt luyện</h3>
+                  <p class="muted small mb-2" id="result-sub">—</p>
+                  <div class="row tight" id="result-stats"></div>
+                </div>
+              </div>
+              <div class="divider"></div>
+              <h4 class="small">Tỉ lệ đúng theo dạng bài</h4>
+              <div class="bar-list" id="result-bars"></div>
+              <div class="callout warn mt-2" id="result-advice"></div>
+            </div>
+
+            <div class="card mt-2">
+              <div class="card-head"><h3>Các câu làm sai</h3><span class="badge err plain" id="wrong-count">0</span></div>
+              <div id="wrong-list"></div>
+            </div>
+
+            <div class="row mt-2">
+              <button class="btn btn-primary hide" id="retry-wrong-btn">Luyện lại câu sai</button>
+              <button class="btn btn-ghost" id="again-btn">Luyện bộ câu khác</button>
+              <a class="btn btn-ghost" href="my-progress.html">Xem tiến độ</a>
+              <a class="btn btn-ghost" href="lesson-view.html">Về bài giảng</a>
+            </div>
+          </section>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-stack" class="toast-stack"></div>
+  <script src="../js/api.js?v=20261228e"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/modules/quiz.js"></script>
+  <script src="../js/pages/quiz-taking.js"></script>
+</body>
+</html>
